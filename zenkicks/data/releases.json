@@ -15,6 +15,17 @@
     },
     {
       "date": "2026-11-30",
+      "name": "Air Jordan 3 \"Middle East\"",
+      "brand": "Jordan",
+      "retail_usd": 215,
+      "image": "https://images.stockx.com/images/Air-Jordan-3-Retro-Middle-East.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1790970044",
+      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-jordan-3-retro-middle-east",
+      "sku": "IX6986-047",
+      "colorway": "Soft Pearl/Mink Brown-Light Orewood Brown-Pomegranate",
+      "ic": "2026-11-29"
+    },
+    {
+      "date": "2026-11-30",
       "name": "Well Off Forever x Nike Air DT Proto 92",
       "brand": "Nike",
       "retail_usd": 180,
@@ -23,6 +34,17 @@
       "sku": "JF7593-100",
       "colorway": "White/Metallic Gold-Off Noir",
       "ic": "2026-11-28"
+    },
+    {
+      "date": "2026-11-30",
+      "name": "adidas Anthony Edwards 3 \"Ant-Man\"",
+      "brand": "adidas",
+      "retail_usd": 150,
+      "image": "https://images.stockx.com/images/adidas-AE-3-Marvel-Avengers-Ant-Man.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1794346207",
+      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fadidas-ae-3-marvel-avengers-ant-man",
+      "sku": "HP4712",
+      "colorway": "Black/White-Red",
+      "ic": "2026-11-29"
     },
     {
       "date": "2026-12-01",
@@ -437,6 +459,17 @@
       "ic": "2026-11-26"
     },
     {
+      "date": "2026-12-18",
+      "name": "Nike GT Cut 4 \"N7\"",
+      "brand": "Nike",
+      "retail_usd": 210,
+      "image": "https://images.stockx.com/images/Nike-Air-Zoom-GT-Cut-4-N7.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1793391819",
+      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-air-zoom-gt-cut-4-n7",
+      "sku": "IV5677-300",
+      "colorway": "Oasis Teal/Anthracite-Laser Orange-Black",
+      "ic": "2026-11-29"
+    },
+    {
       "date": "2026-12-19",
       "name": "Air Jordan 4 \"Pink Thunder\"",
       "brand": "Jordan",
@@ -645,6 +678,18 @@
       "retail_usd": 215,
       "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/01/air-jordan-3-middle-east-IX6986-047.jpg",
       "link": "",
+      "sf": 1,
+      "ic": "2026-11-29"
+    },
+    {
+      "date": "2026-12-31",
+      "name": "CPFM x Nike Flea 1 \"Barely\"",
+      "brand": "Nike",
+      "retail_usd": 180,
+      "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/09/cpfm-nike-air-flea-1-barley-desert-moss-IU5238-700-release-info.jpg",
+      "link": "",
+      "sku": "IU5238-700",
+      "colorway": "Barley/Sail-Desert Moss-Brown Basalt",
       "sf": 1,
       "ic": "2026-11-29"
     },

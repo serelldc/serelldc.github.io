@@ -33,16 +33,6 @@
       "price_usd": 232
     },
     {
-      "name": "Jordan 11 Retro Green Screen Monstars",
-      "why": "647 orders on StockX this week",
-      "tag": "Resale",
-      "image": "https://images.stockx.com/images/Air-Jordan-11-Retro-Green-Screen-Monstars-2.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1792680555",
-      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-jordan-11-retro-green-screen-monstars",
-      "brand": "Jordan",
-      "sku": "IQ5700-900",
-      "price_usd": 251
-    },
-    {
       "name": "Nike Air Force 1 Low Supreme White",
       "why": "713 orders on StockX this week",
       "tag": "Resale",
@@ -51,6 +41,16 @@
       "brand": "Nike",
       "sku": "CU9225-100",
       "price_usd": 94
+    },
+    {
+      "name": "Jordan 11 Retro Green Screen Monstars",
+      "why": "647 orders on StockX this week",
+      "tag": "Resale",
+      "image": "https://images.stockx.com/images/Air-Jordan-11-Retro-Green-Screen-Monstars-2.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1792680555",
+      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-jordan-11-retro-green-screen-monstars",
+      "brand": "Jordan",
+      "sku": "IQ5700-900",
+      "price_usd": 251
     },
     {
       "name": "Nike Air Force 1 Low Supreme Black",
@@ -93,14 +93,14 @@
       "price_usd": 211
     },
     {
-      "name": "Jordan 3 Retro Not Nice",
-      "why": "231 orders on StockX this week",
+      "name": "Jordan 5 Retro Black University Blue (2026)",
+      "why": "358 orders on StockX this week",
       "tag": "Resale",
-      "image": "https://images.stockx.com/images/Air-Jordan-3-Retro-Not-Nice-2.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1794254426",
-      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-jordan-3-retro-not-nice",
+      "image": "https://images.stockx.com/images/Air-Jordan-5-Retro-Black-University-Blue-2026-Product.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1784225202",
+      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-jordan-5-retro-black-university-blue-2026",
       "brand": "Jordan",
-      "sku": "IF4396-001",
-      "price_usd": 139
+      "sku": "DD0587-008",
+      "price_usd": 208
     }
   ]
 }
