@@ -190,8 +190,8 @@
   function curTheme() { return document.documentElement.getAttribute('data-theme') === 'light' ? 'light' : 'dark'; }
   function setTheme(t) { document.documentElement.setAttribute('data-theme', t); store('theme', t); var m = document.querySelector('meta[name=theme-color]'); if (m) m.setAttribute('content', '#0D0D0D'); }
   function header(r) {
-    var back = { safety: 'market', grails: 'me', l: 'market', c: 'legit', 'new-check': 'legit', sell: 'drops', login: 'drops', join: 'drops', install: 'drops', u: 'market', admin: 'me', 'coll-add': 'me', landed: 'drops', uae: 'drops' }[r.name];
-    var titles = { safety: 'Safety', grails: 'My grails', l: 'Listing', c: 'Legit check', 'new-check': 'New check', sell: 'Sell a pair', login: 'Sign in', join: 'Join Zenkicks', install: 'Install the app', u: 'Member', admin: 'Admin panel', 'coll-add': 'Add a pair', landed: 'Landed cost', uae: 'UAE Hub' };
+    var back = { safety: 'market', grails: 'me', l: 'market', c: 'legit', 'new-check': 'legit', sell: 'drops', login: 'drops', join: 'drops', install: 'drops', u: 'market', admin: 'me', 'coll-add': 'me', landed: 'drops', uae: 'drops', videos: 'drops' }[r.name];
+    var titles = { safety: 'Safety', grails: 'My grails', l: 'Listing', c: 'Legit check', 'new-check': 'New check', sell: 'Sell a pair', login: 'Sign in', join: 'Join Zenkicks', install: 'Install the app', u: 'Member', admin: 'Admin panel', 'coll-add': 'Add a pair', landed: 'Landed cost', uae: 'UAE Hub', videos: 'Zenkicks TV' };
     if (back) {
       return '<header class="hd"><button class="ibtn" data-go="' + back + '" aria-label="Back">' + (r.name === 'sell' || r.name === 'new-check' || r.name === 'coll-add' || r.name === 'login' || r.name === 'join' ? I.close : I.back) + '</button><div class="hd-title">' + LOGO + esc(titles[r.name]) + '</div><span style="width:44px"></span></header>';
     }
@@ -314,20 +314,44 @@
   // ------------------------------------------------------------------
   // data: releases + hot (static JSON refreshed daily by GitHub Actions)
   // ------------------------------------------------------------------
-  function loadFeeds() {
-    if (ST.releases) return Promise.resolve();
+  function loadFeeds(force) {
+    if (ST.releases && !ST.feedsBad && !force) return Promise.resolve();
     if (ST.feedsP) return ST.feedsP;
     function j(u) { return fetch(u + '?v=' + dubaiToday(), { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }); }
-    return (ST.feedsP = Promise.all([j('data/releases.json'), j('data/hot.json'), j('data/photos.json')]).then(function (a) {
-      ST.releases = a[0] || { items: [] }; ST.hot = a[1] || { online: [] }; ST.photos = a[2] || {};
-      // Show only pairs that have a real photo; others appear once KicksDB or data/photos.json gives them one.
-      // Hyped pairs stay on the calendar even before StockX has a photo (shown with a placeholder); other pairs appear once they have one.
-      ST.releases.items = (ST.releases.items || []).filter(function (d) { return !!releaseImg(d) || isHyped(d); });
-      // What's hot: best sellers that sneakerheads actually chase (not everyday staples), with a photo
-      var hotAll = (ST.hot.online || []).filter(function (h) { return !!releaseImg(h); }), hotHy = hotAll.filter(isHyped);
-      ST.hot.online = hotHy.length >= 3 ? hotHy : hotAll;
+    return (ST.feedsP = Promise.all([j('data/releases.json'), j('data/hot.json'), j('data/photos.json'), j('data/videos.json')]).then(function (a) {
+      // a failed download is tried again on the next visit, and never replaces a list we already have
+      ST.feedsP = null; ST.feedsBad = !a[0] || !a[1];
+      if (!ST.feedsBad) { ST.feedsAt = Date.now(); ST.feedsDay = dubaiToday(); }
+      if (a[2] || !ST.photos) ST.photos = a[2] || {};
+      if (a[3] || !ST.videos) ST.videos = a[3] || { items: [] };
+      if (a[0] || !ST.releases) {
+        ST.releases = a[0] || { items: [] };
+        // Show only pairs that have a real photo; others appear once KicksDB or data/photos.json gives them one.
+        // Hyped pairs stay on the calendar even before StockX has a photo (shown with a placeholder); other pairs appear once they have one.
+        ST.releases.items = (ST.releases.items || []).filter(function (d) { return !!releaseImg(d) || isHyped(d); });
+      }
+      if (a[1] || !ST.hot) {
+        ST.hot = a[1] || { online: [] };
+        // What's hot: best sellers that sneakerheads actually chase (not everyday staples), with a photo
+        var hotAll = (ST.hot.online || []).filter(function (h) { return !!releaseImg(h); }), hotHy = hotAll.filter(isHyped);
+        ST.hot.online = hotHy.length >= 3 ? hotHy : hotAll;
+      }
     }));
   }
+  // an installed app can stay open in the background for days: load the lists again when people come back to it
+  function refreshFeeds() {
+    if (document.visibilityState !== 'visible' || !ST.releases) return;
+    if (!ST.feedsBad && ST.feedsDay === dubaiToday() && Date.now() - ST.feedsAt < 15 * 60000) return;
+    function snap() { return JSON.stringify([ST.releases.items, ST.hot.online, ST.videos.items]); }
+    var before = snap(), day = ST.feedsDay;
+    ST.badImg = {}; // photos that failed on a weak connection get another try
+    loadFeeds(true).then(function () {
+      if (/^(drops|hot|videos)$/.test(route().name) && !app.querySelector('.modal-back') && (day !== ST.feedsDay || snap() !== before)) render(true);
+    });
+  }
+  document.addEventListener('visibilitychange', refreshFeeds);
+  window.addEventListener('online', refreshFeeds);
+  setInterval(refreshFeeds, 15 * 60000);
   function releaseImg(item) {
     var n = norm(item.name);
     var u = item.image || '';
@@ -971,7 +995,7 @@
           '<div class="pad">' + heatCard() +
           '<section class="sec"><div class="between"><h2>Release calendar</h2><span class="pill ok" style="font-size:10px">AUTO</span></div><p class="sub" style="font-size:12px">' + esc(stamp()) + ' · <span class="uaetag">UAE</span> = confirmed UAE release and price; other prices are US retail at 3.6725 · <b>The drops sneakerheads are waiting for. Press and hold a pair for details</b></p><div class="droplist">' + rows + '</div>' + (up.filter(isHyped).length > 8 ? '<button class="link" style="align-self:center" data-act="alldrops">' + (ST.allDrops ? 'Show top hyped picks only' : 'Show all ' + up.filter(isHyped).length + ' hyped drops') + '</button>' : '') + (ST.allDrops && up.length > up.filter(isHyped).length ? '<button class="link" style="align-self:center;color:var(--muted)" data-act="moredrops">' + (ST.moreDrops ? 'Hide other releases' : 'Also show other releases (' + (up.length - up.filter(isHyped).length) + ')') + '</button>' : '') + '</section>' +
           (hot ? '<section class="sec"><div class="between"><h2>What’s hot</h2><button class="link" data-go="hot">See all</button></div><div class="scroller">' + hot + '</div></section>' : '') +
-          adSlot() +
+          videoSection() + adSlot() +
           '<section class="sec"><div class="between"><h2>Fresh pairs</h2><button class="link" data-go="market">Shop</button></div>' +
           (listings.length ? '<div class="grid">' + listings.map(function (l) { return itemCard(l, stats[l.id]); }).join('') + '</div>' : '<div class="card empty" style="padding:20px">' + I.bag + '<span>No pairs listed yet. Be the first.</span><button class="btn red" data-go="sell">Sell a pair</button></div>') + '</section>' +
           '<button class="safety" style="border:0;text-align:left;align-items:center" data-go="legit"><span style="color:var(--coral)">' + I.shield + '</span><span class="grow" style="display:flex;flex-direction:column;gap:2px"><b style="font-size:15px;color:var(--bone)">Legit or fake?</b><span>Post photos and let the community vote</span></span><span aria-hidden="true" style="font-size:20px;color:var(--bone)">›</span></button>' +
@@ -1074,6 +1098,34 @@
       closeModal(); toast(okMsg); render(true);
     });
   }
+  // ---- Zenkicks TV: our TikTok videos (data/videos.json, refreshed daily); they play inside the app with TikTok's player ----
+  function vidList() { return ((ST.videos && ST.videos.items) || []).filter(function (v) { return /^\d{15,22}$/.test(v.id); }); }
+  function vidCard(v) {
+    var cover = /^data\/videos\/[\w.]+$/.test(v.cover || '') ? v.cover : '';
+    return '<button class="vcard" data-act="vidplay" data-v="' + v.id + '" aria-label="Play video: ' + esc(v.title || 'Zenkicks') + '">' +
+      (cover ? '<img draggable="false" src="' + esc(cover) + '" alt="" loading="lazy">' : '') +
+      '<span class="vplay" aria-hidden="true"></span><span class="vt">' + esc(v.title || 'Zenkicks') + '</span></button>';
+  }
+  function videoSection() {
+    var list = vidList(); if (!list.length) return '';
+    return '<section class="sec"><div class="between"><h2>Zenkicks TV</h2><button class="link" data-go="videos">See all</button></div><div class="vrow">' + list.slice(0, 8).map(vidCard).join('') + '</div></section>';
+  }
+  function openVideo(id) {
+    if (!/^\d{15,22}$/.test(id)) return;
+    if (navigator.onLine === false) { toast('Connect to the internet to play videos'); return; }
+    openModal('<div class="peek-top"><b>Zenkicks TV</b><button class="round" data-act="mclose" aria-label="Close">✕</button></div>' +
+      '<iframe class="vframe" src="https://www.tiktok.com/player/v1/' + id + '?autoplay=1&rel=0&description=1&music_info=1" title="Zenkicks video" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe>' +
+      '<a class="btn dark full" href="https://www.tiktok.com/@your_sneakerheadlines/video/' + id + '" target="_blank" rel="noopener noreferrer">Open in TikTok</a>');
+    var mb = app.querySelector('.modal-back'); if (mb) { mb.classList.add('peekback'); mb.querySelector('.modal').classList.add('peek', 'vmodal'); }
+  }
+  VIEWS.videos = function () {
+    return loadFeeds().then(function () {
+      var list = vidList(), tt = safeUrl((C.SOCIAL || {}).tiktok);
+      return '<div class="pad"><div class="sec" style="gap:4px"><h1>Zenkicks TV</h1><p class="sub">Sneaker videos from our TikTok. Tap one to watch it here.</p></div>' +
+        (list.length ? '<div class="vgrid">' + list.map(vidCard).join('') + '</div>' : '<div class="card empty">' + I.shoe + '<span>No videos to show yet.</span></div>') +
+        (tt ? '<a class="btn red full" href="' + esc(tt) + '" target="_blank" rel="noopener noreferrer">Follow us on TikTok</a>' : '') + '</div>';
+    });
+  };
   // ---- "Follow Zenkicks": TikTok / YouTube / Facebook / Instagram (links live in config.js, empty = hidden) ----
   var SOC = [
     ['tiktok', 'TikTok', '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.6 3c.3 2.3 1.6 3.7 3.9 3.9v3.2c-1.4.1-2.7-.3-3.9-1.1v6.1c0 5.7-6.2 7.5-9.2 3.5-1.9-2.6-.7-7.1 3.6-7.5v3.3c-.4.1-.8.2-1.1.4-1.3.8-.9 2.8.5 3.1 1.4.4 2.9-.5 2.9-2.2V3h3.3z"/></svg>'],
@@ -2270,6 +2322,7 @@
         break;
       case 'peekopen': openPeek(v); break;
       case 'hubtab': ST.hubTab = v; render(true); break;
+      case 'vidplay': openVideo(v); break;
       case 'stockform': if (!hubGate()) break; openModal(hubForm('Report stock', '<label class="field" for="hs-model">Pair<input id="hs-model" type="text" maxlength="80" placeholder="e.g. Jordan 4 Military Blue"></label><div class="two"><label class="field" for="hs-store">Store<select id="hs-store">' + hubOpts(HUB_STORES, '') + '</select></label><label class="field" for="hs-status">Status<select id="hs-status"><option value="in_stock">In stock</option><option value="sold_out">Sold out</option><option value="raffle">Raffle open</option></select></label></div><div class="two"><label class="field" for="hs-place">Mall or branch (optional)<input id="hs-place" type="text" maxlength="60" placeholder="e.g. Mall of the Emirates"></label><label class="field" for="hs-size">Size (optional)<input id="hs-size" type="text" maxlength="12" placeholder="e.g. EU 42"></label></div><label class="field" for="hs-note">Note (optional)<input id="hs-note" type="text" maxlength="200" placeholder="e.g. last pairs, raffle ends Friday"></label>', 'stockpost')); break;
       case 'stockpost': (function () {
         var m = hubVal('hs-model'), pl = hubVal('hs-place'), sz = hubVal('hs-size'), nt = hubVal('hs-note');

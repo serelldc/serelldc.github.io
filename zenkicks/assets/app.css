@@ -762,3 +762,12 @@ html[data-theme="dark"] .soc{background:var(--mq,var(--neon));color:#0D0D0D;bord
 .hublist{display:flex;flex-direction:column;gap:10px}.hubitem{padding:12px 14px;display:flex;flex-direction:column;gap:6px}
 
 .noimg{width:64px;height:46px;border-radius:8px;flex-shrink:0;background:rgba(127,127,127,.18);display:inline-flex;align-items:center;justify-content:center;opacity:.8}.noimg svg{width:30px;height:30px}
+
+/* Zenkicks TV: TikTok videos */
+.vrow{display:flex;gap:10px;overflow-x:auto;padding-bottom:4px;scrollbar-width:none}.vrow::-webkit-scrollbar{display:none}.vrow .vcard{width:128px;flex-shrink:0}
+.vgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:10px}
+.vcard{position:relative;display:block;aspect-ratio:9/16;border:1px solid var(--line,rgba(127,127,127,.35));border-radius:14px;overflow:hidden;background:#0D0D0D;padding:0;cursor:pointer;font:inherit}
+.vcard img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.vplay{position:absolute;left:50%;top:44%;width:42px;height:42px;margin:-21px 0 0 -21px;border-radius:50%;background:rgba(13,13,13,.6);border:2px solid #fff}.vplay::after{content:"";position:absolute;left:15px;top:11px;border-style:solid;border-width:8px 0 8px 13px;border-color:transparent transparent transparent #fff}
+.vt{position:absolute;left:0;right:0;bottom:0;padding:24px 8px 0;border-bottom:8px solid rgba(0,0,0,.85);background:linear-gradient(transparent,rgba(0,0,0,.85));color:#fff;font-size:11px;font-weight:700;line-height:1.3;text-align:left;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.modal.peek.vmodal{overflow:hidden}.vframe{width:100%;height:68vh;max-height:640px;min-height:0;flex:1 1 auto;border:0;border-radius:12px;background:#000}
