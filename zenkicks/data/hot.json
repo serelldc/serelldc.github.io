@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "source": "KicksDB (StockX best sellers)",
   "online": [
     {
@@ -10,7 +10,7 @@
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-jordan-4-retro-og-bred-2026",
       "brand": "Jordan",
       "sku": "IX8180-001",
-      "price_usd": 245
+      "price_usd": 242
     },
     {
       "name": "Nike Air Force 1 Low Travis Scott x Rockstar Games GTA 6 White Fire Pink",
@@ -20,7 +20,7 @@
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-air-force-1-low-travis-scott-x-rockstar-games-gta-6-white-fire-pink",
       "brand": "Nike",
       "sku": "JJ7602-100",
-      "price_usd": 267
+      "price_usd": 268
     },
     {
       "name": "Nike Air Force 1 Low Travis Scott x Rockstar Games GTA 6 Black Fire Pink",
@@ -30,7 +30,7 @@
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-air-force-1-low-travis-scott-x-rockstar-games-gta-6-black-fire-pink",
       "brand": "Nike",
       "sku": "JJ7604-001",
-      "price_usd": 229
+      "price_usd": 232
     },
     {
       "name": "Jordan 11 Retro Green Screen Monstars",
@@ -40,7 +40,7 @@
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-jordan-11-retro-green-screen-monstars",
       "brand": "Jordan",
       "sku": "IQ5700-900",
-      "price_usd": 252
+      "price_usd": 251
     },
     {
       "name": "Nike Air Force 1 Low Supreme White",
@@ -50,7 +50,7 @@
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-air-force-1-low-supreme-box-logo-white",
       "brand": "Nike",
       "sku": "CU9225-100",
-      "price_usd": 95
+      "price_usd": 94
     },
     {
       "name": "Nike Air Force 1 Low Supreme Black",
@@ -60,7 +60,7 @@
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-air-force-1-low-supreme-box-logo-black",
       "brand": "Nike",
       "sku": "CU9225-001",
-      "price_usd": 120
+      "price_usd": 109
     },
     {
       "name": "Jordan 4 Retro Black Cat (2025)",
@@ -70,7 +70,7 @@
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-jordan-4-retro-black-cat-2025",
       "brand": "Jordan",
       "sku": "FV5029-010",
-      "price_usd": 277
+      "price_usd": 278
     },
     {
       "name": "Jordan 4 Retro Toro Bravo (2026)",
@@ -80,7 +80,7 @@
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-jordan-4-retro-toro-bravo-2026",
       "brand": "Jordan",
       "sku": "FQ8138-600",
-      "price_usd": 154
+      "price_usd": 152
     },
     {
       "name": "Jordan 8 Retro Chrome (2026)",
@@ -90,7 +90,7 @@
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-jordan-8-retro-chrome-2026",
       "brand": "Jordan",
       "sku": "305381-007",
-      "price_usd": 207
+      "price_usd": 211
     },
     {
       "name": "Jordan 3 Retro Not Nice",
@@ -100,7 +100,7 @@
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-jordan-3-retro-not-nice",
       "brand": "Jordan",
       "sku": "IF4396-001",
-      "price_usd": 142
+      "price_usd": 139
     }
   ]
 }

@@ -1,156 +1,7 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "source": "SneakerFiles & Sneaker News release calendars (curated weekly); photos from KicksDB (StockX)",
   "items": [
-    {
-      "date": "2026-11-28",
-      "name": "Air Jordan 41 \"Amethyst\"",
-      "brand": "Jordan",
-      "retail_usd": 205,
-      "image": "https://images.stockx.com/images/Air-Jordan-41-PF-Amethyst.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1792702040",
-      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-jordan-41-pf-amethyst",
-      "sku": "IR1965-002",
-      "colorway": "Black/Concord",
-      "ic": "2026-11-28"
-    },
-    {
-      "date": "2026-11-28",
-      "name": "Carhartt WIP x Nike Air Max Goadome Low Pack",
-      "brand": "Nike",
-      "retail_usd": 190,
-      "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/10/carhartt-wip-nike-air-max-goadome-low-2026.jpg",
-      "link": "",
-      "sf": 1,
-      "ic": "2026-11-28",
-      "tried": "2026-11-27"
-    },
-    {
-      "date": "2026-11-28",
-      "name": "Jason Williams x SLAM x Nike Zoom Hyperflight \"Platinum\"",
-      "brand": "Nike",
-      "retail_usd": 170,
-      "image": "https://images.stockx.com/images/Nike-Zoom-Hyperflight-Jason-Williams-x-SLAM-Platinum.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1792701909",
-      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-zoom-hyperflight-jason-williams-x-slam-platinum",
-      "sku": "JA7720-001",
-      "colorway": "Metallic Silver/Field Purple-Black-White-Ice",
-      "ic": "2026-11-22"
-    },
-    {
-      "date": "2026-11-28",
-      "name": "Jordan 6 Rings Winterized \"Cobalt Blue\"",
-      "brand": "Jordan",
-      "retail_usd": 200,
-      "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/10/jordan-6-rings-winterized-cobalt-blue-IX8456-479.jpg",
-      "link": "",
-      "sku": "IX8456-479",
-      "colorway": "Cobalt Blue/Anthracite-Vast Grey-Varsity Maize",
-      "sf": 1,
-      "ic": "2026-11-28",
-      "tried": "2026-11-27"
-    },
-    {
-      "date": "2026-11-28",
-      "name": "Kyle Wilson x Nike SB Air Max 95",
-      "brand": "Nike",
-      "retail_usd": 190,
-      "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/10/kyle-wilson-nike-sb-air-max-95-HF7545-003.jpg",
-      "link": "",
-      "sku": "HF7545-003",
-      "colorway": "Black/Stadium Green-Light Lemon Twist-Varsity Maize",
-      "sf": 1,
-      "ic": "2026-11-28",
-      "tried": "2026-11-27"
-    },
-    {
-      "date": "2026-11-28",
-      "name": "Nike Air Foamposite Pro \"FSU\"",
-      "brand": "Nike",
-      "retail_usd": 240,
-      "image": "https://images.stockx.com/images/Nike-Air-Foamposite-Pro-College-Football-Pack-FSU.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1790108033",
-      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-air-foamposite-pro-college-football-pack-fsu",
-      "sku": "IX2095-600",
-      "ic": "2026-11-23"
-    },
-    {
-      "date": "2026-11-28",
-      "name": "Nike Air Max Plus \"Cool Grey Diffused Blue\"",
-      "brand": "Nike",
-      "retail_usd": 190,
-      "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/10/nike-air-max-plus-cool-grey-diffused-blue-IQ6605-001.jpg",
-      "link": "",
-      "sku": "IQ6605-001",
-      "colorway": "Black/Cool Grey-Diffused Blue",
-      "sf": 1,
-      "ic": "2026-11-28",
-      "tried": "2026-11-27"
-    },
-    {
-      "date": "2026-11-28",
-      "name": "Nike Caitlin 1 \"Warning Code\"",
-      "brand": "Nike",
-      "retail_usd": 140,
-      "image": "https://images.stockx.com/images/Nike-Caitlin-1-Yellow-Zest-Womens-2.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1790961855",
-      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-caitlin-1-yellow-zest-womens",
-      "sku": "IH7423-700",
-      "colorway": "Yellow Zest/Racer Blue-Soft Yellow",
-      "ic": "2026-11-28"
-    },
-    {
-      "date": "2026-11-28",
-      "name": "Nike KD 6 \"Aunt Pearl\" 2026",
-      "brand": "Nike",
-      "retail_usd": null,
-      "image": "https://images.stockx.com/images/Nike-KD-6-Aunt-Pearl-Product.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1787520112",
-      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fkd-6-aunt-pearl",
-      "ic": "2026-11-28",
-      "sku": "618216-600"
-    },
-    {
-      "date": "2026-11-28",
-      "name": "Nike SB Dunk Low \"Green Patent\"",
-      "brand": "Nike",
-      "retail_usd": 130,
-      "image": "https://images.stockx.com/images/Nike-Air-Force-1-Low-07-Kelly-Green-Patent-Womens-Product.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1744664899",
-      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-air-force-1-low-07-kelly-green-patent-womens",
-      "sku": "IQ0431-300",
-      "colorway": "Black Spruce/Metallic Gold-Black-Bright Ceramic",
-      "ic": "2026-11-28"
-    },
-    {
-      "date": "2026-11-28",
-      "name": "Slam Jam x Nike Air Max 97",
-      "brand": "Nike",
-      "retail_usd": null,
-      "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/10/slam-jam-nike-air-max-97-2026.jpg",
-      "link": "",
-      "sf": 1,
-      "ic": "2026-11-28",
-      "tried": "2026-11-27"
-    },
-    {
-      "date": "2026-11-28",
-      "name": "Social Status x Air Jordan 1 Low OG",
-      "brand": "Jordan",
-      "retail_usd": null,
-      "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/02/social-status-air-jordan-1-low-og-2026.jpg",
-      "link": "",
-      "sf": 1,
-      "ic": "2026-11-28",
-      "tried": "2026-11-27"
-    },
-    {
-      "date": "2026-11-28",
-      "name": "Victory Lap x Nike Air Force 1 Mid",
-      "brand": "Nike",
-      "retail_usd": 140,
-      "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/10/victory-lap-nike-air-force-1-mid-black-JA7806-001.jpg",
-      "link": "",
-      "sku": "JA7806-001",
-      "colorway": "Black/Light Crimson",
-      "sf": 1,
-      "ic": "2026-11-22",
-      "tried": "2026-11-28"
-    },
     {
       "date": "2026-11-29",
       "name": "HOMERUN NYC x Nike Air Trainer SC Low",
@@ -298,6 +149,17 @@
     },
     {
       "date": "2026-12-05",
+      "name": "Nike Caitlin 1 PVD \"Warning Code\"",
+      "brand": "Nike",
+      "retail_usd": 140,
+      "image": "https://images.stockx.com/images/Nike-Caitlin-1-PVD-Warning-Code-Womens.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1793823722",
+      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-caitlin-1-pvd-warning-code-womens",
+      "sku": "JF3474-700",
+      "colorway": "Yellow Zest/Racer Blue-Soft Yellow",
+      "ic": "2026-11-29"
+    },
+    {
+      "date": "2026-12-05",
       "name": "Nike Kobe AD Protro \"Laser Orange\"",
       "brand": "Nike",
       "retail_usd": 155,
@@ -305,7 +167,7 @@
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-kobe-a-d-protro-laser-orange",
       "sku": "IO8233-800",
       "colorway": "Laser Orange/Safety Orange",
-      "ic": "2026-11-22"
+      "ic": "2026-11-29"
     },
     {
       "date": "2026-12-05",
@@ -328,7 +190,7 @@
       "colorway": "Dark Brown/Frozen Green",
       "sf": 1,
       "ic": "2026-11-28",
-      "tried": "2026-11-27"
+      "tried": "2026-11-29"
     },
     {
       "date": "2026-12-05",
@@ -361,7 +223,7 @@
       "retail_usd": null,
       "image": "https://images.stockx.com/images/adidas-Adistar-Control-5-Unheardof-Doggy-Runner-Otto.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1794949287",
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fadidas-adistar-control-5-unheardof-doggy-runner-otto",
-      "ic": "2026-11-22",
+      "ic": "2026-11-29",
       "sku": "LA8971"
     },
     {
@@ -394,7 +256,7 @@
       "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/08/jaide-air-jordan-1-low-og-2026-1.jpg",
       "link": "",
       "sf": 1,
-      "ic": "2026-11-22",
+      "ic": "2026-11-29",
       "tried": "2026-11-28"
     },
     {
@@ -404,7 +266,7 @@
       "retail_usd": null,
       "image": "https://images.stockx.com/images/Nike-Kobe-3-Low-Protro-Arancia-Jalen-Brunson-PE.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1792696457",
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-kobe-3-low-protro-arancia-jalen-brunson-pe",
-      "ic": "2026-11-22",
+      "ic": "2026-11-29",
       "sku": "JA7845-800"
     },
     {
@@ -416,7 +278,7 @@
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-air-foamposite-one-floral",
       "sku": "AA3963-002",
       "colorway": "Black/Metallic Gold-Black",
-      "ic": "2026-11-22"
+      "ic": "2026-11-29"
     },
     {
       "date": "2026-12-11",
@@ -425,7 +287,7 @@
       "retail_usd": 110,
       "image": "",
       "link": "",
-      "tried": "2026-11-27"
+      "tried": "2026-11-29"
     },
     {
       "date": "2026-12-11",
@@ -446,7 +308,7 @@
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-dunk-low-sp-apb-midnight-navy",
       "sku": "IQ8497-900",
       "colorway": "Multi-Color/Midnight Navy",
-      "ic": "2026-11-22"
+      "ic": "2026-11-29"
     },
     {
       "date": "2026-12-12",
@@ -455,7 +317,7 @@
       "retail_usd": null,
       "image": "https://images.stockx.com/images/Air-Jordan-11-Retro-Space-Jam-2026.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1794501875",
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-jordan-11-retro-space-jam-2026",
-      "ic": "2026-11-22",
+      "ic": "2026-11-29",
       "sku": "CT8012-900"
     },
     {
@@ -468,8 +330,8 @@
       "sku": "IU7852-300",
       "colorway": "Green Apple/Bright Cactus-Varsity Red-Imperial Blue",
       "sf": 1,
-      "ic": "2026-11-22",
-      "tried": "2026-11-27"
+      "ic": "2026-11-29",
+      "tried": "2026-11-29"
     },
     {
       "date": "2026-12-14",
@@ -482,7 +344,7 @@
       "colorway": "Purple Aura/Amarillo-Valor Blue-Black",
       "sf": 1,
       "ic": "2026-11-26",
-      "tried": "2026-11-26"
+      "tried": "2026-11-29"
     },
     {
       "date": "2026-12-14",
@@ -514,8 +376,8 @@
       "sku": "IU5238-500",
       "colorway": "Cave Purple/Dark Raisin-Purple Dynasty",
       "sf": 1,
-      "ic": "2026-11-22",
-      "tried": "2026-11-27"
+      "ic": "2026-11-29",
+      "tried": "2026-11-29"
     },
     {
       "date": "2026-12-18",
@@ -528,7 +390,7 @@
       "colorway": "Team Scarlet/Deep Royal Blue",
       "sf": 1,
       "ic": "2026-11-24",
-      "tried": "2026-11-27"
+      "tried": "2026-11-29"
     },
     {
       "date": "2026-12-18",
@@ -550,7 +412,7 @@
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-jordan-4-retro-rust-pink-thunder-womens",
       "sku": "HV0823-001",
       "colorway": "Black/White-Rust Pink",
-      "ic": "2026-11-22"
+      "ic": "2026-11-29"
     },
     {
       "date": "2026-12-19",
@@ -570,36 +432,33 @@
       "name": "Fly Streetwear x Nike SB Air Force 1 Low \"University Gold\"",
       "brand": "Nike",
       "retail_usd": 120,
-      "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/08/fly-streetwear-nike-sb-air-force-1-low-photon-dust-university-gold-release-info.jpg",
-      "link": "",
+      "image": "https://images.stockx.com/images/Nike-Air-Force-1-Low-07-Ballistic-Mesh-Black-University-Gold-Product.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1738193358",
+      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-air-force-1-low-07-ballistic-mesh-black-university-gold",
       "sku": "IV5289-001",
       "colorway": "Photon Dust/University Gold",
-      "sf": 1,
-      "ic": "2026-11-22"
+      "ic": "2026-11-29"
     },
     {
       "date": "2026-12-19",
       "name": "Nike Air Zoom Flight The Glove \"Royal Blue\"",
       "brand": "Nike",
       "retail_usd": 170,
-      "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/09/nike-zoom-flight-the-glove-royal-blue-white-2026-JA3823-463.jpg",
-      "link": "",
+      "image": "https://images.stockx.com/images/Nike-Air-Zoom-Upturn-SC-Deep-Royal-Blue-White-Racer-Blue-Black.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1743715279",
+      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-air-zoom-upturn-sc-deep-royal-blue-white-racer-blue-black",
       "sku": "JA3823-463",
       "colorway": "Royal Blue/Black-White",
-      "sf": 1,
-      "ic": "2026-11-22"
+      "ic": "2026-11-29"
     },
     {
       "date": "2026-12-19",
       "name": "Nike GT Future \"Triple Black\"",
       "brand": "Nike",
       "retail_usd": 210,
-      "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/09/nike-gt-future-triple-black-FZ5590-004.jpg",
-      "link": "",
+      "image": "https://images.stockx.com/images/Nike-GT-Future-Triple-Black-2.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1794255463",
+      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-gt-future-triple-black",
       "sku": "FZ5590-004",
       "colorway": "Black/Black-Black",
-      "sf": 1,
-      "ic": "2026-11-22"
+      "ic": "2026-11-29"
     },
     {
       "date": "2026-12-19",
@@ -630,11 +489,10 @@
       "name": "adidas Anthony Edwards 3 \"Ant-Man\"",
       "brand": "adidas",
       "retail_usd": 130,
-      "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/11/adidas-anthony-edwards-ae-3-ant-man-HP4712.jpg",
-      "link": "",
+      "image": "https://images.stockx.com/images/adidas-AE-3-Marvel-Avengers-Ant-Man.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1794346207",
+      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fadidas-ae-3-marvel-avengers-ant-man",
       "sku": "HP4712",
       "colorway": "Black/White-Red",
-      "sf": 1,
       "ic": "2026-11-26"
     },
     {
@@ -647,7 +505,7 @@
       "sku": "IH7423-601",
       "colorway": "University Red/White-University Gold-Black-Metallic Silver-Racer Blue",
       "sf": 1,
-      "ic": "2026-11-22"
+      "ic": "2026-11-29"
     },
     {
       "date": "2026-12-23",
@@ -659,7 +517,7 @@
       "sku": "IX8627-010",
       "colorway": "Black/Sail-Anthracite",
       "sf": 1,
-      "ic": "2026-11-22"
+      "ic": "2026-11-29"
     },
     {
       "date": "2026-12-24",
@@ -669,7 +527,7 @@
       "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/05/air-jordan-8-knicks-IX8479-010.jpg",
       "link": "",
       "sf": 1,
-      "ic": "2026-11-22"
+      "ic": "2026-11-29"
     },
     {
       "date": "2026-12-25",
@@ -679,7 +537,7 @@
       "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/07/nike-kobe-6-protro-coals-IO6261-001-1.jpg",
       "link": "",
       "sf": 1,
-      "ic": "2026-11-22"
+      "ic": "2026-11-29"
     },
     {
       "date": "2026-12-26",
@@ -689,7 +547,7 @@
       "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/02/air-jordan-4-bin-23-JA3588-200-release-info.jpg",
       "link": "",
       "sf": 1,
-      "ic": "2026-11-22"
+      "ic": "2026-11-29"
     },
     {
       "date": "2026-12-26",
@@ -725,7 +583,7 @@
       "sku": "IQ0145-600",
       "colorway": "Light Crimson/Metallic Gold-Green Glow",
       "sf": 1,
-      "ic": "2026-11-22"
+      "ic": "2026-11-29"
     },
     {
       "date": "2026-12-26",
@@ -755,7 +613,7 @@
       "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/01/air-jordan-3-middle-east-IX6986-047.jpg",
       "link": "",
       "sf": 1,
-      "ic": "2026-11-22"
+      "ic": "2026-11-29"
     },
     {
       "date": "2026-12-31",
@@ -765,7 +623,7 @@
       "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/10/corteiz-nike-shox-r419-pack-2026.jpg",
       "link": "",
       "sf": 1,
-      "ic": "2026-11-22"
+      "ic": "2026-11-29"
     },
     {
       "date": "2026-12-31",
