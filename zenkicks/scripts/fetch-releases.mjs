@@ -6,6 +6,7 @@
 // Free KicksDB plan: release dates are hidden, so the release calendar
 // (names, dates, prices) lives in data/releases.json and you add new drops
 // there. This script then:
+//   -. saves the latest Zenkicks TikTok videos (scripts/fetch-videos.mjs),
 //   0. adds newly announced drops from SneakerFiles (scripts/discover-drops.mjs),
 //   1. removes drops that already happened,
 //   2. finds a StockX photo for any drop that has no photo yet,
@@ -17,6 +18,7 @@
 // =====================================================================
 import { readFile, writeFile } from 'node:fs/promises';
 import { discoverDrops } from './discover-drops.mjs';
+import { videos } from './fetch-videos.mjs';
 
 const KEY = process.env.KICKSDB_API_KEY;
 const API = 'https://api.kicks.dev/v3';
@@ -27,6 +29,10 @@ const MAX_CATALOG_LOOKUPS = 5; // popular pairs (what's hot + drops in the next 
 const PHOTO_WINDOW_DAYS = 21;  // StockX rarely has a photo for drops further away; skipping them saves free-plan requests
 // free plan = 1,000 requests/month; worst case per day is 12 + 1 + 6 + 5 = 24 (about 720 a month)
 const daysSince = (ymd) => (Date.parse(today) - Date.parse(ymd)) / 86400000;
+
+// Zenkicks TV (latest TikTok videos): needs no key, so it runs first
+try { const v = await videos(today); console.log(`Videos: ${v.count} listed, ${v.covers} with cover${v.changed ? '' : ' (no change)'}.`); }
+catch (e) { console.log('Video step skipped:', e.message); }
 
 if (!KEY) { console.log('No KICKSDB_API_KEY set; keeping current data.'); process.exit(0); }
 
