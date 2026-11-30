@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "source": "SneakerFiles & Sneaker News release calendars (curated weekly); photos from KicksDB (StockX)",
   "items": [
     {
@@ -282,6 +282,14 @@
       "sku": "LA8971"
     },
     {
+      "date": "2026-12-05",
+      "name": "Victor Victor x Nike Air Force 1 '01 \"Black\"",
+      "brand": "Nike",
+      "retail_usd": null,
+      "image": "",
+      "link": ""
+    },
+    {
       "date": "2026-12-10",
       "name": "Nike Kobe 10 Protro \"Duke\" PE",
       "brand": "Nike",
@@ -411,6 +419,14 @@
       "sku": "100301694",
       "colorway": "White/Green",
       "ic": "2026-11-26"
+    },
+    {
+      "date": "2026-12-15",
+      "name": "Nike Vaporposite Pro \"Mummy Duck\"",
+      "brand": "Nike",
+      "retail_usd": 200,
+      "image": "",
+      "link": ""
     },
     {
       "date": "2026-12-17",
