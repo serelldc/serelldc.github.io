@@ -22,7 +22,17 @@
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-jordan-3-retro-middle-east",
       "sku": "IX6986-047",
       "colorway": "Soft Pearl/Mink Brown-Light Orewood Brown-Pomegranate",
-      "ic": "2026-11-29"
+      "ic": "2026-11-29",
+      "uae": {
+        "where": [
+          {
+            "name": "Jordan Store Dubai Mall",
+            "url": "https://houseofheat.co/jordan/air-jordan-3-middle-east",
+            "how": "In store, 10 AM"
+          }
+        ],
+        "note": "Single-source report (House of Heat), also select Nike stores in the region"
+      }
     },
     {
       "date": "2026-11-30",
