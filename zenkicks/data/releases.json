@@ -3,17 +3,6 @@
   "source": "SneakerFiles & Sneaker News release calendars (curated weekly); photos from KicksDB (StockX)",
   "items": [
     {
-      "date": "2026-11-29",
-      "name": "HOMERUN NYC x Nike Air Trainer SC Low",
-      "brand": "Nike",
-      "retail_usd": 120,
-      "image": "https://images.stockx.com/images/Nike-Air-Max-Plus-homerun-NYC.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1763675306",
-      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-air-max-plus-homerun-nyc",
-      "sku": "IV5571-001",
-      "colorway": "Black/Base Grey",
-      "ic": "2026-11-28"
-    },
-    {
       "date": "2026-11-30",
       "name": "Air Jordan 3 \"Middle East\"",
       "brand": "Jordan",
@@ -71,9 +60,9 @@
       "name": "Nike Ja 4 \"Wheat\"",
       "brand": "Nike",
       "retail_usd": 130,
-      "image": "",
-      "link": "",
-      "tried": "2026-11-28"
+      "image": "https://images.stockx.com/images/Nike-Ja-4-Wheat.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1795641663",
+      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-ja-4-wheat",
+      "sku": "IM4135-701"
     },
     {
       "date": "2026-12-01",
@@ -93,7 +82,7 @@
       "retail_usd": null,
       "image": "",
       "link": "",
-      "tried": "2026-11-28"
+      "tried": "2026-11-30"
     },
     {
       "date": "2026-12-03",
@@ -136,7 +125,7 @@
       "image": "https://images.stockx.com/images/New-Balance-574-Grey-White-Light-Blue-Gum-Product.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1738193358",
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnew-balance-574-grey-white-light-blue-gum",
       "sku": "U574SG2",
-      "ic": "2026-11-23"
+      "ic": "2026-11-30"
     },
     {
       "date": "2026-12-04",
@@ -266,7 +255,7 @@
       "link": "",
       "sf": 1,
       "ic": "2026-11-28",
-      "tried": "2026-11-28"
+      "tried": "2026-11-30"
     },
     {
       "date": "2026-12-05",
@@ -279,7 +268,7 @@
       "colorway": "Neutral Grey/French Blue-Chile Red",
       "sf": 1,
       "ic": "2026-11-24",
-      "tried": "2026-11-28"
+      "tried": "2026-11-30"
     },
     {
       "date": "2026-12-05",
@@ -297,7 +286,8 @@
       "brand": "Nike",
       "retail_usd": null,
       "image": "",
-      "link": ""
+      "link": "",
+      "tried": "2026-11-30"
     },
     {
       "date": "2026-12-10",
@@ -319,7 +309,7 @@
       "link": "",
       "sku": "IU0737-001",
       "colorway": "Black/Black-Pink Prime-Clear Jade",
-      "tried": "2026-11-28"
+      "tried": "2026-11-30"
     },
     {
       "date": "2026-12-11",
@@ -330,7 +320,7 @@
       "link": "",
       "sf": 1,
       "ic": "2026-11-29",
-      "tried": "2026-11-28"
+      "tried": "2026-11-30"
     },
     {
       "date": "2026-12-11",
@@ -435,8 +425,9 @@
       "name": "Nike Vaporposite Pro \"Mummy Duck\"",
       "brand": "Nike",
       "retail_usd": 200,
-      "image": "",
-      "link": ""
+      "image": "https://images.stockx.com/images/Nike-Vaporposite-Pro-Mummy-Duck.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1793655887",
+      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-vaporposite-pro-mummy-duck",
+      "sku": "JF3430-001"
     },
     {
       "date": "2026-12-17",
@@ -445,7 +436,7 @@
       "retail_usd": null,
       "image": "",
       "link": "",
-      "tried": "2026-11-28"
+      "tried": "2026-11-30"
     },
     {
       "date": "2026-12-18",
@@ -516,8 +507,8 @@
       "sku": "JJ7564-200",
       "colorway": "Flax/Gum Medium Brown-University Gold-Pine Green",
       "sf": 1,
-      "ic": "2026-11-23",
-      "tried": "2026-11-28"
+      "ic": "2026-11-30",
+      "tried": "2026-11-30"
     },
     {
       "date": "2026-12-19",
@@ -561,7 +552,7 @@
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-kobe-3-low-protro-dynamic-yellow",
       "sku": "IV7127-700",
       "colorway": "Dynamic Yellow/Field Purple",
-      "ic": "2026-11-23"
+      "ic": "2026-11-30"
     },
     {
       "date": "2026-12-19",
@@ -574,7 +565,7 @@
       "colorway": "Black/Multi-Color",
       "sf": 1,
       "ic": "2026-11-26",
-      "tried": "2026-11-28"
+      "tried": "2026-11-30"
     },
     {
       "date": "2026-12-19",
@@ -597,7 +588,8 @@
       "sku": "IH7423-601",
       "colorway": "University Red/White-University Gold-Black-Metallic Silver-Racer Blue",
       "sf": 1,
-      "ic": "2026-11-29"
+      "ic": "2026-11-29",
+      "tried": "2026-11-30"
     },
     {
       "date": "2026-12-23",
@@ -755,7 +747,7 @@
       "sku": "IO6262-600",
       "colorway": "Laser Crimson/Silver-Obsidian",
       "sf": 1,
-      "ic": "2026-11-23"
+      "ic": "2026-11-30"
     },
     {
       "date": "2027-01-02",
@@ -777,7 +769,7 @@
       "sku": "IH7423-001",
       "colorway": "Black/Metallic Silver-Racer Blue",
       "sf": 1,
-      "ic": "2026-11-23"
+      "ic": "2026-11-30"
     },
     {
       "date": "2027-01-15",
@@ -798,7 +790,7 @@
       "link": "",
       "sku": "IX0206-001",
       "sf": 1,
-      "ic": "2026-11-23"
+      "ic": "2026-11-30"
     },
     {
       "date": "2027-01-16",
@@ -820,7 +812,7 @@
       "sku": "IH7423-301",
       "colorway": "Emerald Rise/Varsity Maize-Dusty Cactus-Midnight Navy-Metallic Silver",
       "sf": 1,
-      "ic": "2026-11-23"
+      "ic": "2026-11-30"
     },
     {
       "date": "2027-01-16",
@@ -830,7 +822,7 @@
       "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/10/nike-doernbecher-freestyle-22-collection-2027.jpg",
       "link": "",
       "sf": 1,
-      "ic": "2026-11-23"
+      "ic": "2026-11-30"
     },
     {
       "date": "2027-01-16",
@@ -842,7 +834,7 @@
       "sku": "JF1792-300",
       "colorway": "Pine Green/Stealth-Vast Grey",
       "sf": 1,
-      "ic": "2026-11-23"
+      "ic": "2026-11-30"
     },
     {
       "date": "2027-01-17",
@@ -876,7 +868,7 @@
       "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/04/air-jordan-12-obsidian-CT8013-401-2027-release-info.jpg",
       "link": "",
       "sf": 1,
-      "ic": "2026-11-23"
+      "ic": "2026-11-30"
     },
     {
       "date": "2027-01-23",
