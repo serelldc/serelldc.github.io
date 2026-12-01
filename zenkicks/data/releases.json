@@ -1,88 +1,17 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-02",
   "source": "SneakerFiles & Sneaker News release calendars (curated weekly); photos from KicksDB (StockX)",
   "items": [
     {
-      "date": "2026-11-30",
-      "name": "Air Jordan 3 \"Middle East\"",
-      "brand": "Jordan",
-      "retail_usd": 215,
-      "image": "https://images.stockx.com/images/Air-Jordan-3-Retro-Middle-East.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1790970044",
-      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-jordan-3-retro-middle-east",
-      "sku": "IX6986-047",
-      "colorway": "Soft Pearl/Mink Brown-Light Orewood Brown-Pomegranate",
-      "ic": "2026-11-29",
-      "uae": {
-        "where": [
-          {
-            "name": "Jordan Store Dubai Mall",
-            "url": "https://houseofheat.co/jordan/air-jordan-3-middle-east",
-            "how": "In store, 10 AM"
-          }
-        ],
-        "note": "Single-source report (House of Heat), also select Nike stores in the region"
-      }
-    },
-    {
-      "date": "2026-11-30",
-      "name": "Well Off Forever x Nike Air DT Proto 92",
-      "brand": "Nike",
-      "retail_usd": 180,
-      "image": "https://images.stockx.com/images/Nike-Air-Diamond-Turf-Proto-92-Well-Off-Forever.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1792701907",
-      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-air-diamond-turf-proto-92-well-off-forever",
-      "sku": "JF7593-100",
-      "colorway": "White/Metallic Gold-Off Noir",
-      "ic": "2026-11-28"
-    },
-    {
-      "date": "2026-11-30",
-      "name": "adidas Anthony Edwards 3 \"Ant-Man\"",
-      "brand": "adidas",
-      "retail_usd": 150,
-      "image": "https://images.stockx.com/images/adidas-AE-3-Marvel-Avengers-Ant-Man.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1794346207",
-      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fadidas-ae-3-marvel-avengers-ant-man",
-      "sku": "HP4712",
-      "colorway": "Black/White-Red",
-      "ic": "2026-11-29"
-    },
-    {
-      "date": "2026-12-01",
-      "name": "New Balance 991v2 Made in UK \"Plum\"",
-      "brand": "New Balance",
-      "retail_usd": 250,
-      "image": "https://images.stockx.com/images/New-Balance-991v2-MiUK-Grounded-depths-Black-Plum.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1795037595",
-      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnew-balance-991v2-miuk-grounded-depths-black-plum",
-      "sku": "U991WP2",
-      "ic": "2026-11-24"
-    },
-    {
-      "date": "2026-12-01",
-      "name": "Nike Ja 4 \"Wheat\"",
-      "brand": "Nike",
-      "retail_usd": 130,
-      "image": "https://images.stockx.com/images/Nike-Ja-4-Wheat.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1795641663",
-      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-ja-4-wheat",
-      "sku": "IM4135-701"
-    },
-    {
-      "date": "2026-12-01",
-      "name": "Nike LeBron 24 \"Chosen 1s\"",
+      "date": "2026-12-02",
+      "name": "Paige Bueckers x Nike GT Cut 4 \"Baja Blast\"",
       "brand": "Nike",
       "retail_usd": 200,
-      "image": "https://images.stockx.com/images/Nike-LeBron-24-Chosen-1s.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1795123396",
-      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-lebron-24-chosen-1s",
-      "sku": "IO8201-700",
-      "colorway": "Tour Yellow/Midnight Navy-White-Metallic Gold",
-      "ic": "2026-11-28"
-    },
-    {
-      "date": "2026-12-01",
-      "name": "adidas Believe That 1 \"White Core Black Pure Ruby\"",
-      "brand": "adidas",
-      "retail_usd": null,
-      "image": "",
-      "link": "",
-      "tried": "2026-11-30"
+      "image": "https://images.stockx.com/images/Nike-Air-Zoom-GT-Cut-4-Paige-Bueckers-Baja-Blast.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1793823723",
+      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-air-zoom-gt-cut-4-paige-bueckers-baja-blast",
+      "sku": "IX2113-300",
+      "colorway": "Emerald Rise/Turbo Green-Gym Pink-Black",
+      "ic": "2026-12-02"
     },
     {
       "date": "2026-12-03",
@@ -172,13 +101,26 @@
     },
     {
       "date": "2026-12-04",
+      "name": "adidas Anthony Edwards 3 \"Dr. Doom\"",
+      "brand": "adidas",
+      "retail_usd": 150,
+      "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/11/adidas-anthony-edwards-ae-3-doctor-doom-HP4158.jpg",
+      "link": "",
+      "sku": "HP4158",
+      "colorway": "Green/White-Black",
+      "sf": 1,
+      "ic": "2026-12-02",
+      "tried": "2026-12-02"
+    },
+    {
+      "date": "2026-12-04",
       "name": "adidas ZX 8000 \"Made In Germany\"",
       "brand": "adidas",
       "retail_usd": 230,
       "image": "https://images.stockx.com/images/adidas-ZX-8000-Made-in-Germany-Off-White-Pink-Court-Green.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1782762854",
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fadidas-zx-8000-made-in-germany-off-white-pink-court-green",
       "sku": "KI4726",
-      "ic": "2026-11-25"
+      "ic": "2026-12-02"
     },
     {
       "date": "2026-12-05",
@@ -231,7 +173,7 @@
       "image": "https://images.stockx.com/images/adidas-Adistar-Jellyfish-Pharrell-Williams-Auburn-Timber.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1783369319",
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fadidas-adistar-jellyfish-pharrell-williams-auburn-timber",
       "sku": "KK2889",
-      "ic": "2026-11-25"
+      "ic": "2026-12-02"
     },
     {
       "date": "2026-12-05",
@@ -244,7 +186,7 @@
       "colorway": "Dark Brown/Frozen Green",
       "sf": 1,
       "ic": "2026-11-28",
-      "tried": "2026-11-29"
+      "tried": "2026-12-02"
     },
     {
       "date": "2026-12-05",
@@ -255,7 +197,7 @@
       "link": "",
       "sf": 1,
       "ic": "2026-11-28",
-      "tried": "2026-11-30"
+      "tried": "2026-12-02"
     },
     {
       "date": "2026-12-05",
@@ -267,8 +209,8 @@
       "sku": "IW1290-001",
       "colorway": "Neutral Grey/French Blue-Chile Red",
       "sf": 1,
-      "ic": "2026-11-24",
-      "tried": "2026-11-30"
+      "ic": "2026-12-02",
+      "tried": "2026-12-02"
     },
     {
       "date": "2026-12-05",
@@ -287,7 +229,7 @@
       "retail_usd": null,
       "image": "",
       "link": "",
-      "tried": "2026-11-30"
+      "tried": "2026-12-02"
     },
     {
       "date": "2026-12-10",
@@ -309,7 +251,7 @@
       "link": "",
       "sku": "IU0737-001",
       "colorway": "Black/Black-Pink Prime-Clear Jade",
-      "tried": "2026-11-30"
+      "tried": "2026-12-02"
     },
     {
       "date": "2026-12-11",
@@ -320,7 +262,7 @@
       "link": "",
       "sf": 1,
       "ic": "2026-11-29",
-      "tried": "2026-11-30"
+      "tried": "2026-12-02"
     },
     {
       "date": "2026-12-11",
@@ -350,7 +292,7 @@
       "retail_usd": 110,
       "image": "",
       "link": "",
-      "tried": "2026-11-29"
+      "tried": "2026-12-02"
     },
     {
       "date": "2026-12-11",
@@ -382,6 +324,18 @@
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-jordan-11-retro-space-jam-2026",
       "ic": "2026-11-29",
       "sku": "CT8012-900"
+    },
+    {
+      "date": "2026-12-12",
+      "name": "Nike Caitlin 1 \"Purple Venom\"",
+      "brand": "Nike",
+      "retail_usd": 140,
+      "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/12/nike-caitlin-1-purple-venom-IH7423-500.jpg",
+      "link": "",
+      "sku": "IH7423-500",
+      "colorway": "Purple Venom/Laser Crimson",
+      "sf": 1,
+      "ic": "2026-12-02"
     },
     {
       "date": "2026-12-12",
@@ -427,7 +381,8 @@
       "retail_usd": 200,
       "image": "https://images.stockx.com/images/Nike-Vaporposite-Pro-Mummy-Duck.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1793655887",
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-vaporposite-pro-mummy-duck",
-      "sku": "JF3430-001"
+      "sku": "JF3430-001",
+      "ic": "2026-12-02"
     },
     {
       "date": "2026-12-17",
@@ -436,7 +391,7 @@
       "retail_usd": null,
       "image": "",
       "link": "",
-      "tried": "2026-11-30"
+      "tried": "2026-12-02"
     },
     {
       "date": "2026-12-18",
@@ -461,8 +416,20 @@
       "sku": "IW9834-600",
       "colorway": "Team Scarlet/Deep Royal Blue",
       "sf": 1,
-      "ic": "2026-11-24",
+      "ic": "2026-12-02",
       "tried": "2026-11-29"
+    },
+    {
+      "date": "2026-12-18",
+      "name": "Nike A'Two \"Christmas\"",
+      "brand": "Nike",
+      "retail_usd": 145,
+      "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/12/nike-atwo-christmas-JF2355-600.jpg",
+      "link": "",
+      "sku": "JF2355-600",
+      "colorway": "Bright Crimson/Electric Green-Black",
+      "sf": 1,
+      "ic": "2026-12-02"
     },
     {
       "date": "2026-12-18",
@@ -477,6 +444,30 @@
     },
     {
       "date": "2026-12-18",
+      "name": "Nike Book 2 \"Christmas\"",
+      "brand": "Nike",
+      "retail_usd": 155,
+      "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/11/nike-book-2-christmas-IO7943-600-release-info.jpg",
+      "link": "",
+      "sku": "IO7943-600",
+      "colorway": "Bright Crimson/Black-Electric Green",
+      "sf": 1,
+      "ic": "2026-12-02"
+    },
+    {
+      "date": "2026-12-18",
+      "name": "Nike Caitlin 1 \"Christmas\"",
+      "brand": "Nike",
+      "retail_usd": 140,
+      "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/12/nike-caitlin-1-christmas-JA4289-300.jpg",
+      "link": "",
+      "sku": "JA4289-300",
+      "colorway": "Electric Green/Bright Crimson-Black-Metallic Silver",
+      "sf": 1,
+      "ic": "2026-12-02"
+    },
+    {
+      "date": "2026-12-18",
       "name": "Nike GT Cut 4 \"N7\"",
       "brand": "Nike",
       "retail_usd": 210,
@@ -485,6 +476,42 @@
       "sku": "IV5677-300",
       "colorway": "Oasis Teal/Anthracite-Laser Orange-Black",
       "ic": "2026-11-29"
+    },
+    {
+      "date": "2026-12-18",
+      "name": "Nike Giannis Freak 8 \"Christmas\"",
+      "brand": "Nike",
+      "retail_usd": 125,
+      "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/12/nike-giannis-freak-8-christmas-IQ7391-600.jpg",
+      "link": "",
+      "sku": "IQ7391-600",
+      "colorway": "Bright Crimson/Electric Green-Black",
+      "sf": 1,
+      "ic": "2026-12-02"
+    },
+    {
+      "date": "2026-12-18",
+      "name": "Nike KD 19 \"Christmas\"",
+      "brand": "Nike",
+      "retail_usd": 180,
+      "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/12/nike-kd-19-christmas-IO8107-300.jpg",
+      "link": "",
+      "sku": "IO8107-300",
+      "colorway": "Electric Green/Bright Crimson-Black",
+      "sf": 1,
+      "ic": "2026-12-02"
+    },
+    {
+      "date": "2026-12-18",
+      "name": "Nike LeBron 24 \"Christmas\"",
+      "brand": "Nike",
+      "retail_usd": 200,
+      "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/11/nike-lebron-24-christmas-the-gifted-IO8205-300.jpg",
+      "link": "",
+      "sku": "IO8205-300",
+      "colorway": "Electric Green/Black-Bright Crimson-Metallic Silver",
+      "sf": 1,
+      "ic": "2026-12-02"
     },
     {
       "date": "2026-12-19",
@@ -508,7 +535,7 @@
       "colorway": "Flax/Gum Medium Brown-University Gold-Pine Green",
       "sf": 1,
       "ic": "2026-11-30",
-      "tried": "2026-11-30"
+      "tried": "2026-12-02"
     },
     {
       "date": "2026-12-19",
@@ -565,7 +592,7 @@
       "colorway": "Black/Multi-Color",
       "sf": 1,
       "ic": "2026-11-26",
-      "tried": "2026-11-30"
+      "tried": "2026-12-02"
     },
     {
       "date": "2026-12-19",
@@ -655,7 +682,7 @@
       "sku": "IZ2537-300",
       "colorway": "Electric Green/Metallic Silver-Black-Bright Crimson",
       "sf": 1,
-      "ic": "2026-11-25"
+      "ic": "2026-12-02"
     },
     {
       "date": "2026-12-26",
@@ -723,6 +750,18 @@
     },
     {
       "date": "2026-12-31",
+      "name": "Jordan Triangle \"Rui Rising\"",
+      "brand": "Jordan",
+      "retail_usd": 150,
+      "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/12/jordan-triangle-rui-rising-IV4732-100.jpg",
+      "link": "",
+      "sku": "IV4732-100",
+      "colorway": "Sail/Muslin-Beach-Infrared 23",
+      "sf": 1,
+      "ic": "2026-12-02"
+    },
+    {
+      "date": "2026-12-31",
       "name": "Nike Air Bakin \"Varsity Royal\"",
       "brand": "Nike",
       "retail_usd": null,
@@ -757,7 +796,7 @@
       "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/08/air-jordan-8-hornets-2027-JF9225-001.jpg",
       "link": "",
       "sf": 1,
-      "ic": "2026-11-25"
+      "ic": "2026-12-02"
     },
     {
       "date": "2027-01-05",
@@ -779,7 +818,7 @@
       "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/05/air-jordan-4-spotlight-black-silver-HV0823-002-2027.jpg",
       "link": "",
       "sf": 1,
-      "ic": "2026-11-25"
+      "ic": "2026-12-02"
     },
     {
       "date": "2027-01-16",
@@ -800,7 +839,19 @@
       "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/09/air-jordan-3-utility-black-fire-red-IX0198-001.jpg",
       "link": "",
       "sf": 1,
-      "ic": "2026-11-25"
+      "ic": "2026-12-02"
+    },
+    {
+      "date": "2027-01-16",
+      "name": "Air Jordan 5 \"Floridian\"",
+      "brand": "Jordan",
+      "retail_usd": 155,
+      "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/12/air-jordan-5-gs-floridian-440892-002.jpg",
+      "link": "",
+      "sku": "440892-002",
+      "colorway": "Black/Bright Citrus-Fierce Pink-Ice Blue",
+      "sf": 1,
+      "ic": "2026-12-02"
     },
     {
       "date": "2027-01-16",
@@ -886,7 +937,7 @@
       "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/06/air-jordan-4-musik-packaging-box.jpg",
       "link": "",
       "sf": 1,
-      "ic": "2026-11-25"
+      "ic": "2026-12-02"
     },
     {
       "date": "2027-02-04",
@@ -943,6 +994,18 @@
       "link": "",
       "sf": 1,
       "ic": "2026-11-28"
+    },
+    {
+      "date": "2027-02-10",
+      "name": "Fragment x Nike Book 3",
+      "brand": "Nike",
+      "retail_usd": 155,
+      "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/11/fragment-nike-book-3-JF9127-001.jpg",
+      "link": "",
+      "sku": "JF9127-001",
+      "colorway": "Black/White-Summit White",
+      "sf": 1,
+      "ic": "2026-12-02"
     }
   ]
 }
