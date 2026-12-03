@@ -17,11 +17,11 @@
     },
     "kobe": {
       "none": true,
-      "at": "2026-11-25"
+      "at": "2026-12-03"
     },
     "nike gianni's": {
       "none": true,
-      "at": "2026-11-25"
+      "at": "2026-12-03"
     },
     "jordan 1 high og true blue": {
       "title": "Jordan 1 Retro High OG True Blue",
@@ -32,11 +32,11 @@
     },
     "rebook question": {
       "none": true,
-      "at": "2026-11-25"
+      "at": "2026-12-03"
     },
     "j 1 low concord": {
       "none": true,
-      "at": "2026-11-24"
+      "at": "2026-12-03"
     },
     "jordan 1 defiant og high": {
       "title": "Jordan 1 Retro High OG Defiant Couture",
@@ -47,7 +47,7 @@
     },
     "j 1 low travis scott shy pink": {
       "none": true,
-      "at": "2026-11-24"
+      "at": "2026-12-03"
     },
     "nike zoom field jaxx travis scott leche blue": {
       "title": "Nike Zoom Field Jaxx Travis Scott Leche Blue",
@@ -127,10 +127,10 @@
     },
     "jordan 8 retro chrome (2026)": {
       "title": "Jordan 8 Retro Chrome (2026)",
-      "usd": 207,
-      "avg_usd": 258,
+      "usd": 215,
+      "avg_usd": 260,
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-jordan-8-retro-chrome-2026",
-      "at": "2026-11-23"
+      "at": "2026-12-03"
     },
     "jordan 4 retro black cat (2025)": {
       "title": "Jordan 4 Retro Black Cat (2025)",
@@ -173,26 +173,6 @@
       "avg_usd": 262,
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-jordan-11-retro-space-jam-magic-ball-womens",
       "at": "2026-11-11"
-    },
-    "gucci logo sneakers": {
-      "none": true,
-      "at": "2026-11-02"
-    },
-    "fendi flow steel blue / navy": {
-      "none": true,
-      "at": "2026-11-02"
-    },
-    "alexander mcqueen oversized sneaker black white": {
-      "none": true,
-      "at": "2026-11-02"
-    },
-    "dr. martens reeder crazy horse leather utility shoes dark brown": {
-      "none": true,
-      "at": "2026-11-02"
-    },
-    "asics hypersync cream concrete": {
-      "none": true,
-      "at": "2026-11-02"
     },
     "jordan 6 retro infrared white (2026)": {
       "title": "Jordan 6 Retro Infrared White (2026)",
@@ -441,10 +421,10 @@
     },
     "nike air force 1 low travis scott x rockstar games gta 6 white fire pink": {
       "title": "Nike Air Force 1 Low Travis Scott x Rockstar Games GTA 6 White Fire Pink",
-      "usd": 299,
-      "avg_usd": 388,
+      "usd": 278,
+      "avg_usd": 538,
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-air-force-1-low-travis-scott-x-rockstar-games-gta-6-white-fire-pink",
-      "at": "2026-11-23"
+      "at": "2026-12-03"
     },
     "nike air force 1 low travis scott x rockstar games gta 6 black fire pink": {
       "title": "Nike Air Force 1 Low Travis Scott x Rockstar Games GTA 6 White Fire Pink",
@@ -510,8 +490,19 @@
       "avg_usd": 1466,
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-jordan-3-retro-middle-east",
       "at": "2026-11-29"
+    },
+    "jordan 3 retro true blue (2026)": {
+      "title": "Jordan 3 Retro True Blue (2026)",
+      "usd": 153,
+      "avg_usd": 204,
+      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-jordan-3-retro-true-blue-2026",
+      "at": "2026-12-03"
+    },
+    "new balance 992 made in usa sport green interstellar": {
+      "none": true,
+      "at": "2026-12-03"
     }
   },
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "source": "KicksDB (StockX average resale, all sizes)"
 }

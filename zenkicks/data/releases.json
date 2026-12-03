@@ -1,18 +1,7 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "source": "SneakerFiles & Sneaker News release calendars (curated weekly); photos from KicksDB (StockX)",
   "items": [
-    {
-      "date": "2026-12-02",
-      "name": "Paige Bueckers x Nike GT Cut 4 \"Baja Blast\"",
-      "brand": "Nike",
-      "retail_usd": 200,
-      "image": "https://images.stockx.com/images/Nike-Air-Zoom-GT-Cut-4-Paige-Bueckers-Baja-Blast.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1793823723",
-      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-air-zoom-gt-cut-4-paige-bueckers-baja-blast",
-      "sku": "IX2113-300",
-      "colorway": "Emerald Rise/Turbo Green-Gym Pink-Black",
-      "ic": "2026-12-02"
-    },
     {
       "date": "2026-12-03",
       "name": "Jordan Tatum 5 \"Sunset\"",
@@ -22,7 +11,7 @@
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-jordan-tatum-5-sunset",
       "sku": "IO1746-002",
       "colorway": "Black/Clementine-Amarillo-Infrared 23",
-      "ic": "2026-11-26"
+      "ic": "2026-12-03"
     },
     {
       "date": "2026-12-03",
@@ -240,7 +229,7 @@
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-kobe-10-protro-low-duke-blue-devils",
       "sku": "JW6581-001",
       "colorway": "Black/White-Game Royal",
-      "ic": "2026-11-26"
+      "ic": "2026-12-03"
     },
     {
       "date": "2026-12-11",
@@ -302,7 +291,7 @@
       "image": "https://images.stockx.com/images/adidas-Harden-Vol-11-Lucid-Blue-White.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1794603627",
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fadidas-harden-vol-11-lucid-blue-white",
       "sku": "HQ5398",
-      "ic": "2026-11-26"
+      "ic": "2026-12-03"
     },
     {
       "date": "2026-12-12",
@@ -330,11 +319,10 @@
       "name": "Nike Caitlin 1 \"Purple Venom\"",
       "brand": "Nike",
       "retail_usd": 140,
-      "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/12/nike-caitlin-1-purple-venom-IH7423-500.jpg",
-      "link": "",
+      "image": "https://images.stockx.com/images/Nike-Caitlin-1-Purple-Venom-Womens.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1789417517",
+      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-caitlin-1-purple-venom-womens",
       "sku": "IH7423-500",
       "colorway": "Purple Venom/Laser Crimson",
-      "sf": 1,
       "ic": "2026-12-02"
     },
     {
@@ -348,7 +336,7 @@
       "colorway": "Green Apple/Bright Cactus-Varsity Red-Imperial Blue",
       "sf": 1,
       "ic": "2026-11-29",
-      "tried": "2026-11-29"
+      "tried": "2026-12-03"
     },
     {
       "date": "2026-12-14",
@@ -360,8 +348,8 @@
       "sku": "IO8201-500",
       "colorway": "Purple Aura/Amarillo-Valor Blue-Black",
       "sf": 1,
-      "ic": "2026-11-26",
-      "tried": "2026-11-29"
+      "ic": "2026-12-03",
+      "tried": "2026-12-03"
     },
     {
       "date": "2026-12-14",
@@ -372,7 +360,7 @@
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Freebok-g-unit-g6-white-green",
       "sku": "100301694",
       "colorway": "White/Green",
-      "ic": "2026-11-26"
+      "ic": "2026-12-03"
     },
     {
       "date": "2026-12-15",
@@ -398,13 +386,11 @@
       "name": "CPFM x Nike Flea 1 \"Cave Purple\"",
       "brand": "Nike",
       "retail_usd": 180,
-      "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/11/cactus-plant-flea-market-nike-cpfm-air-flea-1-cave-purple-IU5238-500.jpg",
-      "link": "",
+      "image": "https://images.stockx.com/images/Nike-CPFM-Flea-1-Cactus-Plant-Flea-Market-Cave-Purple.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1795557141",
+      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-cpfm-flea-1-cactus-plant-flea-market-cave-purple",
       "sku": "IU5238-500",
       "colorway": "Cave Purple/Dark Raisin-Purple Dynasty",
-      "sf": 1,
-      "ic": "2026-11-29",
-      "tried": "2026-11-29"
+      "ic": "2026-11-29"
     },
     {
       "date": "2026-12-18",
@@ -417,18 +403,17 @@
       "colorway": "Team Scarlet/Deep Royal Blue",
       "sf": 1,
       "ic": "2026-12-02",
-      "tried": "2026-11-29"
+      "tried": "2026-12-03"
     },
     {
       "date": "2026-12-18",
       "name": "Nike A'Two \"Christmas\"",
       "brand": "Nike",
       "retail_usd": 145,
-      "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/12/nike-atwo-christmas-JF2355-600.jpg",
-      "link": "",
+      "image": "https://images.stockx.com/images/Nike-Aja-Wilson-ATwo-Christmas-Womens.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1795641656",
+      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-aja-wilson-atwo-christmas-womens",
       "sku": "JF2355-600",
       "colorway": "Bright Crimson/Electric Green-Black",
-      "sf": 1,
       "ic": "2026-12-02"
     },
     {
@@ -440,18 +425,17 @@
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-foamposite-pro-dr-doom-2016",
       "sku": "HF0794-003",
       "colorway": "Black/White",
-      "ic": "2026-11-26"
+      "ic": "2026-12-03"
     },
     {
       "date": "2026-12-18",
       "name": "Nike Book 2 \"Christmas\"",
       "brand": "Nike",
       "retail_usd": 155,
-      "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/11/nike-book-2-christmas-IO7943-600-release-info.jpg",
-      "link": "",
+      "image": "https://images.stockx.com/images/Nike-Book-2-Christmas.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1794493787",
+      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-book-2-christmas",
       "sku": "IO7943-600",
       "colorway": "Bright Crimson/Black-Electric Green",
-      "sf": 1,
       "ic": "2026-12-02"
     },
     {
@@ -459,11 +443,10 @@
       "name": "Nike Caitlin 1 \"Christmas\"",
       "brand": "Nike",
       "retail_usd": 140,
-      "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/12/nike-caitlin-1-christmas-JA4289-300.jpg",
-      "link": "",
+      "image": "https://images.stockx.com/images/Nike-Caitlin-1-Christmas-Womens.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1795814575",
+      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-caitlin-1-christmas-womens",
       "sku": "JA4289-300",
       "colorway": "Electric Green/Bright Crimson-Black-Metallic Silver",
-      "sf": 1,
       "ic": "2026-12-02"
     },
     {
@@ -482,11 +465,10 @@
       "name": "Nike Giannis Freak 8 \"Christmas\"",
       "brand": "Nike",
       "retail_usd": 125,
-      "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/12/nike-giannis-freak-8-christmas-IQ7391-600.jpg",
-      "link": "",
+      "image": "https://images.stockx.com/images/Nike-Giannis-Freak-8-Christmas.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1795641676",
+      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-giannis-freak-8-christmas",
       "sku": "IQ7391-600",
       "colorway": "Bright Crimson/Electric Green-Black",
-      "sf": 1,
       "ic": "2026-12-02"
     },
     {
@@ -494,11 +476,10 @@
       "name": "Nike KD 19 \"Christmas\"",
       "brand": "Nike",
       "retail_usd": 180,
-      "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/12/nike-kd-19-christmas-IO8107-300.jpg",
-      "link": "",
+      "image": "https://images.stockx.com/images/Nike-KD-19-Christmas.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1795641658",
+      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-kd-19-christmas",
       "sku": "IO8107-300",
       "colorway": "Electric Green/Bright Crimson-Black",
-      "sf": 1,
       "ic": "2026-12-02"
     },
     {
@@ -506,11 +487,10 @@
       "name": "Nike LeBron 24 \"Christmas\"",
       "brand": "Nike",
       "retail_usd": 200,
-      "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/11/nike-lebron-24-christmas-the-gifted-IO8205-300.jpg",
-      "link": "",
+      "image": "https://images.stockx.com/images/Nike-LeBron-24-Christmas.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1793913182",
+      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-lebron-24-christmas",
       "sku": "IO8205-300",
       "colorway": "Electric Green/Black-Bright Crimson-Metallic Silver",
-      "sf": 1,
       "ic": "2026-12-02"
     },
     {
@@ -591,7 +571,7 @@
       "sku": "IV4920-001",
       "colorway": "Black/Multi-Color",
       "sf": 1,
-      "ic": "2026-11-26",
+      "ic": "2026-12-03",
       "tried": "2026-12-02"
     },
     {
@@ -603,7 +583,7 @@
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fadidas-ae-3-marvel-avengers-ant-man",
       "sku": "HP4712",
       "colorway": "Black/White-Red",
-      "ic": "2026-11-26"
+      "ic": "2026-12-03"
     },
     {
       "date": "2026-12-21",
@@ -635,10 +615,10 @@
       "name": "Air Jordan 8 \"Knicks\"",
       "brand": "Jordan",
       "retail_usd": 215,
-      "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/05/air-jordan-8-knicks-IX8479-010.jpg",
-      "link": "",
-      "sf": 1,
-      "ic": "2026-11-29"
+      "image": "https://images.stockx.com/images/Air-Jordan-8-Retro-Knicks.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1792704196",
+      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-jordan-8-retro-knicks",
+      "ic": "2026-11-29",
+      "sku": "IX8479-010"
     },
     {
       "date": "2026-12-25",
@@ -670,7 +650,7 @@
       "sku": "IO1746-600",
       "colorway": "Fierce Pink/Neo Pink-Pink Pow",
       "sf": 1,
-      "ic": "2026-11-26"
+      "ic": "2026-12-03"
     },
     {
       "date": "2026-12-26",
@@ -706,7 +686,7 @@
       "sku": "IU4982-600",
       "colorway": "Varsity Red/Sail-Game Royal-Black",
       "sf": 1,
-      "ic": "2026-11-26"
+      "ic": "2026-12-03"
     },
     {
       "date": "2026-12-26",
@@ -948,7 +928,7 @@
       "link": "",
       "sku": "IO7926-002",
       "sf": 1,
-      "ic": "2026-11-26"
+      "ic": "2026-12-03"
     },
     {
       "date": "2027-02-05",
