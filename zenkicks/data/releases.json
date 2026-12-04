@@ -1,40 +1,7 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "source": "SneakerFiles & Sneaker News release calendars (curated weekly); photos from KicksDB (StockX)",
   "items": [
-    {
-      "date": "2026-12-03",
-      "name": "Jordan Tatum 5 \"Sunset\"",
-      "brand": "Jordan",
-      "retail_usd": 135,
-      "image": "https://images.stockx.com/images/Air-Jordan-Tatum-5-Sunset.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1790969934",
-      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-jordan-tatum-5-sunset",
-      "sku": "IO1746-002",
-      "colorway": "Black/Clementine-Amarillo-Infrared 23",
-      "ic": "2026-12-03"
-    },
-    {
-      "date": "2026-12-03",
-      "name": "Nike Air Bakin \"Black White\"",
-      "brand": "Nike",
-      "retail_usd": 170,
-      "image": "https://images.stockx.com/images/Nike-Air-Presto-Black-White-W-Product.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1771469878",
-      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-air-presto-black-white-w",
-      "sku": "IQ5365-001",
-      "colorway": "Black/White",
-      "ic": "2026-11-28"
-    },
-    {
-      "date": "2026-12-03",
-      "name": "Nike Ja 4 \"Code Red\"",
-      "brand": "Nike",
-      "retail_usd": 130,
-      "image": "https://images.stockx.com/images/Nike-Ja-4-Code-Red.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1792701918",
-      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-ja-4-code-red",
-      "sku": "IM4135-603",
-      "colorway": "Bright Crimson/Black-Cobalt Bliss",
-      "ic": "2026-11-29"
-    },
     {
       "date": "2026-12-04",
       "name": "New Balance Maxey v1 \"White/Light Blue\"",
@@ -99,7 +66,7 @@
       "colorway": "Green/White-Black",
       "sf": 1,
       "ic": "2026-12-02",
-      "tried": "2026-12-02"
+      "tried": "2026-12-04"
     },
     {
       "date": "2026-12-04",
@@ -175,7 +142,7 @@
       "colorway": "Dark Brown/Frozen Green",
       "sf": 1,
       "ic": "2026-11-28",
-      "tried": "2026-12-02"
+      "tried": "2026-12-04"
     },
     {
       "date": "2026-12-05",
@@ -186,7 +153,7 @@
       "link": "",
       "sf": 1,
       "ic": "2026-11-28",
-      "tried": "2026-12-02"
+      "tried": "2026-12-04"
     },
     {
       "date": "2026-12-05",
@@ -199,7 +166,7 @@
       "colorway": "Neutral Grey/French Blue-Chile Red",
       "sf": 1,
       "ic": "2026-12-02",
-      "tried": "2026-12-02"
+      "tried": "2026-12-04"
     },
     {
       "date": "2026-12-05",
@@ -218,7 +185,7 @@
       "retail_usd": null,
       "image": "",
       "link": "",
-      "tried": "2026-12-02"
+      "tried": "2026-12-04"
     },
     {
       "date": "2026-12-10",
@@ -240,7 +207,7 @@
       "link": "",
       "sku": "IU0737-001",
       "colorway": "Black/Black-Pink Prime-Clear Jade",
-      "tried": "2026-12-02"
+      "tried": "2026-12-04"
     },
     {
       "date": "2026-12-11",
@@ -251,7 +218,7 @@
       "link": "",
       "sf": 1,
       "ic": "2026-11-29",
-      "tried": "2026-12-02"
+      "tried": "2026-12-04"
     },
     {
       "date": "2026-12-11",
@@ -281,7 +248,7 @@
       "retail_usd": 110,
       "image": "",
       "link": "",
-      "tried": "2026-12-02"
+      "tried": "2026-12-04"
     },
     {
       "date": "2026-12-11",
@@ -379,7 +346,7 @@
       "retail_usd": null,
       "image": "",
       "link": "",
-      "tried": "2026-12-02"
+      "tried": "2026-12-04"
     },
     {
       "date": "2026-12-18",
@@ -515,7 +482,7 @@
       "colorway": "Flax/Gum Medium Brown-University Gold-Pine Green",
       "sf": 1,
       "ic": "2026-11-30",
-      "tried": "2026-12-02"
+      "tried": "2026-12-04"
     },
     {
       "date": "2026-12-19",
@@ -572,7 +539,7 @@
       "colorway": "Black/Multi-Color",
       "sf": 1,
       "ic": "2026-12-03",
-      "tried": "2026-12-02"
+      "tried": "2026-12-04"
     },
     {
       "date": "2026-12-19",
@@ -628,7 +595,8 @@
       "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/07/nike-kobe-6-protro-coals-IO6261-001-1.jpg",
       "link": "",
       "sf": 1,
-      "ic": "2026-11-29"
+      "ic": "2026-11-29",
+      "tried": "2026-12-04"
     },
     {
       "date": "2026-12-26",
@@ -940,7 +908,7 @@
       "sku": "JA6289-100",
       "colorway": "White/Metallic Silver-Real Pink",
       "sf": 1,
-      "ic": "2026-11-27"
+      "ic": "2026-12-04"
     },
     {
       "date": "2027-02-06",
@@ -986,6 +954,18 @@
       "colorway": "Black/White-Summit White",
       "sf": 1,
       "ic": "2026-12-02"
+    },
+    {
+      "date": "2027-02-12",
+      "name": "Air Jordan 4 \"Cave Stone Phantom\"",
+      "brand": "Jordan",
+      "retail_usd": 225,
+      "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/11/air-jordan-4-cave-stone-phantom.jpg",
+      "link": "",
+      "sku": "JA5911-289",
+      "colorway": "Cave Stone/Phantom-Dark Smoke Grey-Light Orewood Brown",
+      "sf": 1,
+      "ic": "2026-12-04"
     }
   ]
 }

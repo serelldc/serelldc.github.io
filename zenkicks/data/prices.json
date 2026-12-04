@@ -139,13 +139,6 @@
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-jordan-4-retro-black-cat-2025",
       "at": "2026-11-29"
     },
-    "nike kobe 5 protro dodgers": {
-      "title": "Nike Kobe 5 Protro Dodgers",
-      "usd": 177,
-      "avg_usd": 251,
-      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-kobe-5-protro-dodgers",
-      "at": "2026-11-03"
-    },
     "jordan 12 retro fireside": {
       "title": "Jordan 12 Retro Fireside",
       "usd": 148,
@@ -180,17 +173,6 @@
       "avg_usd": 164,
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-jordan-6-retro-infrared-white-2026",
       "at": "2026-11-13"
-    },
-    "new balance 9060 triple black": {
-      "title": "New Balance 9060 Triple Black",
-      "usd": 83,
-      "avg_usd": 117,
-      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnew-balance-9060-triple-black",
-      "at": "2026-11-03"
-    },
-    "nike sb dunk low champagne": {
-      "none": true,
-      "at": "2026-11-03"
     },
     "jordan 5 retro black university blue (2026)": {
       "title": "Jordan 5 Retro Black University Blue (2026)",
@@ -503,6 +485,6 @@
       "at": "2026-12-03"
     }
   },
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "source": "KicksDB (StockX average resale, all sizes)"
 }
