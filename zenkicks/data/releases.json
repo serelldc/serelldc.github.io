@@ -1,83 +1,7 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "source": "SneakerFiles & Sneaker News release calendars (curated weekly); photos from KicksDB (StockX)",
   "items": [
-    {
-      "date": "2026-12-04",
-      "name": "New Balance Maxey v1 \"White/Light Blue\"",
-      "brand": "New Balance",
-      "retail_usd": 120,
-      "image": "https://images.stockx.com/images/New-Balance-574-Grey-White-Light-Blue-Gum-Product.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1738193358",
-      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnew-balance-574-grey-white-light-blue-gum",
-      "sku": "U574SG2",
-      "ic": "2026-11-30"
-    },
-    {
-      "date": "2026-12-04",
-      "name": "Nike Air Max 95 Big Bubble \"7-Eleven\"",
-      "brand": "Nike",
-      "retail_usd": 190,
-      "image": "https://images.stockx.com/images/Nike-Air-Max-95-OG-Big-Bubble-7-Eleven-Product.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1786561208",
-      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-air-max-95-og-big-bubble-7-eleven",
-      "sku": "IR1944-102",
-      "colorway": "Sail/Total Orange-Sport Green-Metallic Silver",
-      "ic": "2026-11-29"
-    },
-    {
-      "date": "2026-12-04",
-      "name": "Nike Book 2 \"Christmas\"",
-      "brand": "Nike",
-      "retail_usd": 155,
-      "image": "https://images.stockx.com/images/Nike-Book-2-Christmas.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1794493787",
-      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-book-2-christmas",
-      "sku": "IO7943-600",
-      "colorway": "Bright Crimson/Black-Electric Green",
-      "ic": "2026-11-28"
-    },
-    {
-      "date": "2026-12-04",
-      "name": "Nike LeBron 24 \"Christmas\"",
-      "brand": "Nike",
-      "retail_usd": 200,
-      "image": "https://images.stockx.com/images/Nike-LeBron-24-Christmas.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1793913182",
-      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-lebron-24-christmas",
-      "sku": "IO8205-300",
-      "ic": "2026-11-28"
-    },
-    {
-      "date": "2026-12-04",
-      "name": "Nike Sabrina 4 \"Christmas\"",
-      "brand": "Nike",
-      "retail_usd": 155,
-      "image": "https://images.stockx.com/images/Nike-Sabrina-4-Christmas-Womens.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1794589485",
-      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-sabrina-4-christmas-womens",
-      "sku": "IQ0849-600",
-      "colorway": "Bright Crimson/Black-Electric Green",
-      "ic": "2026-11-28"
-    },
-    {
-      "date": "2026-12-04",
-      "name": "adidas Anthony Edwards 3 \"Dr. Doom\"",
-      "brand": "adidas",
-      "retail_usd": 150,
-      "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/11/adidas-anthony-edwards-ae-3-doctor-doom-HP4158.jpg",
-      "link": "",
-      "sku": "HP4158",
-      "colorway": "Green/White-Black",
-      "sf": 1,
-      "ic": "2026-12-02",
-      "tried": "2026-12-04"
-    },
-    {
-      "date": "2026-12-04",
-      "name": "adidas ZX 8000 \"Made In Germany\"",
-      "brand": "adidas",
-      "retail_usd": 230,
-      "image": "https://images.stockx.com/images/adidas-ZX-8000-Made-in-Germany-Off-White-Pink-Court-Green.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1782762854",
-      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fadidas-zx-8000-made-in-germany-off-white-pink-court-green",
-      "sku": "KI4726",
-      "ic": "2026-12-02"
-    },
     {
       "date": "2026-12-05",
       "name": "Air Jordan 10 \"Sacramento\"",
@@ -85,7 +9,7 @@
       "retail_usd": null,
       "image": "https://images.stockx.com/images/Air-Jordan-10-Retro-Sacramento-2026.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1793222415",
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-jordan-10-retro-sacramento-2026",
-      "ic": "2026-11-28",
+      "ic": "2026-12-05",
       "sku": "HJ6779-002"
     },
     {
@@ -141,7 +65,7 @@
       "sku": "KK2888",
       "colorway": "Dark Brown/Frozen Green",
       "sf": 1,
-      "ic": "2026-11-28",
+      "ic": "2026-12-05",
       "tried": "2026-12-04"
     },
     {
@@ -152,7 +76,7 @@
       "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/08/solefly-air-jordan-5-IU0734-001.jpg",
       "link": "",
       "sf": 1,
-      "ic": "2026-11-28",
+      "ic": "2026-12-05",
       "tried": "2026-12-04"
     },
     {
@@ -303,7 +227,7 @@
       "colorway": "Green Apple/Bright Cactus-Varsity Red-Imperial Blue",
       "sf": 1,
       "ic": "2026-11-29",
-      "tried": "2026-12-03"
+      "tried": "2026-12-05"
     },
     {
       "date": "2026-12-14",
@@ -316,7 +240,7 @@
       "colorway": "Purple Aura/Amarillo-Valor Blue-Black",
       "sf": 1,
       "ic": "2026-12-03",
-      "tried": "2026-12-03"
+      "tried": "2026-12-05"
     },
     {
       "date": "2026-12-14",
@@ -370,7 +294,7 @@
       "colorway": "Team Scarlet/Deep Royal Blue",
       "sf": 1,
       "ic": "2026-12-02",
-      "tried": "2026-12-03"
+      "tried": "2026-12-05"
     },
     {
       "date": "2026-12-18",
@@ -563,7 +487,7 @@
       "colorway": "University Red/White-University Gold-Black-Metallic Silver-Racer Blue",
       "sf": 1,
       "ic": "2026-11-29",
-      "tried": "2026-11-30"
+      "tried": "2026-12-05"
     },
     {
       "date": "2026-12-23",
@@ -575,7 +499,8 @@
       "sku": "IX8627-010",
       "colorway": "Black/Sail-Anthracite",
       "sf": 1,
-      "ic": "2026-11-29"
+      "ic": "2026-11-29",
+      "tried": "2026-12-05"
     },
     {
       "date": "2026-12-24",
@@ -603,21 +528,20 @@
       "name": "Air Jordan 4 \"BIN 23\"",
       "brand": "Jordan",
       "retail_usd": 355,
-      "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/02/air-jordan-4-bin-23-JA3588-200-release-info.jpg",
-      "link": "",
-      "sf": 1,
-      "ic": "2026-11-29"
+      "image": "https://images.stockx.com/images/Air-Jordan-4-Retro-Bin-23-2.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1792680462",
+      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-jordan-4-retro-bin-23",
+      "ic": "2026-11-29",
+      "sku": "JA3588-200"
     },
     {
       "date": "2026-12-26",
       "name": "Jordan Tatum 5 \"Fierce Pink\"",
       "brand": "Jordan",
       "retail_usd": 135,
-      "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/11/jordan-tatum-5-fierce-pink-IO1746-600.jpg",
-      "link": "",
+      "image": "https://images.stockx.com/images/Air-Jordan-Tatum-5-Fierce-Pink.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1795037626",
+      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-jordan-tatum-5-fierce-pink",
       "sku": "IO1746-600",
       "colorway": "Fierce Pink/Neo Pink-Pink Pow",
-      "sf": 1,
       "ic": "2026-12-03"
     },
     {
@@ -625,11 +549,10 @@
       "name": "Nike Ja 4 High \"Christmas\"",
       "brand": "Nike",
       "retail_usd": 180,
-      "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/11/nike-ja-4-high-christmas-iz2537-300.jpg",
-      "link": "",
+      "image": "https://images.stockx.com/images/Nike-Ja-4-High-Christmas.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1795642949",
+      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-ja-4-high-christmas",
       "sku": "IZ2537-300",
       "colorway": "Electric Green/Metallic Silver-Black-Bright Crimson",
-      "sf": 1,
       "ic": "2026-12-02"
     },
     {
@@ -637,11 +560,10 @@
       "name": "Nike KD 6 \"Christmas\"",
       "brand": "Nike",
       "retail_usd": 135,
-      "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/02/nike-kd-6-christmas-2026-IQ0145-600.jpg",
-      "link": "",
+      "image": "https://images.stockx.com/images/Nike-KD-6-Christmas-Product.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1786228553",
+      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fkd-6-christmas",
       "sku": "IQ0145-600",
       "colorway": "Light Crimson/Metallic Gold-Green Glow",
-      "sf": 1,
       "ic": "2026-11-29"
     },
     {
@@ -649,11 +571,10 @@
       "name": "Social Status x Air Jordan 1 Low OG \"Sashiko\"",
       "brand": "Jordan",
       "retail_usd": 155,
-      "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/09/social-status-air-jordan-1-low-og-sashiko-IU4982-600.jpg",
-      "link": "",
+      "image": "https://images.stockx.com/images/Air-Jordan-1-Retro-Low-OG-SP-Social-Status-Sashiko.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1795037898",
+      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-jordan-1-retro-low-og-sp-social-status-sashiko",
       "sku": "IU4982-600",
       "colorway": "Varsity Red/Sail-Game Royal-Black",
-      "sf": 1,
       "ic": "2026-12-03"
     },
     {
@@ -661,8 +582,9 @@
       "name": "Supreme x Martine Rose x Nike Dunk Low",
       "brand": "Nike",
       "retail_usd": null,
-      "image": "",
-      "link": ""
+      "image": "https://images.stockx.com/images/Nike-Dunk-Low-Supreme-Martine-Rose-Mike-Tyson-5.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1794502462",
+      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-dunk-low-supreme-martine-rose-mike-tyson",
+      "sku": "JA1868-001"
     },
     {
       "date": "2026-12-31",
@@ -919,7 +841,7 @@
       "link": "",
       "sku": "IX5170-600",
       "sf": 1,
-      "ic": "2026-11-28"
+      "ic": "2026-12-05"
     },
     {
       "date": "2027-02-06",
@@ -931,7 +853,7 @@
       "sku": "IV6795-400",
       "colorway": "Chile Red/Cobalt Bliss-Varsity Maize-Atlantic Blue-Pine Green",
       "sf": 1,
-      "ic": "2026-11-28"
+      "ic": "2026-12-05"
     },
     {
       "date": "2027-02-06",
@@ -941,7 +863,7 @@
       "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/11/nike-air-diamond-turf-2-pro-bowl-2027.jpg",
       "link": "",
       "sf": 1,
-      "ic": "2026-11-28"
+      "ic": "2026-12-05"
     },
     {
       "date": "2027-02-10",
@@ -966,6 +888,30 @@
       "colorway": "Cave Stone/Phantom-Dark Smoke Grey-Light Orewood Brown",
       "sf": 1,
       "ic": "2026-12-04"
+    },
+    {
+      "date": "2027-02-13",
+      "name": "Air Jordan 3 Flip \"Super Bowl\"",
+      "brand": "Jordan",
+      "retail_usd": null,
+      "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/05/air-jordan-3-flip-super-bowl-2027-JA7983-636.jpg",
+      "link": "",
+      "sku": "JA7983-636",
+      "colorway": "Varsity Red/Multi-Color-Multi-Color-Multi-Color",
+      "sf": 1,
+      "ic": "2026-12-05"
+    },
+    {
+      "date": "2027-02-13",
+      "name": "Air Jordan 9 \"Super Freak\"",
+      "brand": "Jordan",
+      "retail_usd": 215,
+      "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/06/air-jordan-9-super-freak-randy-moss-JK1415-100-2027.jpg",
+      "link": "",
+      "sku": "JK1415-100",
+      "colorway": "White/Multi-Color-Multi-Color-Multi-Color",
+      "sf": 1,
+      "ic": "2026-12-05"
     }
   ]
 }
