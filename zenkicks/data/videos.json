@@ -1,7 +1,12 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-12-06",
   "user": "your_sneakerheadlines",
   "items": [
+    {
+      "id": "7715804425402551558",
+      "title": "ANTA KAI 2 \"Triple Black / Onyx\" – Kyrie Irving Signature",
+      "cover": "data/videos/7715804425402551558.jpg"
+    },
     {
       "id": "7713505012516736277",
       "title": "Air Jordan 1 Mid SE \"Space Jam Hare\" – Light Smoke Grey / University Red / Varsity Royal (IZ9293-001)",
@@ -46,11 +51,6 @@
       "id": "7710564896873663764",
       "title": "Nike LeBron Witness 9 – Bright Crimson / Smoke Grey / Black (HQ8034-602)",
       "cover": "data/videos/7710564896873663764.jpg"
-    },
-    {
-      "id": "7710352142371917077",
-      "title": "Air Jordan 1 Mid – Black / White / Mocha. A close look at the red lace lock, black leather collar, Jumpman + Air tongue ",
-      "cover": "data/videos/7710352142371917077.jpg"
     }
   ]
 }

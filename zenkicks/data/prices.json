@@ -51,10 +51,10 @@
     },
     "nike zoom field jaxx travis scott leche blue": {
       "title": "Nike Zoom Field Jaxx Travis Scott Leche Blue",
-      "usd": 98,
-      "avg_usd": 131,
+      "usd": 95,
+      "avg_usd": 137,
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-zoom-field-jaxx-travis-scott-leche-blue",
-      "at": "2026-11-29"
+      "at": "2026-12-06"
     },
     "air jordan 1 zm air cmft 2 wmns university blue volt": {
       "none": true,
@@ -67,16 +67,16 @@
     "air jordan 1 high og royal reimagined": {
       "title": "Jordan 1 Retro High OG Royal Reimagined",
       "usd": 89,
-      "avg_usd": 162,
+      "avg_usd": 185,
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-jordan-1-retro-high-og-royal-reimagined",
-      "at": "2026-11-29"
+      "at": "2026-12-06"
     },
     "air jordan 1 low bred toe": {
       "title": "Jordan 1 Low Bred Toe",
-      "usd": 75,
-      "avg_usd": 129,
+      "usd": 74,
+      "avg_usd": 140,
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-jordan-1-low-bred-toe",
-      "at": "2026-11-29"
+      "at": "2026-12-06"
     },
     "reebok question pump chalk": {
       "title": "Reebok Question Pump Pump Universe",
@@ -195,27 +195,12 @@
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-jordan-9-retro-boot-nrg-black-iridescent",
       "at": "2026-11-14"
     },
-    "jordan 13 retro flint (2026)": {
-      "title": "Jordan 13 Retro Flint (2026)",
-      "usd": 129,
-      "avg_usd": 171,
-      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-jordan-13-retro-flint-2026",
-      "at": "2026-11-05"
-    },
     "nike air max 90 batman": {
       "title": "Nike Air Max 90 Batman",
       "usd": 347,
       "avg_usd": 624,
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-air-max-90-batman",
       "at": "2026-11-15"
-    },
-    "air jordan 11 space jam galaxy": {
-      "none": true,
-      "at": "2026-11-05"
-    },
-    "nike kobe 9 em low protro philippines": {
-      "none": true,
-      "at": "2026-11-05"
     },
     "cactus jack x rockstar games x nike air force 1 low gta 6 pack": {
       "none": true,
@@ -444,9 +429,9 @@
     "jordan 1 high method of make": {
       "title": "Jordan 1 High Method of Make Galactic Jade (Women's)",
       "usd": 62,
-      "avg_usd": 153,
+      "avg_usd": 159,
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-jordan-1-mm-galactic-jade-womens",
-      "at": "2026-11-29"
+      "at": "2026-12-06"
     },
     "nike air max 95 big bubble 7-eleven": {
       "title": "Nike Air Max 95 OG Big Bubble 7-Eleven",
@@ -493,8 +478,12 @@
       "avg_usd": 281,
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-kobe-3-low-protro-dynamic-yellow",
       "at": "2026-12-05"
+    },
+    "nike kobe air force 1 low coals": {
+      "none": true,
+      "at": "2026-12-06"
     }
   },
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "source": "KicksDB (StockX average resale, all sizes)"
 }
