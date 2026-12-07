@@ -1,7 +1,23 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "source": "SneakerFiles & Sneaker News release calendars (curated weekly); photos from KicksDB (StockX)",
   "items": [
+    {
+      "date": "2026-12-09",
+      "name": "Sci Fi Fantasy x New Balance Hierro v9",
+      "brand": "New Balance",
+      "retail_usd": 160,
+      "image": "",
+      "link": ""
+    },
+    {
+      "date": "2026-12-09",
+      "name": "Sci Fi Fantasy x New Balance Numeric 480",
+      "brand": "New Balance",
+      "retail_usd": 115,
+      "image": "",
+      "link": ""
+    },
     {
       "date": "2026-12-10",
       "name": "Nike Kobe 10 Protro \"Duke\" PE",
@@ -12,17 +28,6 @@
       "sku": "JW6581-001",
       "colorway": "Black/White-Game Royal",
       "ic": "2026-12-03"
-    },
-    {
-      "date": "2026-12-11",
-      "name": "Free The Youth x Air Jordan 3",
-      "brand": "Jordan",
-      "retail_usd": null,
-      "image": "",
-      "link": "",
-      "sku": "IU0737-001",
-      "colorway": "Black/Black-Pink Prime-Clear Jade",
-      "tried": "2026-12-06"
     },
     {
       "date": "2026-12-11",
@@ -47,6 +52,14 @@
     },
     {
       "date": "2026-12-11",
+      "name": "New Balance 990v7 \"Black Cement\"",
+      "brand": "New Balance",
+      "retail_usd": 200,
+      "image": "",
+      "link": ""
+    },
+    {
+      "date": "2026-12-11",
       "name": "Nike Air Foamposite One \"Floral\" 2026",
       "brand": "Nike",
       "retail_usd": 240,
@@ -55,6 +68,14 @@
       "sku": "AA3963-002",
       "colorway": "Black/Metallic Gold-Black",
       "ic": "2026-12-06"
+    },
+    {
+      "date": "2026-12-11",
+      "name": "Nike Air Max 95 x Kith \"Kithmas 2026\"",
+      "brand": "Nike",
+      "retail_usd": null,
+      "image": "",
+      "link": ""
     },
     {
       "date": "2026-12-11",
@@ -146,6 +167,14 @@
     },
     {
       "date": "2026-12-15",
+      "name": "Kyle Wilson x Nike SB Air Max 95",
+      "brand": "Nike",
+      "retail_usd": 190,
+      "image": "",
+      "link": ""
+    },
+    {
+      "date": "2026-12-15",
       "name": "Nike Vaporposite Pro \"Mummy Duck\"",
       "brand": "Nike",
       "retail_usd": 200,
@@ -153,6 +182,14 @@
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-vaporposite-pro-mummy-duck",
       "sku": "JF3430-001",
       "ic": "2026-12-02"
+    },
+    {
+      "date": "2026-12-16",
+      "name": "Nike Air Max 1000.3 \"Oat\"",
+      "brand": "Nike",
+      "retail_usd": 180,
+      "image": "",
+      "link": ""
     },
     {
       "date": "2026-12-17",
@@ -208,6 +245,14 @@
       "sku": "HF0794-003",
       "colorway": "Black/White",
       "ic": "2026-12-03"
+    },
+    {
+      "date": "2026-12-18",
+      "name": "Nike Air Max 1 Low \"Poly Combo\"",
+      "brand": "Nike",
+      "retail_usd": 160,
+      "image": "",
+      "link": ""
     },
     {
       "date": "2026-12-18",
@@ -382,6 +427,14 @@
     },
     {
       "date": "2026-12-23",
+      "name": "Nike Air Force 1 '07 LXX \"Floral\"",
+      "brand": "Nike",
+      "retail_usd": null,
+      "image": "",
+      "link": ""
+    },
+    {
+      "date": "2026-12-23",
       "name": "Nike Air More Uptempo '96 \"30 Years of Uptempo\"",
       "brand": "Nike",
       "retail_usd": 180,
@@ -413,6 +466,14 @@
       "sf": 1,
       "ic": "2026-12-06",
       "tried": "2026-12-06"
+    },
+    {
+      "date": "2026-12-26",
+      "name": "Air Jordan 1 High OG \"Antique Silver\"",
+      "brand": "Jordan",
+      "retail_usd": null,
+      "image": "",
+      "link": ""
     },
     {
       "date": "2026-12-26",
@@ -551,6 +612,14 @@
       "ic": "2026-11-30"
     },
     {
+      "date": "2027-01-01",
+      "name": "Nike Air DT Proto '92 \"Prime Red\"",
+      "brand": "Nike",
+      "retail_usd": 160,
+      "image": "",
+      "link": ""
+    },
+    {
       "date": "2027-01-02",
       "name": "Air Jordan 8 \"Hornets\"",
       "brand": "Jordan",
@@ -672,6 +741,17 @@
       "retail_usd": 180,
       "image": "",
       "link": ""
+    },
+    {
+      "date": "2027-01-22",
+      "name": "Free The Youth x Air Jordan 3",
+      "brand": "Jordan",
+      "retail_usd": null,
+      "image": "",
+      "link": "",
+      "sku": "IU0737-001",
+      "colorway": "Black/Black-Pink Prime-Clear Jade",
+      "tried": "2026-12-06"
     },
     {
       "date": "2027-01-23",
@@ -804,6 +884,22 @@
       "colorway": "White/Multi-Color-Multi-Color-Multi-Color",
       "sf": 1,
       "ic": "2026-12-05"
+    },
+    {
+      "date": "2027-02-19",
+      "name": "Air Jordan 17 \"College Blue\"",
+      "brand": "Jordan",
+      "retail_usd": null,
+      "image": "",
+      "link": ""
+    },
+    {
+      "date": "2027-02-20",
+      "name": "Air Jordan 7 \"Raptors\"",
+      "brand": "Jordan",
+      "retail_usd": 215,
+      "image": "",
+      "link": ""
     }
   ]
 }
