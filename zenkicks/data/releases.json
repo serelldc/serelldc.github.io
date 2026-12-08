@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "source": "SneakerFiles & Sneaker News release calendars (curated weekly); photos from KicksDB (StockX)",
   "items": [
     {
@@ -9,7 +9,8 @@
       "retail_usd": 160,
       "image": "https://images.stockx.com/images/New-Balance-Fresh-Foam-Hierro-v9-Sci-Fi-Fantasy.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1796159536",
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnew-balance-fresh-foam-x-hierro-v9-sci-fi-fantasy",
-      "sku": "MHIERSCI"
+      "sku": "MHIERSCI",
+      "ic": "2026-12-08"
     },
     {
       "date": "2026-12-09",
@@ -40,7 +41,7 @@
       "link": "",
       "sf": 1,
       "ic": "2026-12-06",
-      "tried": "2026-12-06"
+      "tried": "2026-12-08"
     },
     {
       "date": "2026-12-11",
@@ -59,7 +60,8 @@
       "retail_usd": 200,
       "image": "https://images.stockx.com/images/New-Balance-990v7-MiUSA-Black-Cement.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1795468544",
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnew-balance-990v7-miusa-black-cement",
-      "sku": "U990BK7"
+      "sku": "U990BK7",
+      "ic": "2026-12-08"
     },
     {
       "date": "2026-12-11",
@@ -88,7 +90,7 @@
       "retail_usd": 110,
       "image": "",
       "link": "",
-      "tried": "2026-12-06"
+      "tried": "2026-12-08"
     },
     {
       "date": "2026-12-11",
@@ -193,7 +195,8 @@
       "retail_usd": 180,
       "image": "https://images.stockx.com/images/Nike-Air-Max-10003-Oat-Arctic-Green.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1796415800",
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-air-max-10003-oat-arctic-green",
-      "sku": "JV2916-002"
+      "sku": "JV2916-002",
+      "ic": "2026-12-08"
     },
     {
       "date": "2026-12-17",
@@ -202,7 +205,7 @@
       "retail_usd": null,
       "image": "",
       "link": "",
-      "tried": "2026-12-06"
+      "tried": "2026-12-08"
     },
     {
       "date": "2026-12-18",
@@ -257,7 +260,8 @@
       "retail_usd": 160,
       "image": "https://images.stockx.com/images/Nike-Air-Max-1-Tekken-8-Low-Poly-Combo-French-Blue.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1796160340",
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-air-max-1-tekken-8-low-poly-combo-french-blue",
-      "sku": "IW1290-001"
+      "sku": "IW1290-001",
+      "ic": "2026-12-08"
     },
     {
       "date": "2026-12-18",
@@ -347,7 +351,7 @@
       "colorway": "Flax/Gum Medium Brown-University Gold-Pine Green",
       "sf": 1,
       "ic": "2026-12-07",
-      "tried": "2026-12-06"
+      "tried": "2026-12-08"
     },
     {
       "date": "2026-12-19",
@@ -404,7 +408,7 @@
       "colorway": "Black/Multi-Color",
       "sf": 1,
       "ic": "2026-12-03",
-      "tried": "2026-12-06"
+      "tried": "2026-12-08"
     },
     {
       "date": "2026-12-19",
@@ -433,8 +437,9 @@
       "name": "Nike Air Force 1 '07 LXX \"Floral\"",
       "brand": "Nike",
       "retail_usd": null,
-      "image": "",
-      "link": ""
+      "image": "https://images.stockx.com/images/Nike-Air-Force-1-Low-07-Floral-Off-Noir-Cinnabar-Womens.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1785786905",
+      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-air-force-1-low-07-floral-off-noir-cinnabar-womens",
+      "sku": "IR8617-900"
     },
     {
       "date": "2026-12-23",
@@ -447,7 +452,7 @@
       "colorway": "Black/Sail-Anthracite",
       "sf": 1,
       "ic": "2026-12-06",
-      "tried": "2026-12-05"
+      "tried": "2026-12-08"
     },
     {
       "date": "2026-12-24",
@@ -464,11 +469,10 @@
       "name": "Nike Kobe 6 Protro \"Coals\"",
       "brand": "Nike",
       "retail_usd": 190,
-      "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/07/nike-kobe-6-protro-coals-IO6261-001-1.jpg",
-      "link": "",
-      "sf": 1,
+      "image": "https://images.stockx.com/images/Nike-Kobe-6-Protro-Coals.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1796332484",
+      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-kobe-6-protro-coals",
       "ic": "2026-12-06",
-      "tried": "2026-12-06"
+      "sku": "IO6261-001"
     },
     {
       "date": "2026-12-26",
@@ -477,7 +481,8 @@
       "retail_usd": null,
       "image": "https://images.stockx.com/images/Air-Jordan-1-Retro-High-OG-Black-Antique-Silver-Womens.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1796246635",
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-jordan-1-retro-high-og-black-antique-silver-womens",
-      "sku": "IX6373-005"
+      "sku": "IX6373-005",
+      "ic": "2026-12-08"
     },
     {
       "date": "2026-12-26",
