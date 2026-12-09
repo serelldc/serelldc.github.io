@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "source": "SneakerFiles & Sneaker News release calendars (curated weekly); photos from KicksDB (StockX)",
   "items": [
     {
@@ -651,6 +651,14 @@
       "ic": "2026-12-07"
     },
     {
+      "date": "2027-01-07",
+      "name": "Nike Air Max 95 Big Bubble \"Dalmatian\" (W)",
+      "brand": "Nike",
+      "retail_usd": null,
+      "image": "",
+      "link": ""
+    },
+    {
       "date": "2027-01-15",
       "name": "Air Jordan 4 \"Spotlight\"",
       "brand": "Jordan",
@@ -897,6 +905,14 @@
       "ic": "2026-12-05"
     },
     {
+      "date": "2027-02-13",
+      "name": "Nike Air Foamposite One \"Phoenix Suns\"",
+      "brand": "Nike",
+      "retail_usd": 240,
+      "image": "",
+      "link": ""
+    },
+    {
       "date": "2027-02-19",
       "name": "Air Jordan 17 \"College Blue\"",
       "brand": "Jordan",
@@ -907,10 +923,26 @@
       "ic": "2026-12-07"
     },
     {
+      "date": "2027-02-19",
+      "name": "Diana Taurasi x Nike LeBron 9 PE",
+      "brand": "Nike",
+      "retail_usd": 250,
+      "image": "",
+      "link": ""
+    },
+    {
       "date": "2027-02-20",
       "name": "Air Jordan 7 \"Raptors\"",
       "brand": "Jordan",
       "retail_usd": 215,
+      "image": "",
+      "link": ""
+    },
+    {
+      "date": "2027-02-20",
+      "name": "Nike Kobe 4 Protro \"All-Star\"",
+      "brand": "Nike",
+      "retail_usd": 190,
       "image": "",
       "link": ""
     }
