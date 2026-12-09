@@ -9,11 +9,11 @@
     },
     "jordan 4": {
       "none": true,
-      "at": "2026-12-02"
+      "at": "2026-12-09"
     },
     "aj1 retro mid cut gum red": {
       "none": true,
-      "at": "2026-12-02"
+      "at": "2026-12-09"
     },
     "kobe": {
       "none": true,
@@ -58,11 +58,11 @@
     },
     "air jordan 1 zm air cmft 2 wmns university blue volt": {
       "none": true,
-      "at": "2026-12-02"
+      "at": "2026-12-09"
     },
     "air jordan 4 wmns canyon purple": {
       "none": true,
-      "at": "2026-12-02"
+      "at": "2026-12-09"
     },
     "air jordan 1 high og royal reimagined": {
       "title": "Jordan 1 Retro High OG Royal Reimagined",
@@ -87,10 +87,10 @@
     },
     "kobe protro college navy": {
       "title": "Nike Kobe 8 Protro College Navy",
-      "usd": 154,
-      "avg_usd": 321,
+      "usd": 151,
+      "avg_usd": 340,
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-kobe-8-protro-college-navy",
-      "at": "2026-12-02"
+      "at": "2026-12-09"
     },
     "kobe ix elite low em protro black university-gold": {
       "none": true,
@@ -98,7 +98,7 @@
     },
     "nike ja 4 nightmare": {
       "none": true,
-      "at": "2026-12-02"
+      "at": "2026-12-09"
     },
     "ja 4 ny vs ny": {
       "none": true,
@@ -134,10 +134,10 @@
     },
     "jordan 4 retro black cat (2025)": {
       "title": "Jordan 4 Retro Black Cat (2025)",
-      "usd": 278,
-      "avg_usd": 384,
+      "usd": 310,
+      "avg_usd": 401,
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-jordan-4-retro-black-cat-2025",
-      "at": "2026-11-29"
+      "at": "2026-12-09"
     },
     "jordan 14 retro white forest green (2026)": {
       "title": "Jordan 14 Retro White Forest Green (2026)",
@@ -488,6 +488,6 @@
       "at": "2026-12-08"
     }
   },
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "source": "KicksDB (StockX average resale, all sizes)"
 }

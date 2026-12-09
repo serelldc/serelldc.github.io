@@ -19,7 +19,7 @@
       "retail_usd": 115,
       "image": "",
       "link": "",
-      "tried": "2026-12-07"
+      "tried": "2026-12-09"
     },
     {
       "date": "2026-12-10",
@@ -81,7 +81,7 @@
       "retail_usd": null,
       "image": "",
       "link": "",
-      "tried": "2026-12-07"
+      "tried": "2026-12-09"
     },
     {
       "date": "2026-12-11",
@@ -132,7 +132,7 @@
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-caitlin-1-purple-venom-womens",
       "sku": "IH7423-500",
       "colorway": "Purple Venom/Laser Crimson",
-      "ic": "2026-12-02"
+      "ic": "2026-12-09"
     },
     {
       "date": "2026-12-12",
@@ -145,7 +145,7 @@
       "colorway": "Green Apple/Bright Cactus-Varsity Red-Imperial Blue",
       "sf": 1,
       "ic": "2026-12-06",
-      "tried": "2026-12-07"
+      "tried": "2026-12-09"
     },
     {
       "date": "2026-12-14",
@@ -176,7 +176,7 @@
       "retail_usd": 190,
       "image": "",
       "link": "",
-      "tried": "2026-12-07"
+      "tried": "2026-12-09"
     },
     {
       "date": "2026-12-15",
@@ -186,7 +186,7 @@
       "image": "https://images.stockx.com/images/Nike-Vaporposite-Pro-Mummy-Duck.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1793655887",
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-vaporposite-pro-mummy-duck",
       "sku": "JF3430-001",
-      "ic": "2026-12-02"
+      "ic": "2026-12-09"
     },
     {
       "date": "2026-12-16",
@@ -228,8 +228,8 @@
       "sku": "IW9834-600",
       "colorway": "Team Scarlet/Deep Royal Blue",
       "sf": 1,
-      "ic": "2026-12-02",
-      "tried": "2026-12-07"
+      "ic": "2026-12-09",
+      "tried": "2026-12-09"
     },
     {
       "date": "2026-12-18",
@@ -240,7 +240,7 @@
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-aja-wilson-atwo-christmas-womens",
       "sku": "JF2355-600",
       "colorway": "Bright Crimson/Electric Green-Black",
-      "ic": "2026-12-02"
+      "ic": "2026-12-09"
     },
     {
       "date": "2026-12-18",
@@ -272,7 +272,7 @@
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-book-2-christmas",
       "sku": "IO7943-600",
       "colorway": "Bright Crimson/Black-Electric Green",
-      "ic": "2026-12-02"
+      "ic": "2026-12-09"
     },
     {
       "date": "2026-12-18",
@@ -283,7 +283,7 @@
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-caitlin-1-christmas-womens",
       "sku": "JA4289-300",
       "colorway": "Electric Green/Bright Crimson-Black-Metallic Silver",
-      "ic": "2026-12-02"
+      "ic": "2026-12-09"
     },
     {
       "date": "2026-12-18",
@@ -305,7 +305,7 @@
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-giannis-freak-8-christmas",
       "sku": "IQ7391-600",
       "colorway": "Bright Crimson/Electric Green-Black",
-      "ic": "2026-12-02"
+      "ic": "2026-12-09"
     },
     {
       "date": "2026-12-18",
@@ -316,7 +316,7 @@
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-kd-19-christmas",
       "sku": "IO8107-300",
       "colorway": "Electric Green/Bright Crimson-Black",
-      "ic": "2026-12-02"
+      "ic": "2026-12-09"
     },
     {
       "date": "2026-12-18",
@@ -327,7 +327,7 @@
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-lebron-24-christmas",
       "sku": "IO8205-300",
       "colorway": "Electric Green/Black-Bright Crimson-Metallic Silver",
-      "ic": "2026-12-02"
+      "ic": "2026-12-09"
     },
     {
       "date": "2026-12-19",
@@ -439,7 +439,8 @@
       "retail_usd": null,
       "image": "https://images.stockx.com/images/Nike-Air-Force-1-Low-07-Floral-Off-Noir-Cinnabar-Womens.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1785786905",
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-air-force-1-low-07-floral-off-noir-cinnabar-womens",
-      "sku": "IR8617-900"
+      "sku": "IR8617-900",
+      "ic": "2026-12-09"
     },
     {
       "date": "2026-12-23",
@@ -514,7 +515,7 @@
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-ja-4-high-christmas",
       "sku": "IZ2537-300",
       "colorway": "Electric Green/Metallic Silver-Black-Bright Crimson",
-      "ic": "2026-12-02"
+      "ic": "2026-12-09"
     },
     {
       "date": "2026-12-26",
@@ -590,7 +591,7 @@
       "sku": "IV4732-100",
       "colorway": "Sail/Muslin-Beach-Infrared 23",
       "sf": 1,
-      "ic": "2026-12-02"
+      "ic": "2026-12-09"
     },
     {
       "date": "2026-12-31",
@@ -636,7 +637,7 @@
       "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/08/air-jordan-8-hornets-2027-JF9225-001.jpg",
       "link": "",
       "sf": 1,
-      "ic": "2026-12-02"
+      "ic": "2026-12-09"
     },
     {
       "date": "2027-01-05",
@@ -666,7 +667,7 @@
       "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/05/air-jordan-4-spotlight-black-silver-HV0823-002-2027.jpg",
       "link": "",
       "sf": 1,
-      "ic": "2026-12-02"
+      "ic": "2026-12-09"
     },
     {
       "date": "2027-01-16",
@@ -687,7 +688,7 @@
       "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/09/air-jordan-3-utility-black-fire-red-IX0198-001.jpg",
       "link": "",
       "sf": 1,
-      "ic": "2026-12-02"
+      "ic": "2026-12-09"
     },
     {
       "date": "2027-01-16",
@@ -699,7 +700,7 @@
       "sku": "440892-002",
       "colorway": "Black/Bright Citrus-Fierce Pink-Ice Blue",
       "sf": 1,
-      "ic": "2026-12-02"
+      "ic": "2026-12-09"
     },
     {
       "date": "2027-01-16",
@@ -798,7 +799,7 @@
       "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/06/air-jordan-4-musik-packaging-box.jpg",
       "link": "",
       "sf": 1,
-      "ic": "2026-12-02"
+      "ic": "2026-12-09"
     },
     {
       "date": "2027-02-04",
@@ -866,7 +867,7 @@
       "sku": "JF9127-001",
       "colorway": "Black/White-Summit White",
       "sf": 1,
-      "ic": "2026-12-02"
+      "ic": "2026-12-09"
     },
     {
       "date": "2027-02-12",
@@ -909,8 +910,10 @@
       "name": "Nike Air Foamposite One \"Phoenix Suns\"",
       "brand": "Nike",
       "retail_usd": 240,
-      "image": "",
-      "link": ""
+      "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/04/nike-air-foamposite-one-phoenix-suns-2027-IQ0159-500.jpg",
+      "link": "",
+      "sf": 1,
+      "ic": "2026-12-09"
     },
     {
       "date": "2027-02-19",
@@ -927,8 +930,10 @@
       "name": "Diana Taurasi x Nike LeBron 9 PE",
       "brand": "Nike",
       "retail_usd": 250,
-      "image": "",
-      "link": ""
+      "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/08/diana-taurasi-nike-lebron-9-pe-black-court-purple-2027.jpg",
+      "link": "",
+      "sf": 1,
+      "ic": "2026-12-09"
     },
     {
       "date": "2027-02-20",
@@ -943,8 +948,10 @@
       "name": "Nike Kobe 4 Protro \"All-Star\"",
       "brand": "Nike",
       "retail_usd": 190,
-      "image": "",
-      "link": ""
+      "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/05/nike-kobe-4-protro-all-star-2027-IU7481-600.jpg",
+      "link": "",
+      "sf": 1,
+      "ic": "2026-12-09"
     }
   ]
 }
