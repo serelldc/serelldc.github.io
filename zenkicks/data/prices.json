@@ -17,11 +17,11 @@
     },
     "kobe": {
       "none": true,
-      "at": "2026-12-03"
+      "at": "2026-12-10"
     },
     "nike gianni's": {
       "none": true,
-      "at": "2026-12-03"
+      "at": "2026-12-10"
     },
     "jordan 1 high og true blue": {
       "title": "Jordan 1 Retro High OG True Blue",
@@ -32,11 +32,11 @@
     },
     "rebook question": {
       "none": true,
-      "at": "2026-12-03"
+      "at": "2026-12-10"
     },
     "j 1 low concord": {
       "none": true,
-      "at": "2026-12-03"
+      "at": "2026-12-10"
     },
     "jordan 1 defiant og high": {
       "title": "Jordan 1 Retro High OG Defiant Couture",
@@ -47,7 +47,7 @@
     },
     "j 1 low travis scott shy pink": {
       "none": true,
-      "at": "2026-12-03"
+      "at": "2026-12-10"
     },
     "nike zoom field jaxx travis scott leche blue": {
       "title": "Nike Zoom Field Jaxx Travis Scott Leche Blue",
@@ -139,13 +139,6 @@
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-jordan-4-retro-black-cat-2025",
       "at": "2026-12-09"
     },
-    "jordan 14 retro white forest green (2026)": {
-      "title": "Jordan 14 Retro White Forest Green (2026)",
-      "usd": 151,
-      "avg_usd": 218,
-      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-jordan-14-retro-white-forest-green-2026",
-      "at": "2026-11-09"
-    },
     "nike air force 1 low supreme white": {
       "title": "Nike Air Force 1 Low Supreme White",
       "usd": 99,
@@ -235,13 +228,6 @@
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-kobe-a-d-protro-purple-stardust",
       "at": "2026-11-17"
     },
-    "union x nike dunk low fatigue": {
-      "title": "Nike Dunk Low Retro Union Natural Selection Fatigue",
-      "usd": 174,
-      "avg_usd": 241,
-      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-dunk-low-retro-union-bamboo-university-gold",
-      "at": "2026-11-09"
-    },
     "jordan 11 retro green screen monstars": {
       "title": "Jordan 11 Retro Green Screen Monstars",
       "usd": 245,
@@ -316,10 +302,10 @@
     },
     "jordan 4 retro og bred (2026)": {
       "title": "Jordan 4 Retro OG Bred (2026)",
-      "usd": 238,
-      "avg_usd": 271,
+      "usd": 218,
+      "avg_usd": 269,
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-jordan-4-retro-og-bred-2026",
-      "at": "2026-11-30"
+      "at": "2026-12-10"
     },
     "kyle wilson x nike sb air max 95": {
       "none": true,
@@ -384,7 +370,7 @@
     },
     "nike kobe 10 protro duke pe": {
       "none": true,
-      "at": "2026-11-26"
+      "at": "2026-12-10"
     },
     "free the youth x air jordan 3": {
       "none": true,
@@ -486,8 +472,15 @@
       "avg_usd": 982,
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-air-max-1-tekken-8-low-poly-combo-french-blue",
       "at": "2026-12-08"
+    },
+    "air jordan 8 knicks": {
+      "title": "Jordan 8 Retro Knicks",
+      "usd": 298,
+      "avg_usd": 390,
+      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-jordan-8-retro-knicks",
+      "at": "2026-12-10"
     }
   },
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "source": "KicksDB (StockX average resale, all sizes)"
 }

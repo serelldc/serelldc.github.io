@@ -1,26 +1,7 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "source": "SneakerFiles & Sneaker News release calendars (curated weekly); photos from KicksDB (StockX)",
   "items": [
-    {
-      "date": "2026-12-09",
-      "name": "Sci Fi Fantasy x New Balance Hierro v9",
-      "brand": "New Balance",
-      "retail_usd": 160,
-      "image": "https://images.stockx.com/images/New-Balance-Fresh-Foam-Hierro-v9-Sci-Fi-Fantasy.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1796159536",
-      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnew-balance-fresh-foam-x-hierro-v9-sci-fi-fantasy",
-      "sku": "MHIERSCI",
-      "ic": "2026-12-08"
-    },
-    {
-      "date": "2026-12-09",
-      "name": "Sci Fi Fantasy x New Balance Numeric 480",
-      "brand": "New Balance",
-      "retail_usd": 115,
-      "image": "",
-      "link": "",
-      "tried": "2026-12-09"
-    },
     {
       "date": "2026-12-10",
       "name": "Nike Kobe 10 Protro \"Duke\" PE",
@@ -30,7 +11,7 @@
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-kobe-10-protro-low-duke-blue-devils",
       "sku": "JW6581-001",
       "colorway": "Black/White-Game Royal",
-      "ic": "2026-12-03"
+      "ic": "2026-12-10"
     },
     {
       "date": "2026-12-11",
@@ -41,7 +22,7 @@
       "link": "",
       "sf": 1,
       "ic": "2026-12-06",
-      "tried": "2026-12-08"
+      "tried": "2026-12-10"
     },
     {
       "date": "2026-12-11",
@@ -90,17 +71,16 @@
       "retail_usd": 110,
       "image": "",
       "link": "",
-      "tried": "2026-12-08"
+      "tried": "2026-12-10"
     },
     {
       "date": "2026-12-11",
       "name": "adidas Harden Vol. 11 \"Lucid Blue\"",
       "brand": "adidas",
       "retail_usd": 160,
-      "image": "https://images.stockx.com/images/adidas-Harden-Vol-11-Lucid-Blue-White.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1794603627",
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fadidas-harden-vol-11-lucid-blue-white",
       "sku": "HQ5398",
-      "ic": "2026-12-03"
+      "image": "https://images.stockx.com/images/adidas-Harden-Vol-11-Lucid-Blue-White.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1794603627"
     },
     {
       "date": "2026-12-12",
@@ -156,7 +136,7 @@
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-lebron-24-purple-aura",
       "sku": "IO8201-500",
       "colorway": "Purple Aura/Amarillo-Valor Blue-Black",
-      "ic": "2026-12-03"
+      "ic": "2026-12-10"
     },
     {
       "date": "2026-12-14",
@@ -167,7 +147,7 @@
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Freebok-g-unit-g6-white-green",
       "sku": "100301694",
       "colorway": "White/Green",
-      "ic": "2026-12-03"
+      "ic": "2026-12-10"
     },
     {
       "date": "2026-12-15",
@@ -205,7 +185,7 @@
       "retail_usd": null,
       "image": "",
       "link": "",
-      "tried": "2026-12-08"
+      "tried": "2026-12-10"
     },
     {
       "date": "2026-12-18",
@@ -251,7 +231,7 @@
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-foamposite-pro-dr-doom-2016",
       "sku": "HF0794-003",
       "colorway": "Black/White",
-      "ic": "2026-12-03"
+      "ic": "2026-12-10"
     },
     {
       "date": "2026-12-18",
@@ -351,7 +331,7 @@
       "colorway": "Flax/Gum Medium Brown-University Gold-Pine Green",
       "sf": 1,
       "ic": "2026-12-07",
-      "tried": "2026-12-08"
+      "tried": "2026-12-10"
     },
     {
       "date": "2026-12-19",
@@ -407,8 +387,8 @@
       "sku": "IV4920-001",
       "colorway": "Black/Multi-Color",
       "sf": 1,
-      "ic": "2026-12-03",
-      "tried": "2026-12-08"
+      "ic": "2026-12-10",
+      "tried": "2026-12-10"
     },
     {
       "date": "2026-12-19",
@@ -419,7 +399,7 @@
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fadidas-ae-3-marvel-avengers-ant-man",
       "sku": "HP4712",
       "colorway": "Black/White-Red",
-      "ic": "2026-12-03"
+      "ic": "2026-12-10"
     },
     {
       "date": "2026-12-21",
@@ -453,7 +433,7 @@
       "colorway": "Black/Sail-Anthracite",
       "sf": 1,
       "ic": "2026-12-06",
-      "tried": "2026-12-08"
+      "tried": "2026-12-10"
     },
     {
       "date": "2026-12-24",
@@ -504,7 +484,7 @@
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-jordan-tatum-5-fierce-pink",
       "sku": "IO1746-600",
       "colorway": "Fierce Pink/Neo Pink-Pink Pow",
-      "ic": "2026-12-03"
+      "ic": "2026-12-10"
     },
     {
       "date": "2026-12-26",
@@ -537,7 +517,7 @@
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-jordan-1-retro-low-og-sp-social-status-sashiko",
       "sku": "IU4982-600",
       "colorway": "Varsity Red/Sail-Game Royal-Black",
-      "ic": "2026-12-03"
+      "ic": "2026-12-10"
     },
     {
       "date": "2026-12-26",
@@ -554,10 +534,10 @@
       "name": "Air Jordan 3 \"Middle East\"",
       "brand": "Jordan",
       "retail_usd": 215,
-      "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/01/air-jordan-3-middle-east-IX6986-047.jpg",
-      "link": "",
-      "sf": 1,
-      "ic": "2026-12-06"
+      "image": "https://images.stockx.com/images/Air-Jordan-3-Retro-Middle-East.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1790970044",
+      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-jordan-3-retro-middle-east",
+      "ic": "2026-12-06",
+      "sku": "IX6986-047"
     },
     {
       "date": "2026-12-31",
@@ -569,17 +549,18 @@
       "sku": "IU5238-700",
       "colorway": "Barley/Sail-Desert Moss-Brown Basalt",
       "sf": 1,
-      "ic": "2026-12-06"
+      "ic": "2026-12-06",
+      "tried": "2026-12-10"
     },
     {
       "date": "2026-12-31",
       "name": "Corteiz x Nike Shox R419",
       "brand": "Nike",
       "retail_usd": 190,
-      "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/10/corteiz-nike-shox-r419-pack-2026.jpg",
-      "link": "",
-      "sf": 1,
-      "ic": "2026-12-06"
+      "image": "https://images.stockx.com/images/Corteiz-x-Nike-R419-Track-Jacket-Mystique.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1794337847",
+      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fcorteiz-x-nike-r419-track-jacket-mystique",
+      "ic": "2026-12-06",
+      "sku": "CRTZSHOXTRACKJACKET_BLUE"
     },
     {
       "date": "2026-12-31",
@@ -591,7 +572,8 @@
       "sku": "IV4732-100",
       "colorway": "Sail/Muslin-Beach-Infrared 23",
       "sf": 1,
-      "ic": "2026-12-09"
+      "ic": "2026-12-09",
+      "tried": "2026-12-10"
     },
     {
       "date": "2026-12-31",
@@ -614,11 +596,10 @@
       "name": "Nike Kobe 9 EM Low Protro \"Philippines\"",
       "brand": "Nike",
       "retail_usd": 190,
-      "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/01/nike-kobe-9-em-low-protro-philippines-2026-IO6262-600.jpg",
-      "link": "",
+      "image": "https://images.stockx.com/images/Nike-Kobe-9-EM-Low-Protro-Philippines-2026.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1794346635",
+      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-kobe-9-em-low-protro-philippines-2026",
       "sku": "IO6262-600",
       "colorway": "Laser Crimson/Silver-Obsidian",
-      "sf": 1,
       "ic": "2026-12-07"
     },
     {
@@ -810,7 +791,7 @@
       "link": "",
       "sku": "IO7926-002",
       "sf": 1,
-      "ic": "2026-12-03"
+      "ic": "2026-12-10"
     },
     {
       "date": "2027-02-05",
@@ -914,6 +895,16 @@
       "link": "",
       "sf": 1,
       "ic": "2026-12-09"
+    },
+    {
+      "date": "2027-02-18",
+      "name": "Undefeated x Air Jordan 5",
+      "brand": "Jordan",
+      "retail_usd": 230,
+      "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/08/undefeated-air-jordan-5-pack-2027.jpg",
+      "link": "",
+      "sf": 1,
+      "ic": "2026-12-10"
     },
     {
       "date": "2027-02-19",
