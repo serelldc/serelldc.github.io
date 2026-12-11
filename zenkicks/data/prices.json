@@ -2,10 +2,10 @@
   "items": {
     "jordan 11 gratitude": {
       "title": "Jordan 11 Retro DMP Gratitude (2023)",
-      "usd": 217,
-      "avg_usd": 317,
+      "usd": 219,
+      "avg_usd": 327,
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-jordan-11-retro-dmp-defining-moments-2023",
-      "at": "2026-12-05"
+      "at": "2026-12-12"
     },
     "jordan 4": {
       "none": true,
@@ -25,10 +25,10 @@
     },
     "jordan 1 high og true blue": {
       "title": "Jordan 1 Retro High OG True Blue",
-      "usd": 40,
-      "avg_usd": 159,
+      "usd": 34,
+      "avg_usd": 152,
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-jordan-1-retro-high-og-true-blue",
-      "at": "2026-12-05"
+      "at": "2026-12-12"
     },
     "rebook question": {
       "none": true,
@@ -41,9 +41,9 @@
     "jordan 1 defiant og high": {
       "title": "Jordan 1 Retro High OG Defiant Couture",
       "usd": 116,
-      "avg_usd": 235,
+      "avg_usd": 215,
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-jordan-1-retro-high-og-defiant-couture",
-      "at": "2026-12-05"
+      "at": "2026-12-12"
     },
     "j 1 low travis scott shy pink": {
       "none": true,
@@ -120,10 +120,10 @@
     },
     "jordan 4 retro toro bravo (2026)": {
       "title": "Jordan 4 Retro Toro Bravo (2026)",
-      "usd": 154,
-      "avg_usd": 200,
+      "usd": 148,
+      "avg_usd": 206,
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-jordan-4-retro-toro-bravo-2026",
-      "at": "2026-12-02"
+      "at": "2026-12-12"
     },
     "jordan 8 retro chrome (2026)": {
       "title": "Jordan 8 Retro Chrome (2026)",
@@ -141,17 +141,10 @@
     },
     "nike air force 1 low supreme white": {
       "title": "Nike Air Force 1 Low Supreme White",
-      "usd": 99,
-      "avg_usd": 129,
+      "usd": 109,
+      "avg_usd": 132,
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-air-force-1-low-supreme-box-logo-white",
-      "at": "2026-11-30"
-    },
-    "air jordan 11 magic ball": {
-      "title": "Jordan 11 Retro Space Jam Magic Ball (Women's)",
-      "usd": 175,
-      "avg_usd": 262,
-      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-jordan-11-retro-space-jam-magic-ball-womens",
-      "at": "2026-11-11"
+      "at": "2026-12-12"
     },
     "jordan 6 retro infrared white (2026)": {
       "title": "Jordan 6 Retro Infrared White (2026)",
@@ -230,10 +223,10 @@
     },
     "jordan 11 retro green screen monstars": {
       "title": "Jordan 11 Retro Green Screen Monstars",
-      "usd": 245,
-      "avg_usd": 303,
+      "usd": 240,
+      "avg_usd": 280,
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-jordan-11-retro-green-screen-monstars",
-      "at": "2026-12-02"
+      "at": "2026-12-12"
     },
     "jordan 11 retro space jam magic ball (women's)": {
       "title": "Jordan 11 Retro Space Jam Magic Ball (Women's)",
@@ -389,7 +382,7 @@
     },
     "apb x nike dunk low midnight navy": {
       "none": true,
-      "at": "2026-11-28"
+      "at": "2026-12-12"
     },
     "air jordan 11 space jam (2026)": {
       "title": "Jordan 11 Retro Space Jam (2026)",
@@ -479,8 +472,15 @@
       "avg_usd": 390,
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-jordan-8-retro-knicks",
       "at": "2026-12-10"
+    },
+    "nike kobe 6 protro coals": {
+      "title": "Nike Kobe 6 Protro Coals",
+      "usd": 383,
+      "avg_usd": 464,
+      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-kobe-6-protro-coals",
+      "at": "2026-12-12"
     }
   },
-  "updated": "2026-12-10",
+  "updated": "2026-12-12",
   "source": "KicksDB (StockX average resale, all sizes)"
 }

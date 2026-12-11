@@ -1,87 +1,7 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-12",
   "source": "SneakerFiles & Sneaker News release calendars (curated weekly); photos from KicksDB (StockX)",
   "items": [
-    {
-      "date": "2026-12-10",
-      "name": "Nike Kobe 10 Protro \"Duke\" PE",
-      "brand": "Nike",
-      "retail_usd": 190,
-      "image": "https://images.stockx.com/images/Nike-Kobe-10-Protro-Low-Duke-Blue-Devils.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1795119679",
-      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-kobe-10-protro-low-duke-blue-devils",
-      "sku": "JW6581-001",
-      "colorway": "Black/White-Game Royal",
-      "ic": "2026-12-10"
-    },
-    {
-      "date": "2026-12-11",
-      "name": "JAIDE x Air Jordan 1 Low OG",
-      "brand": "Jordan",
-      "retail_usd": 150,
-      "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/08/jaide-air-jordan-1-low-og-2026-1.jpg",
-      "link": "",
-      "sf": 1,
-      "ic": "2026-12-06",
-      "tried": "2026-12-10"
-    },
-    {
-      "date": "2026-12-11",
-      "name": "Jalen Brunson x Nike Kobe 3 Low Protro \"Arancia\"",
-      "brand": "Nike",
-      "retail_usd": null,
-      "image": "https://images.stockx.com/images/Nike-Kobe-3-Low-Protro-Arancia-Jalen-Brunson-PE.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1792696457",
-      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-kobe-3-low-protro-arancia-jalen-brunson-pe",
-      "ic": "2026-12-06",
-      "sku": "JA7845-800"
-    },
-    {
-      "date": "2026-12-11",
-      "name": "New Balance 990v7 \"Black Cement\"",
-      "brand": "New Balance",
-      "retail_usd": 200,
-      "image": "https://images.stockx.com/images/New-Balance-990v7-MiUSA-Black-Cement.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1795468544",
-      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnew-balance-990v7-miusa-black-cement",
-      "sku": "U990BK7",
-      "ic": "2026-12-08"
-    },
-    {
-      "date": "2026-12-11",
-      "name": "Nike Air Foamposite One \"Floral\" 2026",
-      "brand": "Nike",
-      "retail_usd": 240,
-      "image": "https://images.stockx.com/images/Nike-Air-Foamposite-One-Floral-Product.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1787066360",
-      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-air-foamposite-one-floral",
-      "sku": "AA3963-002",
-      "colorway": "Black/Metallic Gold-Black",
-      "ic": "2026-12-06"
-    },
-    {
-      "date": "2026-12-11",
-      "name": "Nike Air Max 95 x Kith \"Kithmas 2026\"",
-      "brand": "Nike",
-      "retail_usd": null,
-      "image": "",
-      "link": "",
-      "tried": "2026-12-09"
-    },
-    {
-      "date": "2026-12-11",
-      "name": "adidas Crazy Energy \"Wagner Brothers\" PE",
-      "brand": "adidas",
-      "retail_usd": 110,
-      "image": "",
-      "link": "",
-      "tried": "2026-12-10"
-    },
-    {
-      "date": "2026-12-11",
-      "name": "adidas Harden Vol. 11 \"Lucid Blue\"",
-      "brand": "adidas",
-      "retail_usd": 160,
-      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fadidas-harden-vol-11-lucid-blue-white",
-      "sku": "HQ5398",
-      "image": "https://images.stockx.com/images/adidas-Harden-Vol-11-Lucid-Blue-White.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1794603627"
-    },
     {
       "date": "2026-12-12",
       "name": "APB x Nike Dunk Low \"Midnight Navy\"",
@@ -125,7 +45,7 @@
       "colorway": "Green Apple/Bright Cactus-Varsity Red-Imperial Blue",
       "sf": 1,
       "ic": "2026-12-06",
-      "tried": "2026-12-09"
+      "tried": "2026-12-12"
     },
     {
       "date": "2026-12-14",
@@ -156,7 +76,7 @@
       "retail_usd": 190,
       "image": "",
       "link": "",
-      "tried": "2026-12-09"
+      "tried": "2026-12-12"
     },
     {
       "date": "2026-12-15",
@@ -185,7 +105,7 @@
       "retail_usd": null,
       "image": "",
       "link": "",
-      "tried": "2026-12-10"
+      "tried": "2026-12-12"
     },
     {
       "date": "2026-12-18",
@@ -209,7 +129,7 @@
       "colorway": "Team Scarlet/Deep Royal Blue",
       "sf": 1,
       "ic": "2026-12-09",
-      "tried": "2026-12-09"
+      "tried": "2026-12-12"
     },
     {
       "date": "2026-12-18",
@@ -331,7 +251,7 @@
       "colorway": "Flax/Gum Medium Brown-University Gold-Pine Green",
       "sf": 1,
       "ic": "2026-12-07",
-      "tried": "2026-12-10"
+      "tried": "2026-12-12"
     },
     {
       "date": "2026-12-19",
@@ -388,7 +308,20 @@
       "colorway": "Black/Multi-Color",
       "sf": 1,
       "ic": "2026-12-10",
-      "tried": "2026-12-10"
+      "tried": "2026-12-12"
+    },
+    {
+      "date": "2026-12-19",
+      "name": "Victor Solomon x Nike Air Foamposite One \"Trophies Red\"",
+      "brand": "Nike",
+      "retail_usd": 350,
+      "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/10/victor-solomon-nike-air-foamposite-one-trophies-gym-red-IR2077-600.jpg",
+      "link": "",
+      "sku": "IR2077-600",
+      "colorway": "Gym Red/Metallic Gold-Black",
+      "sf": 1,
+      "ic": "2026-12-12",
+      "tried": "2026-12-12"
     },
     {
       "date": "2026-12-19",
@@ -433,7 +366,7 @@
       "colorway": "Black/Sail-Anthracite",
       "sf": 1,
       "ic": "2026-12-06",
-      "tried": "2026-12-10"
+      "tried": "2026-12-12"
     },
     {
       "date": "2026-12-24",
@@ -550,7 +483,7 @@
       "colorway": "Barley/Sail-Desert Moss-Brown Basalt",
       "sf": 1,
       "ic": "2026-12-06",
-      "tried": "2026-12-10"
+      "tried": "2026-12-12"
     },
     {
       "date": "2026-12-31",
@@ -573,15 +506,16 @@
       "colorway": "Sail/Muslin-Beach-Infrared 23",
       "sf": 1,
       "ic": "2026-12-09",
-      "tried": "2026-12-10"
+      "tried": "2026-12-12"
     },
     {
       "date": "2026-12-31",
       "name": "Nike Air Bakin \"Varsity Royal\"",
       "brand": "Nike",
       "retail_usd": null,
-      "image": "",
-      "link": ""
+      "image": "https://images.stockx.com/images/Nike-Air-Bakin-Varsity-Royal-2026.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1795451509",
+      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-air-bakin-varsity-royal-2026",
+      "sku": "IQ5365-400"
     },
     {
       "date": "2026-12-31",
@@ -618,7 +552,8 @@
       "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/08/air-jordan-8-hornets-2027-JF9225-001.jpg",
       "link": "",
       "sf": 1,
-      "ic": "2026-12-09"
+      "ic": "2026-12-09",
+      "tried": "2026-12-12"
     },
     {
       "date": "2027-01-05",
@@ -803,7 +738,7 @@
       "sku": "JA6289-100",
       "colorway": "White/Metallic Silver-Real Pink",
       "sf": 1,
-      "ic": "2026-12-04"
+      "ic": "2026-12-12"
     },
     {
       "date": "2027-02-06",
@@ -814,7 +749,7 @@
       "link": "",
       "sku": "IX5170-600",
       "sf": 1,
-      "ic": "2026-12-05"
+      "ic": "2026-12-12"
     },
     {
       "date": "2027-02-06",
@@ -826,7 +761,7 @@
       "sku": "IV6795-400",
       "colorway": "Chile Red/Cobalt Bliss-Varsity Maize-Atlantic Blue-Pine Green",
       "sf": 1,
-      "ic": "2026-12-05"
+      "ic": "2026-12-12"
     },
     {
       "date": "2027-02-06",
@@ -836,7 +771,7 @@
       "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/11/nike-air-diamond-turf-2-pro-bowl-2027.jpg",
       "link": "",
       "sf": 1,
-      "ic": "2026-12-05"
+      "ic": "2026-12-12"
     },
     {
       "date": "2027-02-10",
@@ -860,7 +795,7 @@
       "sku": "JA5911-289",
       "colorway": "Cave Stone/Phantom-Dark Smoke Grey-Light Orewood Brown",
       "sf": 1,
-      "ic": "2026-12-04"
+      "ic": "2026-12-12"
     },
     {
       "date": "2027-02-13",
@@ -872,7 +807,7 @@
       "sku": "JA7983-636",
       "colorway": "Varsity Red/Multi-Color-Multi-Color-Multi-Color",
       "sf": 1,
-      "ic": "2026-12-05"
+      "ic": "2026-12-12"
     },
     {
       "date": "2027-02-13",
@@ -884,7 +819,7 @@
       "sku": "JK1415-100",
       "colorway": "White/Multi-Color-Multi-Color-Multi-Color",
       "sf": 1,
-      "ic": "2026-12-05"
+      "ic": "2026-12-12"
     },
     {
       "date": "2027-02-13",
@@ -927,12 +862,36 @@
       "ic": "2026-12-09"
     },
     {
+      "date": "2027-02-19",
+      "name": "Nike Air Zoom Generation \"LA All-Star\" PE",
+      "brand": "Nike",
+      "retail_usd": 190,
+      "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/08/nike-air-zoom-generation-la-all-star-pe-JA6289-101-2027.jpg",
+      "link": "",
+      "sku": "JA6289-101",
+      "colorway": "White/Varsity Royal-Varsity Red",
+      "sf": 1,
+      "ic": "2026-12-12"
+    },
+    {
       "date": "2027-02-20",
       "name": "Air Jordan 7 \"Raptors\"",
       "brand": "Jordan",
       "retail_usd": 215,
       "image": "",
       "link": ""
+    },
+    {
+      "date": "2027-02-20",
+      "name": "Nike Air Force 1 '01 \"Shoe Dog\"",
+      "brand": "Nike",
+      "retail_usd": null,
+      "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/07/nike-air-force-1-01-shoe-dog-2027-IX8503-100.jpg",
+      "link": "",
+      "sku": "IX8503-100",
+      "colorway": "White/Metallic Silver-Pear Green",
+      "sf": 1,
+      "ic": "2026-12-12"
     },
     {
       "date": "2027-02-20",
@@ -943,6 +902,18 @@
       "link": "",
       "sf": 1,
       "ic": "2026-12-09"
+    },
+    {
+      "date": "2027-02-20",
+      "name": "Nike Kobe 5 Protro \"Mamba vs. Diamondback\"",
+      "brand": "Nike",
+      "retail_usd": 200,
+      "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/11/nike-kobe-5-protro-mamba-vs-diamondback-IU7424-001.jpg",
+      "link": "",
+      "sku": "IU7424-001",
+      "colorway": "Black/Chile Red-Desert Khaki",
+      "sf": 1,
+      "ic": "2026-12-12"
     }
   ]
 }
