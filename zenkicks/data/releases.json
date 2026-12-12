@@ -515,15 +515,17 @@
       "retail_usd": null,
       "image": "https://images.stockx.com/images/Nike-Air-Bakin-Varsity-Royal-2026.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1795451509",
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-air-bakin-varsity-royal-2026",
-      "sku": "IQ5365-400"
+      "sku": "IQ5365-400",
+      "ic": "2026-12-12"
     },
     {
       "date": "2026-12-31",
       "name": "Nike Air Max 1000 \"Black Carbon\"",
       "brand": "Nike",
       "retail_usd": null,
-      "image": "",
-      "link": ""
+      "image": "https://images.stockx.com/images/Nike-Air-Max-95-Big-Bubble-Black-Carbon.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1777985610",
+      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-air-max-95-big-bubble-black-carbon",
+      "sku": "IR1474-010"
     },
     {
       "date": "2026-12-31",
@@ -541,8 +543,9 @@
       "name": "Nike Air DT Proto '92 \"Prime Red\"",
       "brand": "Nike",
       "retail_usd": 160,
-      "image": "",
-      "link": ""
+      "image": "https://images.stockx.com/images/Nike-Air-Diamond-Turf-Proto-92-Prime-Red.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1792704196",
+      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-air-diamond-turf-proto-92-prime-red",
+      "sku": "JF7592-600"
     },
     {
       "date": "2027-01-02",
