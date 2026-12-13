@@ -1,52 +1,7 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "source": "SneakerFiles & Sneaker News release calendars (curated weekly); photos from KicksDB (StockX)",
   "items": [
-    {
-      "date": "2026-12-12",
-      "name": "APB x Nike Dunk Low \"Midnight Navy\"",
-      "brand": "Nike",
-      "retail_usd": 130,
-      "image": "https://images.stockx.com/images/Nike-Dunk-Low-SP-APB-Midnight-Navy.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1791399192",
-      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-dunk-low-sp-apb-midnight-navy",
-      "sku": "IQ8497-900",
-      "colorway": "Multi-Color/Midnight Navy",
-      "ic": "2026-12-06"
-    },
-    {
-      "date": "2026-12-12",
-      "name": "Air Jordan 11 \"Space Jam\" (2026)",
-      "brand": "Jordan",
-      "retail_usd": null,
-      "image": "https://images.stockx.com/images/Air-Jordan-11-Retro-Space-Jam-2026.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1794501875",
-      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-jordan-11-retro-space-jam-2026",
-      "ic": "2026-12-06",
-      "sku": "CT8012-900"
-    },
-    {
-      "date": "2026-12-12",
-      "name": "Nike Caitlin 1 \"Purple Venom\"",
-      "brand": "Nike",
-      "retail_usd": 140,
-      "image": "https://images.stockx.com/images/Nike-Caitlin-1-Purple-Venom-Womens.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1789417517",
-      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-caitlin-1-purple-venom-womens",
-      "sku": "IH7423-500",
-      "colorway": "Purple Venom/Laser Crimson",
-      "ic": "2026-12-09"
-    },
-    {
-      "date": "2026-12-12",
-      "name": "PaisaBoys x Nike SB P-Rod 1",
-      "brand": "Nike",
-      "retail_usd": 135,
-      "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/09/paisaboys-nike-sb-p-rod-1-IU7852-300.jpg",
-      "link": "",
-      "sku": "IU7852-300",
-      "colorway": "Green Apple/Bright Cactus-Varsity Red-Imperial Blue",
-      "sf": 1,
-      "ic": "2026-12-06",
-      "tried": "2026-12-12"
-    },
     {
       "date": "2026-12-14",
       "name": "Nike LeBron 24 \"Purple Aura\"",
@@ -112,11 +67,10 @@
       "name": "CPFM x Nike Flea 1 \"Cave Purple\"",
       "brand": "Nike",
       "retail_usd": 180,
-      "image": "https://images.stockx.com/images/Nike-CPFM-Flea-1-Cactus-Plant-Flea-Market-Cave-Purple.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1795557141",
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-cpfm-flea-1-cactus-plant-flea-market-cave-purple",
       "sku": "IU5238-500",
       "colorway": "Cave Purple/Dark Raisin-Purple Dynasty",
-      "ic": "2026-12-06"
+      "image": "https://images.stockx.com/images/Nike-CPFM-Flea-1-Cactus-Plant-Flea-Market-Cave-Purple.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1795557141"
     },
     {
       "date": "2026-12-18",
@@ -194,7 +148,7 @@
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-air-zoom-gt-cut-4-n7",
       "sku": "IV5677-300",
       "colorway": "Oasis Teal/Anthracite-Laser Orange-Black",
-      "ic": "2026-12-06"
+      "ic": "2026-12-13"
     },
     {
       "date": "2026-12-18",
@@ -238,7 +192,7 @@
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-jordan-4-retro-rust-pink-thunder-womens",
       "sku": "HV0823-001",
       "colorway": "Black/White-Rust Pink",
-      "ic": "2026-12-06"
+      "ic": "2026-12-13"
     },
     {
       "date": "2026-12-19",
@@ -262,7 +216,7 @@
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-air-force-1-low-07-ballistic-mesh-black-university-gold",
       "sku": "IV5289-001",
       "colorway": "Photon Dust/University Gold",
-      "ic": "2026-12-06"
+      "ic": "2026-12-13"
     },
     {
       "date": "2026-12-19",
@@ -273,7 +227,7 @@
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-air-zoom-upturn-sc-deep-royal-blue-white-racer-blue-black",
       "sku": "JA3823-463",
       "colorway": "Royal Blue/Black-White",
-      "ic": "2026-12-06"
+      "ic": "2026-12-13"
     },
     {
       "date": "2026-12-19",
@@ -284,7 +238,7 @@
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-gt-future-triple-black",
       "sku": "FZ5590-004",
       "colorway": "Black/Black-Black",
-      "ic": "2026-12-06"
+      "ic": "2026-12-13"
     },
     {
       "date": "2026-12-19",
@@ -343,7 +297,7 @@
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-caitlin-1-chiefs-womens",
       "sku": "IH7423-601",
       "colorway": "University Red/White-University Gold-Black-Metallic Silver-Racer Blue",
-      "ic": "2026-12-06"
+      "ic": "2026-12-13"
     },
     {
       "date": "2026-12-23",
@@ -365,7 +319,7 @@
       "sku": "IX8627-010",
       "colorway": "Black/Sail-Anthracite",
       "sf": 1,
-      "ic": "2026-12-06",
+      "ic": "2026-12-13",
       "tried": "2026-12-12"
     },
     {
@@ -375,7 +329,7 @@
       "retail_usd": 215,
       "image": "https://images.stockx.com/images/Air-Jordan-8-Retro-Knicks.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1792704196",
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-jordan-8-retro-knicks",
-      "ic": "2026-12-06",
+      "ic": "2026-12-13",
       "sku": "IX8479-010"
     },
     {
@@ -385,7 +339,7 @@
       "retail_usd": 190,
       "image": "https://images.stockx.com/images/Nike-Kobe-6-Protro-Coals.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1796332484",
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-kobe-6-protro-coals",
-      "ic": "2026-12-06",
+      "ic": "2026-12-13",
       "sku": "IO6261-001"
     },
     {
@@ -405,7 +359,7 @@
       "retail_usd": 355,
       "image": "https://images.stockx.com/images/Air-Jordan-4-Retro-Bin-23-2.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1792680462",
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-jordan-4-retro-bin-23",
-      "ic": "2026-12-06",
+      "ic": "2026-12-13",
       "sku": "JA3588-200"
     },
     {
@@ -439,7 +393,7 @@
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fkd-6-christmas",
       "sku": "IQ0145-600",
       "colorway": "Light Crimson/Metallic Gold-Green Glow",
-      "ic": "2026-12-06"
+      "ic": "2026-12-13"
     },
     {
       "date": "2026-12-26",
@@ -460,7 +414,7 @@
       "image": "https://images.stockx.com/images/Nike-Dunk-Low-Supreme-Martine-Rose-Mike-Tyson-5.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1794502462",
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-dunk-low-supreme-martine-rose-mike-tyson",
       "sku": "JA1868-001",
-      "ic": "2026-12-06"
+      "ic": "2026-12-13"
     },
     {
       "date": "2026-12-31",
@@ -469,7 +423,7 @@
       "retail_usd": 215,
       "image": "https://images.stockx.com/images/Air-Jordan-3-Retro-Middle-East.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1790970044",
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-jordan-3-retro-middle-east",
-      "ic": "2026-12-06",
+      "ic": "2026-12-13",
       "sku": "IX6986-047"
     },
     {
@@ -482,7 +436,7 @@
       "sku": "IU5238-700",
       "colorway": "Barley/Sail-Desert Moss-Brown Basalt",
       "sf": 1,
-      "ic": "2026-12-06",
+      "ic": "2026-12-13",
       "tried": "2026-12-12"
     },
     {
@@ -492,7 +446,7 @@
       "retail_usd": 190,
       "image": "https://images.stockx.com/images/Corteiz-x-Nike-R419-Track-Jacket-Mystique.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1794337847",
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fcorteiz-x-nike-r419-track-jacket-mystique",
-      "ic": "2026-12-06",
+      "ic": "2026-12-13",
       "sku": "CRTZSHOXTRACKJACKET_BLUE"
     },
     {
@@ -525,7 +479,8 @@
       "retail_usd": null,
       "image": "https://images.stockx.com/images/Nike-Air-Max-95-Big-Bubble-Black-Carbon.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1777985610",
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-air-max-95-big-bubble-black-carbon",
-      "sku": "IR1474-010"
+      "sku": "IR1474-010",
+      "ic": "2026-12-13"
     },
     {
       "date": "2026-12-31",
@@ -545,7 +500,8 @@
       "retail_usd": 160,
       "image": "https://images.stockx.com/images/Nike-Air-Diamond-Turf-Proto-92-Prime-Red.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1792704196",
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-air-diamond-turf-proto-92-prime-red",
-      "sku": "JF7592-600"
+      "sku": "JF7592-600",
+      "ic": "2026-12-13"
     },
     {
       "date": "2027-01-02",
