@@ -1,29 +1,7 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "source": "SneakerFiles & Sneaker News release calendars (curated weekly); photos from KicksDB (StockX)",
   "items": [
-    {
-      "date": "2026-12-14",
-      "name": "Nike LeBron 24 \"Purple Aura\"",
-      "brand": "Nike",
-      "retail_usd": 200,
-      "image": "https://images.stockx.com/images/Nike-LeBron-24-Purple-Aura.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1796160341",
-      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-lebron-24-purple-aura",
-      "sku": "IO8201-500",
-      "colorway": "Purple Aura/Amarillo-Valor Blue-Black",
-      "ic": "2026-12-10"
-    },
-    {
-      "date": "2026-12-14",
-      "name": "Reebok G-Unit G6 \"White Green\"",
-      "brand": "Reebok",
-      "retail_usd": 130,
-      "image": "https://images.stockx.com/images/Reebok-G-Unit-G6-White-Green.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1793305530",
-      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Freebok-g-unit-g6-white-green",
-      "sku": "100301694",
-      "colorway": "White/Green",
-      "ic": "2026-12-10"
-    },
     {
       "date": "2026-12-15",
       "name": "Kyle Wilson x Nike SB Air Max 95",
@@ -31,7 +9,7 @@
       "retail_usd": 190,
       "image": "",
       "link": "",
-      "tried": "2026-12-12"
+      "tried": "2026-12-15"
     },
     {
       "date": "2026-12-15",
@@ -51,7 +29,7 @@
       "image": "https://images.stockx.com/images/Nike-Air-Max-10003-Oat-Arctic-Green.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1796415800",
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-air-max-10003-oat-arctic-green",
       "sku": "JV2916-002",
-      "ic": "2026-12-08"
+      "ic": "2026-12-15"
     },
     {
       "date": "2026-12-17",
@@ -60,7 +38,7 @@
       "retail_usd": null,
       "image": "",
       "link": "",
-      "tried": "2026-12-12"
+      "tried": "2026-12-15"
     },
     {
       "date": "2026-12-18",
@@ -83,7 +61,7 @@
       "colorway": "Team Scarlet/Deep Royal Blue",
       "sf": 1,
       "ic": "2026-12-09",
-      "tried": "2026-12-12"
+      "tried": "2026-12-15"
     },
     {
       "date": "2026-12-18",
@@ -115,7 +93,7 @@
       "image": "https://images.stockx.com/images/Nike-Air-Max-1-Tekken-8-Low-Poly-Combo-French-Blue.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1796160340",
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-air-max-1-tekken-8-low-poly-combo-french-blue",
       "sku": "IW1290-001",
-      "ic": "2026-12-08"
+      "ic": "2026-12-15"
     },
     {
       "date": "2026-12-18",
@@ -204,8 +182,8 @@
       "sku": "JJ7564-200",
       "colorway": "Flax/Gum Medium Brown-University Gold-Pine Green",
       "sf": 1,
-      "ic": "2026-12-07",
-      "tried": "2026-12-12"
+      "ic": "2026-12-15",
+      "tried": "2026-12-15"
     },
     {
       "date": "2026-12-19",
@@ -249,7 +227,7 @@
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-kobe-3-low-protro-dynamic-yellow",
       "sku": "IV7127-700",
       "colorway": "Dynamic Yellow/Field Purple",
-      "ic": "2026-12-07"
+      "ic": "2026-12-15"
     },
     {
       "date": "2026-12-19",
@@ -262,7 +240,7 @@
       "colorway": "Black/Multi-Color",
       "sf": 1,
       "ic": "2026-12-10",
-      "tried": "2026-12-12"
+      "tried": "2026-12-15"
     },
     {
       "date": "2026-12-19",
@@ -275,7 +253,7 @@
       "colorway": "Gym Red/Metallic Gold-Black",
       "sf": 1,
       "ic": "2026-12-12",
-      "tried": "2026-12-12"
+      "tried": "2026-12-15"
     },
     {
       "date": "2026-12-19",
@@ -320,7 +298,7 @@
       "colorway": "Black/Sail-Anthracite",
       "sf": 1,
       "ic": "2026-12-13",
-      "tried": "2026-12-12"
+      "tried": "2026-12-15"
     },
     {
       "date": "2026-12-24",
@@ -350,7 +328,7 @@
       "image": "https://images.stockx.com/images/Air-Jordan-1-Retro-High-OG-Black-Antique-Silver-Womens.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1796246635",
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-jordan-1-retro-high-og-black-antique-silver-womens",
       "sku": "IX6373-005",
-      "ic": "2026-12-08"
+      "ic": "2026-12-15"
     },
     {
       "date": "2026-12-26",
@@ -437,7 +415,7 @@
       "colorway": "Barley/Sail-Desert Moss-Brown Basalt",
       "sf": 1,
       "ic": "2026-12-13",
-      "tried": "2026-12-12"
+      "tried": "2026-12-15"
     },
     {
       "date": "2026-12-31",
@@ -460,7 +438,7 @@
       "colorway": "Sail/Muslin-Beach-Infrared 23",
       "sf": 1,
       "ic": "2026-12-09",
-      "tried": "2026-12-12"
+      "tried": "2026-12-15"
     },
     {
       "date": "2026-12-31",
@@ -491,7 +469,7 @@
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-kobe-9-em-low-protro-philippines-2026",
       "sku": "IO6262-600",
       "colorway": "Laser Crimson/Silver-Obsidian",
-      "ic": "2026-12-07"
+      "ic": "2026-12-15"
     },
     {
       "date": "2027-01-01",
@@ -512,7 +490,7 @@
       "link": "",
       "sf": 1,
       "ic": "2026-12-09",
-      "tried": "2026-12-12"
+      "tried": "2026-12-15"
     },
     {
       "date": "2027-01-05",
@@ -524,7 +502,8 @@
       "sku": "IH7423-001",
       "colorway": "Black/Metallic Silver-Racer Blue",
       "sf": 1,
-      "ic": "2026-12-07"
+      "ic": "2026-12-15",
+      "tried": "2026-12-15"
     },
     {
       "date": "2027-01-07",
@@ -553,7 +532,7 @@
       "link": "",
       "sku": "IX0206-001",
       "sf": 1,
-      "ic": "2026-12-07"
+      "ic": "2026-12-15"
     },
     {
       "date": "2027-01-16",
@@ -587,7 +566,7 @@
       "sku": "IH7423-301",
       "colorway": "Emerald Rise/Varsity Maize-Dusty Cactus-Midnight Navy-Metallic Silver",
       "sf": 1,
-      "ic": "2026-12-07"
+      "ic": "2026-12-15"
     },
     {
       "date": "2027-01-16",
@@ -597,7 +576,7 @@
       "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/10/nike-doernbecher-freestyle-22-collection-2027.jpg",
       "link": "",
       "sf": 1,
-      "ic": "2026-12-07"
+      "ic": "2026-12-15"
     },
     {
       "date": "2027-01-16",
@@ -609,7 +588,7 @@
       "sku": "JF1792-300",
       "colorway": "Pine Green/Stealth-Vast Grey",
       "sf": 1,
-      "ic": "2026-12-07"
+      "ic": "2026-12-15"
     },
     {
       "date": "2027-01-17",
@@ -646,7 +625,7 @@
       "colorway": "Black/Black-Pink Prime-Clear Jade",
       "tried": "2026-12-06",
       "sf": 1,
-      "ic": "2026-12-07"
+      "ic": "2026-12-15"
     },
     {
       "date": "2027-01-23",
@@ -656,7 +635,7 @@
       "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/04/air-jordan-12-obsidian-CT8013-401-2027-release-info.jpg",
       "link": "",
       "sf": 1,
-      "ic": "2026-12-07"
+      "ic": "2026-12-15"
     },
     {
       "date": "2027-01-23",
@@ -816,7 +795,7 @@
       "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/04/air-jordan-17-college-blue-2027-JA4259-100-release-info.jpg",
       "link": "",
       "sf": 1,
-      "ic": "2026-12-07"
+      "ic": "2026-12-15"
     },
     {
       "date": "2027-02-19",
@@ -887,8 +866,10 @@
       "name": "Air Jordan 4 \"Georgetown\"",
       "brand": "Jordan",
       "retail_usd": 220,
-      "image": "",
-      "link": ""
+      "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/10/air-jordan-4-og-georgetown-FV5029-004.jpg",
+      "link": "",
+      "sf": 1,
+      "ic": "2026-12-15"
     }
   ]
 }
