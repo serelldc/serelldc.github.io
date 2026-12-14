@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "source": "SneakerFiles & Sneaker News release calendars (curated weekly); photos from KicksDB (StockX)",
   "items": [
     {
@@ -678,6 +678,14 @@
     },
     {
       "date": "2027-02-04",
+      "name": "New Balance Rebel Run v6",
+      "brand": "New Balance",
+      "retail_usd": 150,
+      "image": "",
+      "link": ""
+    },
+    {
+      "date": "2027-02-04",
       "name": "Nike GT Flight \"Black Chrome\"",
       "brand": "Nike",
       "retail_usd": 180,
@@ -873,6 +881,14 @@
       "colorway": "Black/Chile Red-Desert Khaki",
       "sf": 1,
       "ic": "2026-12-12"
+    },
+    {
+      "date": "2027-02-27",
+      "name": "Air Jordan 4 \"Georgetown\"",
+      "brand": "Jordan",
+      "retail_usd": 220,
+      "image": "",
+      "link": ""
     }
   ]
 }
