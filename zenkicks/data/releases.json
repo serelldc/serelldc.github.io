@@ -1,17 +1,7 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "source": "SneakerFiles & Sneaker News release calendars (curated weekly); photos from KicksDB (StockX)",
   "items": [
-    {
-      "date": "2026-12-16",
-      "name": "Nike Air Max 1000.3 \"Oat\"",
-      "brand": "Nike",
-      "retail_usd": 180,
-      "image": "https://images.stockx.com/images/Nike-Air-Max-10003-Oat-Arctic-Green.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1796415800",
-      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-air-max-10003-oat-arctic-green",
-      "sku": "JV2916-002",
-      "ic": "2026-12-15"
-    },
     {
       "date": "2026-12-17",
       "name": "New Balance 992 Made in USA \"Sport Green Interstellar\"",
@@ -19,7 +9,7 @@
       "retail_usd": null,
       "image": "",
       "link": "",
-      "tried": "2026-12-15"
+      "tried": "2026-12-17"
     },
     {
       "date": "2026-12-18",
@@ -42,7 +32,7 @@
       "colorway": "Team Scarlet/Deep Royal Blue",
       "sf": 1,
       "ic": "2026-12-16",
-      "tried": "2026-12-15"
+      "tried": "2026-12-17"
     },
     {
       "date": "2026-12-18",
@@ -64,7 +54,7 @@
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-foamposite-pro-dr-doom-2016",
       "sku": "HF0794-003",
       "colorway": "Black/White",
-      "ic": "2026-12-10"
+      "ic": "2026-12-17"
     },
     {
       "date": "2026-12-18",
@@ -164,7 +154,7 @@
       "colorway": "Flax/Gum Medium Brown-University Gold-Pine Green",
       "sf": 1,
       "ic": "2026-12-15",
-      "tried": "2026-12-15"
+      "tried": "2026-12-17"
     },
     {
       "date": "2026-12-19",
@@ -220,8 +210,8 @@
       "sku": "IV4920-001",
       "colorway": "Black/Multi-Color",
       "sf": 1,
-      "ic": "2026-12-10",
-      "tried": "2026-12-15"
+      "ic": "2026-12-17",
+      "tried": "2026-12-17"
     },
     {
       "date": "2026-12-19",
@@ -234,7 +224,7 @@
       "colorway": "Gym Red/Metallic Gold-Black",
       "sf": 1,
       "ic": "2026-12-12",
-      "tried": "2026-12-15"
+      "tried": "2026-12-17"
     },
     {
       "date": "2026-12-19",
@@ -245,7 +235,7 @@
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fadidas-ae-3-marvel-avengers-ant-man",
       "sku": "HP4712",
       "colorway": "Black/White-Red",
-      "ic": "2026-12-10"
+      "ic": "2026-12-17"
     },
     {
       "date": "2026-12-21",
@@ -279,7 +269,7 @@
       "colorway": "Black/Sail-Anthracite",
       "sf": 1,
       "ic": "2026-12-13",
-      "tried": "2026-12-15"
+      "tried": "2026-12-17"
     },
     {
       "date": "2026-12-24",
@@ -330,7 +320,7 @@
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-jordan-tatum-5-fierce-pink",
       "sku": "IO1746-600",
       "colorway": "Fierce Pink/Neo Pink-Pink Pow",
-      "ic": "2026-12-10"
+      "ic": "2026-12-17"
     },
     {
       "date": "2026-12-26",
@@ -363,7 +353,7 @@
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-jordan-1-retro-low-og-sp-social-status-sashiko",
       "sku": "IU4982-600",
       "colorway": "Varsity Red/Sail-Game Royal-Black",
-      "ic": "2026-12-10"
+      "ic": "2026-12-17"
     },
     {
       "date": "2026-12-26",
@@ -396,7 +386,7 @@
       "colorway": "Barley/Sail-Desert Moss-Brown Basalt",
       "sf": 1,
       "ic": "2026-12-13",
-      "tried": "2026-12-15"
+      "tried": "2026-12-17"
     },
     {
       "date": "2026-12-31",
@@ -419,7 +409,7 @@
       "colorway": "Sail/Muslin-Beach-Infrared 23",
       "sf": 1,
       "ic": "2026-12-16",
-      "tried": "2026-12-15"
+      "tried": "2026-12-17"
     },
     {
       "date": "2026-12-31",
@@ -471,7 +461,7 @@
       "link": "",
       "sf": 1,
       "ic": "2026-12-16",
-      "tried": "2026-12-15"
+      "tried": "2026-12-17"
     },
     {
       "date": "2027-01-05",
@@ -484,15 +474,16 @@
       "colorway": "Black/Metallic Silver-Racer Blue",
       "sf": 1,
       "ic": "2026-12-15",
-      "tried": "2026-12-15"
+      "tried": "2026-12-17"
     },
     {
       "date": "2027-01-07",
       "name": "Nike Air Max 95 Big Bubble \"Dalmatian\" (W)",
       "brand": "Nike",
       "retail_usd": null,
-      "image": "",
-      "link": ""
+      "image": "https://images.stockx.com/images/Nike-Air-Max-95-Big-Bubble-Dalmatian-Womens.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1795813436",
+      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-air-max-95-big-bubble-dalmatian-womens",
+      "sku": "JA6021-001"
     },
     {
       "date": "2027-01-15",
@@ -653,7 +644,7 @@
       "link": "",
       "sku": "IO7926-002",
       "sf": 1,
-      "ic": "2026-12-10"
+      "ic": "2026-12-17"
     },
     {
       "date": "2027-02-05",
@@ -766,7 +757,7 @@
       "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/08/undefeated-air-jordan-5-pack-2027.jpg",
       "link": "",
       "sf": 1,
-      "ic": "2026-12-10"
+      "ic": "2026-12-17"
     },
     {
       "date": "2027-02-19",

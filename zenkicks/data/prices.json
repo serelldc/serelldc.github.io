@@ -17,11 +17,11 @@
     },
     "kobe": {
       "none": true,
-      "at": "2026-12-10"
+      "at": "2026-12-17"
     },
     "nike gianni's": {
       "none": true,
-      "at": "2026-12-10"
+      "at": "2026-12-17"
     },
     "jordan 1 high og true blue": {
       "title": "Jordan 1 Retro High OG True Blue",
@@ -32,11 +32,11 @@
     },
     "rebook question": {
       "none": true,
-      "at": "2026-12-10"
+      "at": "2026-12-17"
     },
     "j 1 low concord": {
       "none": true,
-      "at": "2026-12-10"
+      "at": "2026-12-17"
     },
     "jordan 1 defiant og high": {
       "title": "Jordan 1 Retro High OG Defiant Couture",
@@ -47,7 +47,7 @@
     },
     "j 1 low travis scott shy pink": {
       "none": true,
-      "at": "2026-12-10"
+      "at": "2026-12-17"
     },
     "nike zoom field jaxx travis scott leche blue": {
       "title": "Nike Zoom Field Jaxx Travis Scott Leche Blue",
@@ -157,23 +157,16 @@
       "none": true,
       "at": "2026-11-19"
     },
-    "new balance 992 made in usa black afterglow": {
-      "title": "New Balance 992 MiUSA Black Afterglow Navy",
-      "usd": 271,
-      "avg_usd": 500,
-      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnew-balance-992-miusa-black-afterglow-navy",
-      "at": "2026-11-16"
-    },
     "nike air max 95 acg": {
       "none": true,
       "at": "2026-11-20"
     },
     "nike air force 1 low supreme black": {
       "title": "Nike Air Force 1 Low Supreme Black",
-      "usd": 110,
-      "avg_usd": 151,
+      "usd": 141,
+      "avg_usd": 174,
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-air-force-1-low-supreme-box-logo-black",
-      "at": "2026-12-07"
+      "at": "2026-12-17"
     },
     "air jordan 3 not nice": {
       "title": "Jordan 3 Retro Not Nice",
@@ -364,10 +357,10 @@
     },
     "air jordan 3 middle east": {
       "title": "Jordan 3 Retro Middle East",
-      "usd": 1088,
-      "avg_usd": 1466,
+      "usd": 421,
+      "avg_usd": 522,
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-jordan-3-retro-middle-east",
-      "at": "2026-11-29"
+      "at": "2026-12-17"
     },
     "jordan 3 retro true blue (2026)": {
       "title": "Jordan 3 Retro True Blue (2026)",
@@ -378,7 +371,7 @@
     },
     "new balance 992 made in usa sport green interstellar": {
       "none": true,
-      "at": "2026-12-03"
+      "at": "2026-12-17"
     },
     "air jordan 4 pink thunder": {
       "title": "Jordan 4 Retro Rust Pink Thunder (Women's)",
@@ -407,10 +400,10 @@
     },
     "jordan 11 retro space jam (2026)": {
       "title": "Jordan 11 Retro Space Jam (2026)",
-      "usd": 271,
-      "avg_usd": 337,
+      "usd": 263,
+      "avg_usd": 327,
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-jordan-11-retro-space-jam-2026",
-      "at": "2026-12-07"
+      "at": "2026-12-17"
     },
     "nike air max 95 x kith kithmas 2026": {
       "none": true,
@@ -464,8 +457,15 @@
       "avg_usd": 214,
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-dunk-low-supreme-martine-rose-mike-tyson",
       "at": "2026-12-12"
+    },
+    "corteiz x nike shox r419": {
+      "title": "Corteiz x Nike R419 Baselayer Mystique",
+      "usd": 712,
+      "avg_usd": 712,
+      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fcorteiz-x-nike-r419-baselayer-mystique",
+      "at": "2026-12-17"
     }
   },
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "source": "KicksDB (StockX average resale, all sizes)"
 }
