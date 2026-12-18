@@ -1,16 +1,7 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "source": "SneakerFiles & Sneaker News release calendars (curated weekly); photos from KicksDB (StockX)",
   "items": [
-    {
-      "date": "2026-12-17",
-      "name": "New Balance 992 Made in USA \"Sport Green Interstellar\"",
-      "brand": "New Balance",
-      "retail_usd": null,
-      "image": "",
-      "link": "",
-      "tried": "2026-12-17"
-    },
     {
       "date": "2026-12-18",
       "name": "CPFM x Nike Flea 1 \"Cave Purple\"",
@@ -483,7 +474,8 @@
       "retail_usd": null,
       "image": "https://images.stockx.com/images/Nike-Air-Max-95-Big-Bubble-Dalmatian-Womens.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1795813436",
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-air-max-95-big-bubble-dalmatian-womens",
-      "sku": "JA6021-001"
+      "sku": "JA6021-001",
+      "ic": "2026-12-18"
     },
     {
       "date": "2027-01-15",
