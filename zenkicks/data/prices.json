@@ -2,10 +2,10 @@
   "items": {
     "jordan 11 gratitude": {
       "title": "Jordan 11 Retro DMP Gratitude (2023)",
-      "usd": 219,
-      "avg_usd": 327,
+      "usd": 239,
+      "avg_usd": 330,
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-jordan-11-retro-dmp-defining-moments-2023",
-      "at": "2026-12-12"
+      "at": "2026-12-19"
     },
     "jordan 4": {
       "none": true,
@@ -26,9 +26,9 @@
     "jordan 1 high og true blue": {
       "title": "Jordan 1 Retro High OG True Blue",
       "usd": 34,
-      "avg_usd": 152,
+      "avg_usd": 153,
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-jordan-1-retro-high-og-true-blue",
-      "at": "2026-12-12"
+      "at": "2026-12-19"
     },
     "rebook question": {
       "none": true,
@@ -40,10 +40,10 @@
     },
     "jordan 1 defiant og high": {
       "title": "Jordan 1 Retro High OG Defiant Couture",
-      "usd": 116,
-      "avg_usd": 215,
+      "usd": 111,
+      "avg_usd": 206,
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-jordan-1-retro-high-og-defiant-couture",
-      "at": "2026-12-12"
+      "at": "2026-12-19"
     },
     "j 1 low travis scott shy pink": {
       "none": true,
@@ -134,10 +134,10 @@
     },
     "jordan 4 retro black cat (2025)": {
       "title": "Jordan 4 Retro Black Cat (2025)",
-      "usd": 310,
-      "avg_usd": 401,
+      "usd": 299,
+      "avg_usd": 445,
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-jordan-4-retro-black-cat-2025",
-      "at": "2026-12-09"
+      "at": "2026-12-19"
     },
     "nike air force 1 low supreme white": {
       "title": "Nike Air Force 1 Low Supreme White",
@@ -457,8 +457,12 @@
       "avg_usd": 237,
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-kobe-9-em-low-protro-philippines-2026",
       "at": "2026-12-18"
+    },
+    "air jordan 8 hornets": {
+      "none": true,
+      "at": "2026-12-19"
     }
   },
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "source": "KicksDB (StockX average resale, all sizes)"
 }
