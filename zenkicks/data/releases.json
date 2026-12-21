@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "source": "SneakerFiles & Sneaker News release calendars (curated weekly); photos from KicksDB (StockX)",
   "items": [
     {
@@ -252,6 +252,14 @@
       "ic": "2026-12-18"
     },
     {
+      "date": "2027-01-14",
+      "name": "Nike Dunk Low \"Valentine's Day Candy Heart Red\"",
+      "brand": "Nike",
+      "retail_usd": 120,
+      "image": "",
+      "link": ""
+    },
+    {
       "date": "2027-01-15",
       "name": "Air Jordan 4 \"Spotlight\"",
       "brand": "Jordan",
@@ -394,6 +402,14 @@
       "ic": "2026-12-16"
     },
     {
+      "date": "2027-01-31",
+      "name": "Nike ACG Air Max Goadome Low \"Fauna Brown\"",
+      "brand": "Nike",
+      "retail_usd": 175,
+      "image": "",
+      "link": ""
+    },
+    {
       "date": "2027-02-04",
       "name": "New Balance Rebel Run v6",
       "brand": "New Balance",
@@ -468,6 +484,14 @@
       "colorway": "Black/White-Summit White",
       "sf": 1,
       "ic": "2026-12-16"
+    },
+    {
+      "date": "2027-02-11",
+      "name": "Nike GT Uptempo \"Metallic Silver/Black\"",
+      "brand": "Nike",
+      "retail_usd": null,
+      "image": "",
+      "link": ""
     },
     {
       "date": "2027-02-12",
