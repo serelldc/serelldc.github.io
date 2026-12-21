@@ -153,10 +153,6 @@
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-jordan-5-retro-black-university-blue-2026",
       "at": "2026-12-15"
     },
-    "nike air max 95 acg": {
-      "none": true,
-      "at": "2026-11-20"
-    },
     "nike air force 1 low supreme black": {
       "title": "Nike Air Force 1 Low Supreme Black",
       "usd": 141,
@@ -445,6 +441,6 @@
       "at": "2026-12-19"
     }
   },
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "source": "KicksDB (StockX average resale, all sizes)"
 }
