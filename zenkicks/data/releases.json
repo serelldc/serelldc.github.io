@@ -1,18 +1,7 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "source": "SneakerFiles & Sneaker News release calendars (curated weekly); photos from KicksDB (StockX)",
   "items": [
-    {
-      "date": "2026-12-21",
-      "name": "Nike Caitlin 1 \"Chiefs\"",
-      "brand": "Nike",
-      "retail_usd": 140,
-      "image": "https://images.stockx.com/images/Nike-Caitlin-1-Chiefs-Womens.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1796048867",
-      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-caitlin-1-chiefs-womens",
-      "sku": "IH7423-601",
-      "colorway": "University Red/White-University Gold-Black-Metallic Silver-Racer Blue",
-      "ic": "2026-12-20"
-    },
     {
       "date": "2026-12-23",
       "name": "Nike Air Force 1 '07 LXX \"Floral\"",
@@ -64,7 +53,7 @@
       "image": "https://images.stockx.com/images/Air-Jordan-1-Retro-High-OG-Black-Antique-Silver-Womens.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1796246635",
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-jordan-1-retro-high-og-black-antique-silver-womens",
       "sku": "IX6373-005",
-      "ic": "2026-12-15"
+      "ic": "2026-12-22"
     },
     {
       "date": "2026-12-26",
@@ -205,7 +194,7 @@
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-kobe-9-em-low-protro-philippines-2026",
       "sku": "IO6262-600",
       "colorway": "Laser Crimson/Silver-Obsidian",
-      "ic": "2026-12-15"
+      "ic": "2026-12-22"
     },
     {
       "date": "2027-01-01",
@@ -238,7 +227,7 @@
       "sku": "IH7423-001",
       "colorway": "Black/Metallic Silver-Racer Blue",
       "sf": 1,
-      "ic": "2026-12-15",
+      "ic": "2026-12-22",
       "tried": "2026-12-21"
     },
     {
@@ -278,7 +267,7 @@
       "link": "",
       "sku": "IX0206-001",
       "sf": 1,
-      "ic": "2026-12-15"
+      "ic": "2026-12-22"
     },
     {
       "date": "2027-01-16",
@@ -312,7 +301,7 @@
       "sku": "IH7423-301",
       "colorway": "Emerald Rise/Varsity Maize-Dusty Cactus-Midnight Navy-Metallic Silver",
       "sf": 1,
-      "ic": "2026-12-15"
+      "ic": "2026-12-22"
     },
     {
       "date": "2027-01-16",
@@ -322,7 +311,7 @@
       "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/10/nike-doernbecher-freestyle-22-collection-2027.jpg",
       "link": "",
       "sf": 1,
-      "ic": "2026-12-15"
+      "ic": "2026-12-22"
     },
     {
       "date": "2027-01-16",
@@ -334,7 +323,7 @@
       "sku": "JF1792-300",
       "colorway": "Pine Green/Stealth-Vast Grey",
       "sf": 1,
-      "ic": "2026-12-15"
+      "ic": "2026-12-22"
     },
     {
       "date": "2027-01-17",
@@ -371,7 +360,7 @@
       "colorway": "Black/Black-Pink Prime-Clear Jade",
       "tried": "2026-12-06",
       "sf": 1,
-      "ic": "2026-12-15"
+      "ic": "2026-12-22"
     },
     {
       "date": "2027-01-23",
@@ -381,7 +370,7 @@
       "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/04/air-jordan-12-obsidian-CT8013-401-2027-release-info.jpg",
       "link": "",
       "sf": 1,
-      "ic": "2026-12-15"
+      "ic": "2026-12-22"
     },
     {
       "date": "2027-01-23",
@@ -557,7 +546,7 @@
       "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/04/air-jordan-17-college-blue-2027-JA4259-100-release-info.jpg",
       "link": "",
       "sf": 1,
-      "ic": "2026-12-15"
+      "ic": "2026-12-22"
     },
     {
       "date": "2027-02-19",
@@ -643,7 +632,7 @@
       "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/10/air-jordan-4-og-georgetown-FV5029-004.jpg",
       "link": "",
       "sf": 1,
-      "ic": "2026-12-15"
+      "ic": "2026-12-22"
     },
     {
       "date": "2027-02-27",
