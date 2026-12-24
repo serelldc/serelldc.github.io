@@ -1,30 +1,7 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "source": "SneakerFiles & Sneaker News release calendars (curated weekly); photos from KicksDB (StockX)",
   "items": [
-    {
-      "date": "2026-12-23",
-      "name": "Nike Air Force 1 '07 LXX \"Floral\"",
-      "brand": "Nike",
-      "retail_usd": null,
-      "image": "https://images.stockx.com/images/Nike-Air-Force-1-Low-07-Floral-Off-Noir-Cinnabar-Womens.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1785786905",
-      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-air-force-1-low-07-floral-off-noir-cinnabar-womens",
-      "sku": "IR8617-900",
-      "ic": "2026-12-23"
-    },
-    {
-      "date": "2026-12-23",
-      "name": "Nike Air More Uptempo '96 \"30 Years of Uptempo\"",
-      "brand": "Nike",
-      "retail_usd": 180,
-      "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/11/nike-air-more-uptempo-scottie-pippen-30th-anniversary-IX8627-010.jpg",
-      "link": "",
-      "sku": "IX8627-010",
-      "colorway": "Black/Sail-Anthracite",
-      "sf": 1,
-      "ic": "2026-12-20",
-      "tried": "2026-12-23"
-    },
     {
       "date": "2026-12-24",
       "name": "Air Jordan 8 \"Knicks\"",
@@ -74,7 +51,7 @@
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-jordan-tatum-5-fierce-pink",
       "sku": "IO1746-600",
       "colorway": "Fierce Pink/Neo Pink-Pink Pow",
-      "ic": "2026-12-17"
+      "ic": "2026-12-24"
     },
     {
       "date": "2026-12-26",
@@ -107,7 +84,7 @@
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-jordan-1-retro-low-og-sp-social-status-sashiko",
       "sku": "IU4982-600",
       "colorway": "Varsity Red/Sail-Game Royal-Black",
-      "ic": "2026-12-17"
+      "ic": "2026-12-24"
     },
     {
       "date": "2026-12-26",
@@ -246,7 +223,8 @@
       "brand": "Nike",
       "retail_usd": 120,
       "image": "",
-      "link": ""
+      "link": "",
+      "tried": "2026-12-24"
     },
     {
       "date": "2027-01-15",
@@ -415,7 +393,7 @@
       "link": "",
       "sku": "IO7926-002",
       "sf": 1,
-      "ic": "2026-12-17"
+      "ic": "2026-12-24"
     },
     {
       "date": "2027-02-05",
@@ -536,7 +514,7 @@
       "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/08/undefeated-air-jordan-5-pack-2027.jpg",
       "link": "",
       "sf": 1,
-      "ic": "2026-12-17"
+      "ic": "2026-12-24"
     },
     {
       "date": "2027-02-19",

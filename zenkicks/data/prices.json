@@ -17,11 +17,11 @@
     },
     "kobe": {
       "none": true,
-      "at": "2026-12-17"
+      "at": "2026-12-24"
     },
     "nike gianni's": {
       "none": true,
-      "at": "2026-12-17"
+      "at": "2026-12-24"
     },
     "jordan 1 high og true blue": {
       "title": "Jordan 1 Retro High OG True Blue",
@@ -32,11 +32,11 @@
     },
     "rebook question": {
       "none": true,
-      "at": "2026-12-17"
+      "at": "2026-12-24"
     },
     "j 1 low concord": {
       "none": true,
-      "at": "2026-12-17"
+      "at": "2026-12-24"
     },
     "jordan 1 defiant og high": {
       "title": "Jordan 1 Retro High OG Defiant Couture",
@@ -47,7 +47,7 @@
     },
     "j 1 low travis scott shy pink": {
       "none": true,
-      "at": "2026-12-17"
+      "at": "2026-12-24"
     },
     "nike zoom field jaxx travis scott leche blue": {
       "title": "Nike Zoom Field Jaxx Travis Scott Leche Blue",
@@ -167,13 +167,6 @@
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-sb-dunk-low-ducks-of-a-feather-oregon-ducks-the-zoo",
       "at": "2026-11-26"
     },
-    "air jordan 4 bred (2026)": {
-      "title": "Jordan 4 Retro OG Bred (2026)",
-      "usd": 240,
-      "avg_usd": 347,
-      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-jordan-4-retro-og-bred-2026",
-      "at": "2026-11-23"
-    },
     "jordan 6 rings winterized cobalt blue": {
       "none": true,
       "at": "2026-11-28"
@@ -227,20 +220,6 @@
       "avg_usd": 538,
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-air-force-1-low-travis-scott-x-rockstar-games-gta-6-white-fire-pink",
       "at": "2026-12-03"
-    },
-    "nike air force 1 low travis scott x rockstar games gta 6 black fire pink": {
-      "title": "Nike Air Force 1 Low Travis Scott x Rockstar Games GTA 6 White Fire Pink",
-      "usd": 299,
-      "avg_usd": 388,
-      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-air-force-1-low-travis-scott-x-rockstar-games-gta-6-white-fire-pink",
-      "at": "2026-11-23"
-    },
-    "jordan 3 retro not nice": {
-      "title": "Jordan 3 Retro Not Nice",
-      "usd": 150,
-      "avg_usd": 216,
-      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-jordan-3-retro-not-nice",
-      "at": "2026-11-23"
     },
     "nike kobe 10 protro duke pe": {
       "none": true,
@@ -406,8 +385,22 @@
     "air jordan 8 hornets": {
       "none": true,
       "at": "2026-12-19"
+    },
+    "jordan 4 retro rust pink thunder (women's)": {
+      "title": "Jordan 4 Retro Rust Pink Thunder (Women's)",
+      "usd": 162,
+      "avg_usd": 189,
+      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-jordan-4-retro-rust-pink-thunder-womens",
+      "at": "2026-12-24"
+    },
+    "nike air max 95 big bubble dalmatian (w)": {
+      "title": "Nike Air Max 95 Big Bubble Dalmatian (Women's)",
+      "usd": 371,
+      "avg_usd": 371,
+      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-air-max-95-big-bubble-dalmatian-womens",
+      "at": "2026-12-24"
     }
   },
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "source": "KicksDB (StockX average resale, all sizes)"
 }
