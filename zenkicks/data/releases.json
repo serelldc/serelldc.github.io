@@ -1,17 +1,7 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "source": "SneakerFiles & Sneaker News release calendars (curated weekly); photos from KicksDB (StockX)",
   "items": [
-    {
-      "date": "2026-12-24",
-      "name": "Air Jordan 8 \"Knicks\"",
-      "brand": "Jordan",
-      "retail_usd": 215,
-      "image": "https://images.stockx.com/images/Air-Jordan-8-Retro-Knicks.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1792704196",
-      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-jordan-8-retro-knicks",
-      "ic": "2026-12-20",
-      "sku": "IX8479-010"
-    },
     {
       "date": "2026-12-25",
       "name": "Nike Kobe 6 Protro \"Coals\"",
@@ -117,7 +107,7 @@
       "colorway": "Barley/Sail-Desert Moss-Brown Basalt",
       "sf": 1,
       "ic": "2026-12-20",
-      "tried": "2026-12-23"
+      "tried": "2026-12-25"
     },
     {
       "date": "2026-12-31",
@@ -140,7 +130,7 @@
       "colorway": "Sail/Muslin-Beach-Infrared 23",
       "sf": 1,
       "ic": "2026-12-23",
-      "tried": "2026-12-23"
+      "tried": "2026-12-25"
     },
     {
       "date": "2026-12-31",
@@ -192,7 +182,7 @@
       "link": "",
       "sf": 1,
       "ic": "2026-12-23",
-      "tried": "2026-12-23"
+      "tried": "2026-12-25"
     },
     {
       "date": "2027-01-05",
@@ -205,7 +195,7 @@
       "colorway": "Black/Metallic Silver-Racer Blue",
       "sf": 1,
       "ic": "2026-12-22",
-      "tried": "2026-12-23"
+      "tried": "2026-12-25"
     },
     {
       "date": "2027-01-07",
@@ -215,7 +205,7 @@
       "image": "https://images.stockx.com/images/Nike-Air-Max-95-Big-Bubble-Dalmatian-Womens.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1795813436",
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-air-max-95-big-bubble-dalmatian-womens",
       "sku": "JA6021-001",
-      "ic": "2026-12-18"
+      "ic": "2026-12-25"
     },
     {
       "date": "2027-01-14",
@@ -231,10 +221,10 @@
       "name": "Air Jordan 4 \"Spotlight\"",
       "brand": "Jordan",
       "retail_usd": 220,
-      "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/05/air-jordan-4-spotlight-black-silver-HV0823-002-2027.jpg",
-      "link": "",
-      "sf": 1,
-      "ic": "2026-12-23"
+      "image": "https://images.stockx.com/images/Air-Jordan-4-Retro-Spotlight-Womens.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1794517025",
+      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-jordan-4-retro-spotlight-womens",
+      "ic": "2026-12-23",
+      "sku": "HV0823-002"
     },
     {
       "date": "2027-01-16",
