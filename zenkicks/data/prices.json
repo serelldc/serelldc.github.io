@@ -2,10 +2,10 @@
   "items": {
     "jordan 11 gratitude": {
       "title": "Jordan 11 Retro DMP Gratitude (2023)",
-      "usd": 239,
-      "avg_usd": 330,
+      "usd": 231,
+      "avg_usd": 334,
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-jordan-11-retro-dmp-defining-moments-2023",
-      "at": "2026-12-19"
+      "at": "2026-12-26"
     },
     "jordan 4": {
       "none": true,
@@ -26,9 +26,9 @@
     "jordan 1 high og true blue": {
       "title": "Jordan 1 Retro High OG True Blue",
       "usd": 34,
-      "avg_usd": 153,
+      "avg_usd": 162,
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-jordan-1-retro-high-og-true-blue",
-      "at": "2026-12-19"
+      "at": "2026-12-26"
     },
     "rebook question": {
       "none": true,
@@ -40,10 +40,10 @@
     },
     "jordan 1 defiant og high": {
       "title": "Jordan 1 Retro High OG Defiant Couture",
-      "usd": 111,
-      "avg_usd": 206,
+      "usd": 108,
+      "avg_usd": 188,
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-jordan-1-retro-high-og-defiant-couture",
-      "at": "2026-12-19"
+      "at": "2026-12-26"
     },
     "j 1 low travis scott shy pink": {
       "none": true,
@@ -401,6 +401,6 @@
       "at": "2026-12-24"
     }
   },
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "source": "KicksDB (StockX average resale, all sizes)"
 }

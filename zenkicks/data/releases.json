@@ -1,17 +1,7 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "source": "SneakerFiles & Sneaker News release calendars (curated weekly); photos from KicksDB (StockX)",
   "items": [
-    {
-      "date": "2026-12-25",
-      "name": "Nike Kobe 6 Protro \"Coals\"",
-      "brand": "Nike",
-      "retail_usd": 190,
-      "image": "https://images.stockx.com/images/Nike-Kobe-6-Protro-Coals.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1796332484",
-      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-kobe-6-protro-coals",
-      "ic": "2026-12-20",
-      "sku": "IO6261-001"
-    },
     {
       "date": "2026-12-26",
       "name": "Air Jordan 1 High OG \"Antique Silver\"",
@@ -140,7 +130,7 @@
       "image": "https://images.stockx.com/images/Nike-Air-Bakin-Varsity-Royal-2026.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1795451509",
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-air-bakin-varsity-royal-2026",
       "sku": "IQ5365-400",
-      "ic": "2026-12-19"
+      "ic": "2026-12-26"
     },
     {
       "date": "2026-12-31",
@@ -214,7 +204,7 @@
       "retail_usd": 120,
       "image": "",
       "link": "",
-      "tried": "2026-12-24"
+      "tried": "2026-12-26"
     },
     {
       "date": "2027-01-15",
@@ -231,10 +221,9 @@
       "name": "Air Jordan 14 Chartreuse 2027",
       "brand": "Jordan",
       "retail_usd": null,
-      "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/04/air-jordan-14-chartreuse-2027.jpg",
-      "link": "",
+      "image": "https://images.stockx.com/images/Air-Jordan-14-Retro-Chartreuse-2027.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1794605200",
+      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-jordan-14-retro-chartreuse-2027",
       "sku": "IX0206-001",
-      "sf": 1,
       "ic": "2026-12-22"
     },
     {
@@ -242,10 +231,10 @@
       "name": "Air Jordan 3 \"Utility\"",
       "brand": "Jordan",
       "retail_usd": 215,
-      "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/09/air-jordan-3-utility-black-fire-red-IX0198-001.jpg",
-      "link": "",
-      "sf": 1,
-      "ic": "2026-12-23"
+      "image": "https://images.stockx.com/images/Air-Jordan-3-Retro-Utility.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1791578808",
+      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-jordan-3-retro-utility",
+      "ic": "2026-12-23",
+      "sku": "IX0198-001"
     },
     {
       "date": "2027-01-16",
@@ -257,7 +246,8 @@
       "sku": "440892-002",
       "colorway": "Black/Bright Citrus-Fierce Pink-Ice Blue",
       "sf": 1,
-      "ic": "2026-12-23"
+      "ic": "2026-12-23",
+      "tried": "2026-12-26"
     },
     {
       "date": "2027-01-16",
@@ -269,7 +259,8 @@
       "sku": "IH7423-301",
       "colorway": "Emerald Rise/Varsity Maize-Dusty Cactus-Midnight Navy-Metallic Silver",
       "sf": 1,
-      "ic": "2026-12-22"
+      "ic": "2026-12-22",
+      "tried": "2026-12-26"
     },
     {
       "date": "2027-01-16",
@@ -279,7 +270,8 @@
       "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/10/nike-doernbecher-freestyle-22-collection-2027.jpg",
       "link": "",
       "sf": 1,
-      "ic": "2026-12-22"
+      "ic": "2026-12-22",
+      "tried": "2026-12-26"
     },
     {
       "date": "2027-01-16",
@@ -291,7 +283,8 @@
       "sku": "JF1792-300",
       "colorway": "Pine Green/Stealth-Vast Grey",
       "sf": 1,
-      "ic": "2026-12-22"
+      "ic": "2026-12-22",
+      "tried": "2026-12-26"
     },
     {
       "date": "2027-01-17",
@@ -395,7 +388,7 @@
       "sku": "JA6289-100",
       "colorway": "White/Metallic Silver-Real Pink",
       "sf": 1,
-      "ic": "2026-12-19"
+      "ic": "2026-12-26"
     },
     {
       "date": "2027-02-06",
@@ -406,7 +399,7 @@
       "link": "",
       "sku": "IX5170-600",
       "sf": 1,
-      "ic": "2026-12-19"
+      "ic": "2026-12-26"
     },
     {
       "date": "2027-02-06",
@@ -418,7 +411,7 @@
       "sku": "IV6795-400",
       "colorway": "Chile Red/Cobalt Bliss-Varsity Maize-Atlantic Blue-Pine Green",
       "sf": 1,
-      "ic": "2026-12-19"
+      "ic": "2026-12-26"
     },
     {
       "date": "2027-02-06",
@@ -428,7 +421,7 @@
       "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/11/nike-air-diamond-turf-2-pro-bowl-2027.jpg",
       "link": "",
       "sf": 1,
-      "ic": "2026-12-19"
+      "ic": "2026-12-26"
     },
     {
       "date": "2027-02-10",
@@ -460,7 +453,7 @@
       "sku": "JA5911-289",
       "colorway": "Cave Stone/Phantom-Dark Smoke Grey-Light Orewood Brown",
       "sf": 1,
-      "ic": "2026-12-19"
+      "ic": "2026-12-26"
     },
     {
       "date": "2027-02-13",
@@ -472,7 +465,7 @@
       "sku": "JA7983-636",
       "colorway": "Varsity Red/Multi-Color-Multi-Color-Multi-Color",
       "sf": 1,
-      "ic": "2026-12-19"
+      "ic": "2026-12-26"
     },
     {
       "date": "2027-02-13",
@@ -484,7 +477,7 @@
       "sku": "JK1415-100",
       "colorway": "White/Multi-Color-Multi-Color-Multi-Color",
       "sf": 1,
-      "ic": "2026-12-19"
+      "ic": "2026-12-26"
     },
     {
       "date": "2027-02-13",
@@ -536,7 +529,7 @@
       "sku": "JA6289-101",
       "colorway": "White/Varsity Royal-Varsity Red",
       "sf": 1,
-      "ic": "2026-12-19"
+      "ic": "2026-12-26"
     },
     {
       "date": "2027-02-20",
@@ -556,7 +549,7 @@
       "sku": "IX8503-100",
       "colorway": "White/Metallic Silver-Pear Green",
       "sf": 1,
-      "ic": "2026-12-19"
+      "ic": "2026-12-26"
     },
     {
       "date": "2027-02-20",
@@ -578,7 +571,7 @@
       "sku": "IU7424-001",
       "colorway": "Black/Chile Red-Desert Khaki",
       "sf": 1,
-      "ic": "2026-12-19"
+      "ic": "2026-12-26"
     },
     {
       "date": "2027-02-24",
@@ -612,7 +605,7 @@
       "sku": "IQ8163-001",
       "colorway": "Black/University Red-Summit White-White",
       "sf": 1,
-      "ic": "2026-12-19"
+      "ic": "2026-12-26"
     },
     {
       "date": "2027-02-27",
@@ -624,7 +617,7 @@
       "sku": "JA5484-500",
       "colorway": "Violet/Black-Volt",
       "sf": 1,
-      "ic": "2026-12-19"
+      "ic": "2026-12-26"
     },
     {
       "date": "2027-02-27",
@@ -636,7 +629,7 @@
       "sku": "JA0109-001",
       "colorway": "Black/White-Team Red",
       "sf": 1,
-      "ic": "2026-12-19"
+      "ic": "2026-12-26"
     },
     {
       "date": "2027-02-27",
@@ -648,7 +641,31 @@
       "sku": "JA7837-010",
       "colorway": "Black/Lapis-White-Dark Pine",
       "sf": 1,
-      "ic": "2026-12-19"
+      "ic": "2026-12-26"
+    },
+    {
+      "date": "2027-03-06",
+      "name": "Air Jordan 3 \"Neo Pink\"",
+      "brand": "Jordan",
+      "retail_usd": 215,
+      "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/05/air-jordan-3-neo-pink-IX6149-100-2027.jpg",
+      "link": "",
+      "sku": "IX6149-100",
+      "colorway": "White/Neo Pink-Cement Grey-Iron Grey",
+      "sf": 1,
+      "ic": "2026-12-26"
+    },
+    {
+      "date": "2027-03-06",
+      "name": "Air Jordan 5 \"Phoenix Suns\"",
+      "brand": "Jordan",
+      "retail_usd": 215,
+      "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/04/air-jordan-5-phoenix-suns-2027-DD0587-105.jpg",
+      "link": "",
+      "sku": "DD0587-105",
+      "colorway": "White/Safety Orange-Safety Orange-Electro Purple",
+      "sf": 1,
+      "ic": "2026-12-26"
     }
   ]
 }
