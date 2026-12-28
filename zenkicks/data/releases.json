@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "source": "SneakerFiles & Sneaker News release calendars (curated weekly); photos from KicksDB (StockX)",
   "items": [
     {
@@ -78,6 +78,14 @@
       "sku": "IO6262-600",
       "colorway": "Laser Crimson/Silver-Obsidian",
       "ic": "2026-12-22"
+    },
+    {
+      "date": "2027-01-01",
+      "name": "ASICS GEL-Kayano 14 \"Black/White\" Pack",
+      "brand": "ASICS",
+      "retail_usd": 165,
+      "image": "",
+      "link": ""
     },
     {
       "date": "2027-01-01",
@@ -283,6 +291,22 @@
       "name": "Nike ACG Air Max Goadome Low \"Fauna Brown\"",
       "brand": "Nike",
       "retail_usd": 175,
+      "image": "",
+      "link": ""
+    },
+    {
+      "date": "2027-02-01",
+      "name": "Air Jordan 4 \"Black Laser\"",
+      "brand": "Jordan",
+      "retail_usd": null,
+      "image": "",
+      "link": ""
+    },
+    {
+      "date": "2027-02-01",
+      "name": "Air Jordan 4 \"White Laser\"",
+      "brand": "Jordan",
+      "retail_usd": null,
       "image": "",
       "link": ""
     },
