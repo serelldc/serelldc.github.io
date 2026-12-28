@@ -218,14 +218,6 @@
       "none": true,
       "at": "2026-12-10"
     },
-    "free the youth x air jordan 3": {
-      "none": true,
-      "at": "2026-11-27"
-    },
-    "jaide x air jordan 1 low og": {
-      "none": true,
-      "at": "2026-11-27"
-    },
     "jalen brunson x nike kobe 3 low protro arancia": {
       "title": "Nike Kobe 3 Low Protro Arancia Jalen Brunson PE",
       "usd": 178,
@@ -370,10 +362,10 @@
     },
     "nike kobe 9 em low protro philippines": {
       "title": "Nike Kobe 9 EM Low Protro Philippines (2026)",
-      "usd": 167,
-      "avg_usd": 237,
+      "usd": 158,
+      "avg_usd": 228,
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-kobe-9-em-low-protro-philippines-2026",
-      "at": "2026-12-18"
+      "at": "2026-12-28"
     },
     "air jordan 8 hornets": {
       "none": true,
@@ -392,8 +384,15 @@
       "avg_usd": 371,
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-air-max-95-big-bubble-dalmatian-womens",
       "at": "2026-12-24"
+    },
+    "jordan 8 retro knicks": {
+      "title": "Jordan 8 Retro Knicks",
+      "usd": 167,
+      "avg_usd": 235,
+      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-jordan-8-retro-knicks",
+      "at": "2026-12-28"
     }
   },
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "source": "KicksDB (StockX average resale, all sizes)"
 }
