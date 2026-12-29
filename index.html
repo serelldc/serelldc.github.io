@@ -34,7 +34,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;paddin
 .hero{--tb:calc(88px + clamp(110px,27svh,300px))}
 .side{position:absolute;top:calc(var(--tb) + 62px);width:min(25ch,24vw);font-size:clamp(15px,1.2vw,18px);line-height:1.4}.side.l{left:var(--pad)}.side.l b{display:block;font-weight:700;margin-bottom:4px}.side.r{right:var(--pad);text-align:right;color:var(--mute)}
   .wheel{position:absolute;left:50%;top:calc(var(--tb) + 52px + var(--h)*.5 + var(--h)*1.22);width:0;height:0;cursor:grab}.wheel.drag{cursor:grabbing}
-.hero::after{content:'';position:absolute;z-index:35;left:0;right:0;bottom:0;height:9%;background:linear-gradient(transparent,var(--bg));pointer-events:none}.dial{position:absolute;width:calc(var(--h)*1.36);aspect-ratio:1;left:0;top:0;translate:-50% -50%;border-radius:50%;background:radial-gradient(circle at 50% 12%,#EFEFEE,#CFCFCE 70%)}
+.hero::after{content:'';position:absolute;z-index:35;left:0;right:0;bottom:0;height:13%;background:linear-gradient(transparent,var(--bg) 88%);pointer-events:none}.dial{position:absolute;width:calc(var(--h)*1.36);aspect-ratio:1;left:0;top:0;translate:-50% -50%;border-radius:50%;background:radial-gradient(circle at 50% 12%,#EFEFEE,#CFCFCE 70%)}
 .dial svg{position:absolute;inset:0;width:100%;height:100%;-webkit-mask-image:conic-gradient(from -40deg,transparent 0 78deg,#000 86deg 352deg,transparent);mask-image:conic-gradient(from -40deg,transparent 0 78deg,#000 86deg 352deg,transparent)}
 .now{position:absolute;z-index:40;top:calc(var(--h)*-.595);left:0;translate:-50% 0;width:calc(var(--h)*.9);text-align:center;transition:opacity .25s}
 .now b{display:block;font-size:clamp(15px,calc(var(--h)*.054),24px)}.now span{display:block;font-size:14px;color:var(--mute);margin-top:5px;line-height:1.25}
@@ -178,7 +178,7 @@ addEventListener('pointermove',e=>{if(!drag)return;const dx=e.clientX-drag.x;if(
 const up=()=>{if(!drag)return;if(moved)target=Math.round(pos-drag.v*.045);drag=null;wheel.classList.remove('drag');setTimeout(()=>moved=false,30)};addEventListener('pointerup',up);addEventListener('pointercancel',up);
 wheel.addEventListener('pointerenter',e=>{if(e.pointerType=='mouse')hold=1});wheel.addEventListener('pointerleave',()=>hold=0);
 hero.addEventListener('wheel',e=>{if(Math.abs(e.deltaX)>Math.abs(e.deltaY)){e.preventDefault();auto=0;pos=target=pos+e.deltaX/420;clearTimeout(size.t);size.t=setTimeout(()=>target=Math.round(pos),130)}},{passive:false});
-addEventListener('keydown',e=>{if(dlg.open||scrollY>innerHeight*.6)return;if(e.key=='ArrowRight'||e.key=='ArrowLeft'){auto=0;target=Math.round(target)+(e.key=='ArrowRight'?1:-1)}});
+addEventListener('keydown',e=>{if(dlg.open||scrollY>innerHeight*.6)return;if(e.key=='ArrowRight'||e.key=='ArrowLeft'){e.preventDefault();auto=0;target=Math.round(target)+(e.key=='ArrowRight'?1:-1)}});
 // ---- lettering stretched between moving curves
 function sheet(cv,word,col,line){const x=cv.getContext('2d');let W,HH,D;const fit=()=>{D=Math.min(devicePixelRatio||1,3);W=cv.clientWidth;HH=cv.clientHeight;cv.width=W*D;cv.height=HH*D};fit();
  const path=(a,b,t)=>{x.beginPath();for(const c of word.c){for(let i=0;i<c.length;i+=2){const u=c[i],p=a(u,t),q=b(u,t),y=p+(q-p)*c[i+1];i?x.lineTo(u*(W-4)+2,y):x.moveTo(u*(W-4)+2,y)}x.closePath()}};
