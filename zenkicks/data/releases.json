@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "source": "SneakerFiles & Sneaker News release calendars (curated weekly); photos from KicksDB (StockX)",
   "items": [
     {
@@ -23,7 +23,7 @@
       "colorway": "Barley/Sail-Desert Moss-Brown Basalt",
       "sf": 1,
       "ic": "2026-12-27",
-      "tried": "2026-12-27"
+      "tried": "2026-12-29"
     },
     {
       "date": "2026-12-31",
@@ -46,7 +46,7 @@
       "colorway": "Sail/Muslin-Beach-Infrared 23",
       "sf": 1,
       "ic": "2026-12-23",
-      "tried": "2026-12-27"
+      "tried": "2026-12-29"
     },
     {
       "date": "2026-12-31",
@@ -77,7 +77,7 @@
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-kobe-9-em-low-protro-philippines-2026",
       "sku": "IO6262-600",
       "colorway": "Laser Crimson/Silver-Obsidian",
-      "ic": "2026-12-22"
+      "ic": "2026-12-29"
     },
     {
       "date": "2027-01-01",
@@ -107,7 +107,7 @@
       "link": "",
       "sf": 1,
       "ic": "2026-12-23",
-      "tried": "2026-12-27"
+      "tried": "2026-12-29"
     },
     {
       "date": "2027-01-05",
@@ -119,8 +119,8 @@
       "sku": "IH7423-001",
       "colorway": "Black/Metallic Silver-Racer Blue",
       "sf": 1,
-      "ic": "2026-12-22",
-      "tried": "2026-12-27"
+      "ic": "2026-12-29",
+      "tried": "2026-12-29"
     },
     {
       "date": "2027-01-07",
@@ -139,7 +139,8 @@
       "retail_usd": 120,
       "image": "https://images.stockx.com/images/Nike-Dunk-Low-Valentines-Day-Candy-Heart-Red-Womens.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1797974697",
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-dunk-low-valentines-day-candy-heart-red-womens",
-      "sku": "IR2427-600"
+      "sku": "IR2427-600",
+      "ic": "2026-12-29"
     },
     {
       "date": "2027-01-15",
@@ -159,7 +160,7 @@
       "image": "https://images.stockx.com/images/Air-Jordan-14-Retro-Chartreuse-2027.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1794605200",
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-jordan-14-retro-chartreuse-2027",
       "sku": "IX0206-001",
-      "ic": "2026-12-22"
+      "ic": "2026-12-29"
     },
     {
       "date": "2027-01-16",
@@ -194,7 +195,7 @@
       "sku": "IH7423-301",
       "colorway": "Emerald Rise/Varsity Maize-Dusty Cactus-Midnight Navy-Metallic Silver",
       "sf": 1,
-      "ic": "2026-12-22",
+      "ic": "2026-12-29",
       "tried": "2026-12-28"
     },
     {
@@ -205,7 +206,7 @@
       "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/10/nike-doernbecher-freestyle-22-collection-2027.jpg",
       "link": "",
       "sf": 1,
-      "ic": "2026-12-22",
+      "ic": "2026-12-29",
       "tried": "2026-12-28"
     },
     {
@@ -218,7 +219,7 @@
       "sku": "JF1792-300",
       "colorway": "Pine Green/Stealth-Vast Grey",
       "sf": 1,
-      "ic": "2026-12-22",
+      "ic": "2026-12-29",
       "tried": "2026-12-28"
     },
     {
@@ -236,8 +237,9 @@
       "name": "Nike Kobe 10 Low Protro \"Blackout\"",
       "brand": "Nike",
       "retail_usd": 190,
-      "image": "",
-      "link": ""
+      "image": "https://images.stockx.com/images/Nike-Kobe-10-Blackout-Product.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1786248213",
+      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fkobe-10-blackout",
+      "sku": "705317-005/745334-005"
     },
     {
       "date": "2027-01-20",
@@ -258,7 +260,7 @@
       "colorway": "Black/Black-Pink Prime-Clear Jade",
       "tried": "2026-12-06",
       "sf": 1,
-      "ic": "2026-12-22"
+      "ic": "2026-12-29"
     },
     {
       "date": "2027-01-23",
@@ -268,7 +270,7 @@
       "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/04/air-jordan-12-obsidian-CT8013-401-2027-release-info.jpg",
       "link": "",
       "sf": 1,
-      "ic": "2026-12-22"
+      "ic": "2026-12-29"
     },
     {
       "date": "2027-01-23",
@@ -464,7 +466,7 @@
       "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/04/air-jordan-17-college-blue-2027-JA4259-100-release-info.jpg",
       "link": "",
       "sf": 1,
-      "ic": "2026-12-22"
+      "ic": "2026-12-29"
     },
     {
       "date": "2027-02-19",
@@ -550,7 +552,7 @@
       "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/10/air-jordan-4-og-georgetown-FV5029-004.jpg",
       "link": "",
       "sf": 1,
-      "ic": "2026-12-22"
+      "ic": "2026-12-29"
     },
     {
       "date": "2027-02-27",
