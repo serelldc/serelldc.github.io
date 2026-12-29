@@ -35,7 +35,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;paddin
 .side{position:absolute;top:calc(var(--tb) + 62px);width:min(25ch,24vw);font-size:clamp(15px,1.2vw,18px);line-height:1.4}.side.l{left:var(--pad)}.side.l b{display:block;font-weight:700;margin-bottom:4px}.side.r{right:var(--pad);text-align:right;color:var(--mute)}
   .wheel{position:absolute;left:50%;top:calc(var(--tb) + 52px + var(--h)*.5 + var(--h)*1.13);width:0;height:0;cursor:grab}.wheel.drag{cursor:grabbing}
 .dial{position:absolute;width:calc(var(--h)*1.18);aspect-ratio:1;left:0;top:0;translate:-50% -50%;border-radius:50%;background:radial-gradient(circle at 50% 12%,#EFEFEE,#CFCFCE 70%)}
-.dial svg{position:absolute;inset:0;width:100%;height:100%}
+.dial svg{position:absolute;inset:0;width:100%;height:100%;-webkit-mask-image:conic-gradient(from -40deg,transparent 0 78deg,#000 86deg 352deg,transparent);mask-image:conic-gradient(from -40deg,transparent 0 78deg,#000 86deg 352deg,transparent)}
 .now{position:absolute;z-index:40;top:calc(var(--h)*-.505);left:0;translate:-50% 0;width:calc(var(--h)*.9);text-align:center;transition:opacity .25s}
 .now b{display:block;font-size:clamp(15px,calc(var(--h)*.054),24px)}.now span{display:block;font-size:14px;color:var(--mute);margin-top:5px;line-height:1.25}
 .card{position:absolute;left:0;top:0;height:var(--h);aspect-ratio:720/1008;translate:-50% -50%;border-radius:calc(var(--h)*.045);overflow:hidden;box-shadow:0 18px 50px -8px rgba(0,0,0,.42),0 2px 8px rgba(0,0,0,.16);background:#ccc;container-type:inline-size;will-change:transform;backface-visibility:hidden}
