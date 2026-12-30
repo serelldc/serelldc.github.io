@@ -9,11 +9,11 @@
     },
     "jordan 4": {
       "none": true,
-      "at": "2026-12-23"
+      "at": "2026-12-30"
     },
     "aj1 retro mid cut gum red": {
       "none": true,
-      "at": "2026-12-23"
+      "at": "2026-12-30"
     },
     "kobe": {
       "none": true,
@@ -58,11 +58,11 @@
     },
     "air jordan 1 zm air cmft 2 wmns university blue volt": {
       "none": true,
-      "at": "2026-12-23"
+      "at": "2026-12-30"
     },
     "air jordan 4 wmns canyon purple": {
       "none": true,
-      "at": "2026-12-23"
+      "at": "2026-12-30"
     },
     "air jordan 1 high og royal reimagined": {
       "title": "Jordan 1 Retro High OG Royal Reimagined",
@@ -88,9 +88,9 @@
     "kobe protro college navy": {
       "title": "Nike Kobe 8 Protro College Navy",
       "usd": 140,
-      "avg_usd": 334,
+      "avg_usd": 342,
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-kobe-8-protro-college-navy",
-      "at": "2026-12-23"
+      "at": "2026-12-30"
     },
     "kobe ix elite low em protro black university-gold": {
       "none": true,
@@ -98,7 +98,7 @@
     },
     "nike ja 4 nightmare": {
       "none": true,
-      "at": "2026-12-23"
+      "at": "2026-12-30"
     },
     "ja 4 ny vs ny": {
       "none": true,
@@ -162,10 +162,10 @@
     },
     "jordan 4 retro og bred (2026)": {
       "title": "Jordan 4 Retro OG Bred (2026)",
-      "usd": 232,
-      "avg_usd": 278,
+      "usd": 220,
+      "avg_usd": 267,
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-jordan-4-retro-og-bred-2026",
-      "at": "2026-12-20"
+      "at": "2026-12-30"
     },
     "kyle wilson x nike sb air max 95": {
       "none": true,
@@ -234,13 +234,6 @@
       "avg_usd": 142,
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-jordan-1-high-method-of-make-archaeo-brown",
       "at": "2026-12-27"
-    },
-    "nike air max 95 big bubble 7-eleven": {
-      "title": "Nike Air Max 95 OG Big Bubble 7-Eleven",
-      "usd": 153,
-      "avg_usd": 242,
-      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-air-max-95-og-big-bubble-7-eleven",
-      "at": "2026-11-29"
     },
     "air jordan 3 middle east": {
       "title": "Jordan 3 Retro Middle East",
@@ -383,8 +376,12 @@
       "avg_usd": 235,
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-jordan-8-retro-knicks",
       "at": "2026-12-28"
+    },
+    "nike air max 90 dalmatian (w)": {
+      "none": true,
+      "at": "2026-12-30"
     }
   },
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "source": "KicksDB (StockX average resale, all sizes)"
 }

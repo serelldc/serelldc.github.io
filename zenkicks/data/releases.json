@@ -45,7 +45,7 @@
       "sku": "IV4732-100",
       "colorway": "Sail/Muslin-Beach-Infrared 23",
       "sf": 1,
-      "ic": "2026-12-23",
+      "ic": "2026-12-30",
       "tried": "2026-12-29"
     },
     {
@@ -86,7 +86,7 @@
       "retail_usd": 165,
       "image": "",
       "link": "",
-      "tried": "2026-12-28"
+      "tried": "2026-12-30"
     },
     {
       "date": "2027-01-01",
@@ -94,15 +94,17 @@
       "brand": "New Balance",
       "retail_usd": 315,
       "image": "",
-      "link": ""
+      "link": "",
+      "tried": "2026-12-30"
     },
     {
       "date": "2027-01-01",
       "name": "Nike ACG Air Max Goadome Low SP \"Smoke Grey/Black\"",
       "brand": "Nike",
       "retail_usd": 185,
-      "image": "",
-      "link": ""
+      "image": "https://images.stockx.com/images/Nike-Air-Max-BIA-Wolf-Grey-Dark-Smoke-Grey-Black.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1765214759",
+      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-air-max-bia-wolf-grey-dark-smoke-grey-black",
+      "sku": "IO9416-003"
     },
     {
       "date": "2027-01-01",
@@ -120,7 +122,8 @@
       "brand": "Nike",
       "retail_usd": 135,
       "image": "",
-      "link": ""
+      "link": "",
+      "tried": "2026-12-30"
     },
     {
       "date": "2027-01-02",
@@ -130,7 +133,7 @@
       "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/08/air-jordan-8-hornets-2027-JF9225-001.jpg",
       "link": "",
       "sf": 1,
-      "ic": "2026-12-23",
+      "ic": "2026-12-30",
       "tried": "2026-12-29"
     },
     {
@@ -161,16 +164,18 @@
       "name": "Nike Air Max 90 Premium \"Valentine's Day\"",
       "brand": "Nike",
       "retail_usd": 140,
-      "image": "",
-      "link": ""
+      "image": "https://images.stockx.com/images/Nike-Air-Max-90-Leather-Valentines-Day-2003-W.png?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1771511040",
+      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-air-max-90-leather-valentines-day-2003-w",
+      "sku": "302584-611"
     },
     {
       "date": "2027-01-14",
       "name": "Nike Air Max 95 Big Bubble \"Valentine's Day\" (W)",
       "brand": "Nike",
       "retail_usd": 190,
-      "image": "",
-      "link": ""
+      "image": "https://images.stockx.com/images/Nike-Air-Max-95-OG-Valentines-Day-2026-Womens-Product.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1767982137",
+      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-air-max-95-og-valentines-day-2026-womens",
+      "sku": "IB8155-600"
     },
     {
       "date": "2027-01-14",
@@ -189,7 +194,7 @@
       "retail_usd": 220,
       "image": "https://images.stockx.com/images/Air-Jordan-4-Retro-Spotlight-Womens.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1794517025",
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-jordan-4-retro-spotlight-womens",
-      "ic": "2026-12-23",
+      "ic": "2026-12-30",
       "sku": "HV0823-002"
     },
     {
@@ -209,7 +214,7 @@
       "retail_usd": 215,
       "image": "https://images.stockx.com/images/Air-Jordan-3-Retro-Utility.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1791578808",
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-jordan-3-retro-utility",
-      "ic": "2026-12-23",
+      "ic": "2026-12-30",
       "sku": "IX0198-001"
     },
     {
@@ -222,8 +227,8 @@
       "sku": "440892-002",
       "colorway": "Black/Bright Citrus-Fierce Pink-Ice Blue",
       "sf": 1,
-      "ic": "2026-12-23",
-      "tried": "2026-12-28"
+      "ic": "2026-12-30",
+      "tried": "2026-12-30"
     },
     {
       "date": "2027-01-16",
@@ -236,7 +241,7 @@
       "colorway": "Emerald Rise/Varsity Maize-Dusty Cactus-Midnight Navy-Metallic Silver",
       "sf": 1,
       "ic": "2026-12-29",
-      "tried": "2026-12-28"
+      "tried": "2026-12-30"
     },
     {
       "date": "2027-01-16",
@@ -247,7 +252,7 @@
       "link": "",
       "sf": 1,
       "ic": "2026-12-29",
-      "tried": "2026-12-28"
+      "tried": "2026-12-30"
     },
     {
       "date": "2027-01-16",
@@ -260,7 +265,7 @@
       "colorway": "Pine Green/Stealth-Vast Grey",
       "sf": 1,
       "ic": "2026-12-29",
-      "tried": "2026-12-28"
+      "tried": "2026-12-30"
     },
     {
       "date": "2027-01-17",
@@ -279,15 +284,16 @@
       "retail_usd": 190,
       "image": "https://images.stockx.com/images/Nike-Kobe-10-Blackout-Product.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1786248213",
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fkobe-10-blackout",
-      "sku": "705317-005/745334-005"
+      "sku": "705317-005/745334-005",
+      "ic": "2026-12-30"
     },
     {
       "date": "2027-01-20",
       "name": "NOCTA x Nike Air Modmax \"Pink Spell\"",
       "brand": "Nike",
       "retail_usd": 180,
-      "image": "",
-      "link": ""
+      "image": "https://images.stockx.com/images/Nike-x-NOCTA-Cardinal-Stock-Briefs-3-Pack-Pink-Spell-Multicolor.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1708620780",
+      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-x-nocta-cardinal-stock-briefs-3-pack-pink-spell-multicolor"
     },
     {
       "date": "2027-01-22",
@@ -328,7 +334,7 @@
       "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/06/air-jordan-4-musik-packaging-box.jpg",
       "link": "",
       "sf": 1,
-      "ic": "2026-12-23"
+      "ic": "2026-12-30"
     },
     {
       "date": "2027-01-31",
@@ -440,7 +446,7 @@
       "sku": "JF9127-001",
       "colorway": "Black/White-Summit White",
       "sf": 1,
-      "ic": "2026-12-23"
+      "ic": "2026-12-30"
     },
     {
       "date": "2027-02-11",
@@ -494,7 +500,7 @@
       "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/04/nike-air-foamposite-one-phoenix-suns-2027-IQ0159-500.jpg",
       "link": "",
       "sf": 1,
-      "ic": "2026-12-23"
+      "ic": "2026-12-30"
     },
     {
       "date": "2027-02-18",
@@ -524,7 +530,7 @@
       "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/08/diana-taurasi-nike-lebron-9-pe-black-court-purple-2027.jpg",
       "link": "",
       "sf": 1,
-      "ic": "2026-12-23"
+      "ic": "2026-12-30"
     },
     {
       "date": "2027-02-19",
@@ -566,7 +572,7 @@
       "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/05/nike-kobe-4-protro-all-star-2027-IU7481-600.jpg",
       "link": "",
       "sf": 1,
-      "ic": "2026-12-23"
+      "ic": "2026-12-30"
     },
     {
       "date": "2027-02-20",
@@ -590,7 +596,7 @@
       "sku": "JJ9579-900",
       "colorway": "Pearl Pink/Summit White-Metallic Silver-Racer Blue",
       "sf": 1,
-      "ic": "2026-12-23"
+      "ic": "2026-12-30"
     },
     {
       "date": "2027-02-27",
