@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "source": "SneakerFiles & Sneaker News release calendars (curated weekly); photos from KicksDB (StockX)",
   "items": [
     {
@@ -90,6 +90,22 @@
     },
     {
       "date": "2027-01-01",
+      "name": "New Balance 991v1 MiUK \"Petrified Oak\"",
+      "brand": "New Balance",
+      "retail_usd": 315,
+      "image": "",
+      "link": ""
+    },
+    {
+      "date": "2027-01-01",
+      "name": "Nike ACG Air Max Goadome Low SP \"Smoke Grey/Black\"",
+      "brand": "Nike",
+      "retail_usd": 185,
+      "image": "",
+      "link": ""
+    },
+    {
+      "date": "2027-01-01",
       "name": "Nike Air DT Proto '92 \"Prime Red\"",
       "brand": "Nike",
       "retail_usd": 160,
@@ -97,6 +113,14 @@
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-air-diamond-turf-proto-92-prime-red",
       "sku": "JF7592-600",
       "ic": "2026-12-27"
+    },
+    {
+      "date": "2027-01-01",
+      "name": "Nike Air Max 90 \"Dalmatian\" (W)",
+      "brand": "Nike",
+      "retail_usd": 135,
+      "image": "",
+      "link": ""
     },
     {
       "date": "2027-01-02",
@@ -131,6 +155,22 @@
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-air-max-95-big-bubble-dalmatian-womens",
       "sku": "JA6021-001",
       "ic": "2026-12-25"
+    },
+    {
+      "date": "2027-01-14",
+      "name": "Nike Air Max 90 Premium \"Valentine's Day\"",
+      "brand": "Nike",
+      "retail_usd": 140,
+      "image": "",
+      "link": ""
+    },
+    {
+      "date": "2027-01-14",
+      "name": "Nike Air Max 95 Big Bubble \"Valentine's Day\" (W)",
+      "brand": "Nike",
+      "retail_usd": 190,
+      "image": "",
+      "link": ""
     },
     {
       "date": "2027-01-14",
@@ -381,6 +421,14 @@
       "link": "",
       "sf": 1,
       "ic": "2026-12-26"
+    },
+    {
+      "date": "2027-02-09",
+      "name": "Air Jordan 3 Golf \"Black Cement\"",
+      "brand": "Jordan",
+      "retail_usd": null,
+      "image": "",
+      "link": ""
     },
     {
       "date": "2027-02-10",
