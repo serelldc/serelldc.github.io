@@ -17,11 +17,11 @@
     },
     "kobe": {
       "none": true,
-      "at": "2026-12-24"
+      "at": "2026-12-31"
     },
     "nike gianni's": {
       "none": true,
-      "at": "2026-12-24"
+      "at": "2026-12-31"
     },
     "jordan 1 high og true blue": {
       "title": "Jordan 1 Retro High OG True Blue",
@@ -32,11 +32,11 @@
     },
     "rebook question": {
       "none": true,
-      "at": "2026-12-24"
+      "at": "2026-12-31"
     },
     "j 1 low concord": {
       "none": true,
-      "at": "2026-12-24"
+      "at": "2026-12-31"
     },
     "jordan 1 defiant og high": {
       "title": "Jordan 1 Retro High OG Defiant Couture",
@@ -47,7 +47,7 @@
     },
     "j 1 low travis scott shy pink": {
       "none": true,
-      "at": "2026-12-24"
+      "at": "2026-12-31"
     },
     "nike zoom field jaxx travis scott leche blue": {
       "title": "Nike Zoom Field Jaxx Travis Scott Leche Blue",
@@ -380,8 +380,29 @@
     "nike air max 90 dalmatian (w)": {
       "none": true,
       "at": "2026-12-30"
+    },
+    "nike air max 90 premium valentine's day": {
+      "title": "Nike Air Max 90 Valentine's Day University Red (2026)",
+      "usd": 80,
+      "avg_usd": 124,
+      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-air-max-90-valentines-day-university-red-2026",
+      "at": "2026-12-31"
+    },
+    "nike air max 95 big bubble valentine's day (w)": {
+      "title": "Nike Air Max 95 OG Valentine's Day (2026) (Women's)",
+      "usd": 66,
+      "avg_usd": 170,
+      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-air-max-95-og-valentines-day-2026-womens",
+      "at": "2026-12-31"
+    },
+    "nike dunk low valentine's day candy heart red": {
+      "title": "Nike Dunk Low Valentine's Day Candy Heart Red (Women's)",
+      "usd": 239,
+      "avg_usd": 327,
+      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-dunk-low-valentines-day-candy-heart-red-womens",
+      "at": "2026-12-31"
     }
   },
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "source": "KicksDB (StockX average resale, all sizes)"
 }
