@@ -1,84 +1,7 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "source": "SneakerFiles & Sneaker News release calendars (curated weekly); photos from KicksDB (StockX)",
   "items": [
-    {
-      "date": "2026-12-31",
-      "name": "Air Jordan 3 \"Middle East\"",
-      "brand": "Jordan",
-      "retail_usd": 215,
-      "image": "https://images.stockx.com/images/Air-Jordan-3-Retro-Middle-East.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1790970044",
-      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-jordan-3-retro-middle-east",
-      "ic": "2026-12-27",
-      "sku": "IX6986-047"
-    },
-    {
-      "date": "2026-12-31",
-      "name": "CPFM x Nike Flea 1 \"Barely\"",
-      "brand": "Nike",
-      "retail_usd": 180,
-      "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/09/cpfm-nike-air-flea-1-barley-desert-moss-IU5238-700-release-info.jpg",
-      "link": "",
-      "sku": "IU5238-700",
-      "colorway": "Barley/Sail-Desert Moss-Brown Basalt",
-      "sf": 1,
-      "ic": "2026-12-27",
-      "tried": "2026-12-31"
-    },
-    {
-      "date": "2026-12-31",
-      "name": "Corteiz x Nike Shox R419",
-      "brand": "Nike",
-      "retail_usd": 190,
-      "image": "https://images.stockx.com/images/Corteiz-x-Nike-R419-Track-Jacket-Mystique.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1794337847",
-      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fcorteiz-x-nike-r419-track-jacket-mystique",
-      "ic": "2026-12-27",
-      "sku": "CRTZSHOXTRACKJACKET_BLUE"
-    },
-    {
-      "date": "2026-12-31",
-      "name": "Jordan Triangle \"Rui Rising\"",
-      "brand": "Jordan",
-      "retail_usd": 150,
-      "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/12/jordan-triangle-rui-rising-IV4732-100.jpg",
-      "link": "",
-      "sku": "IV4732-100",
-      "colorway": "Sail/Muslin-Beach-Infrared 23",
-      "sf": 1,
-      "ic": "2026-12-30",
-      "tried": "2026-12-31"
-    },
-    {
-      "date": "2026-12-31",
-      "name": "Nike Air Bakin \"Varsity Royal\"",
-      "brand": "Nike",
-      "retail_usd": null,
-      "image": "https://images.stockx.com/images/Nike-Air-Bakin-Varsity-Royal-2026.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1795451509",
-      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-air-bakin-varsity-royal-2026",
-      "sku": "IQ5365-400",
-      "ic": "2026-12-26"
-    },
-    {
-      "date": "2026-12-31",
-      "name": "Nike Air Max 1000 \"Black Carbon\"",
-      "brand": "Nike",
-      "retail_usd": null,
-      "image": "https://images.stockx.com/images/Nike-Air-Max-95-Big-Bubble-Black-Carbon.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1777985610",
-      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-air-max-95-big-bubble-black-carbon",
-      "sku": "IR1474-010",
-      "ic": "2026-12-27"
-    },
-    {
-      "date": "2026-12-31",
-      "name": "Nike Kobe 9 EM Low Protro \"Philippines\"",
-      "brand": "Nike",
-      "retail_usd": 190,
-      "image": "https://images.stockx.com/images/Nike-Kobe-9-EM-Low-Protro-Philippines-2026.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1794346635",
-      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-kobe-9-em-low-protro-philippines-2026",
-      "sku": "IO6262-600",
-      "colorway": "Laser Crimson/Silver-Obsidian",
-      "ic": "2026-12-29"
-    },
     {
       "date": "2027-01-01",
       "name": "ASICS GEL-Kayano 14 \"Black/White\" Pack",
@@ -86,7 +9,7 @@
       "retail_usd": 165,
       "image": "",
       "link": "",
-      "tried": "2026-12-30"
+      "tried": "2027-01-01"
     },
     {
       "date": "2027-01-01",
@@ -95,7 +18,7 @@
       "retail_usd": 315,
       "image": "",
       "link": "",
-      "tried": "2026-12-30"
+      "tried": "2027-01-01"
     },
     {
       "date": "2027-01-01",
@@ -124,7 +47,7 @@
       "retail_usd": 135,
       "image": "",
       "link": "",
-      "tried": "2026-12-30"
+      "tried": "2027-01-01"
     },
     {
       "date": "2027-01-02",
@@ -158,7 +81,7 @@
       "image": "https://images.stockx.com/images/Nike-Air-Max-95-Big-Bubble-Dalmatian-Womens.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1795813436",
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-air-max-95-big-bubble-dalmatian-womens",
       "sku": "JA6021-001",
-      "ic": "2026-12-25"
+      "ic": "2027-01-01"
     },
     {
       "date": "2027-01-14",
@@ -231,7 +154,7 @@
       "colorway": "Black/Bright Citrus-Fierce Pink-Ice Blue",
       "sf": 1,
       "ic": "2026-12-30",
-      "tried": "2026-12-30"
+      "tried": "2027-01-01"
     },
     {
       "date": "2027-01-16",
@@ -244,7 +167,7 @@
       "colorway": "Emerald Rise/Varsity Maize-Dusty Cactus-Midnight Navy-Metallic Silver",
       "sf": 1,
       "ic": "2026-12-29",
-      "tried": "2026-12-30"
+      "tried": "2027-01-01"
     },
     {
       "date": "2027-01-16",
@@ -255,7 +178,7 @@
       "link": "",
       "sf": 1,
       "ic": "2026-12-29",
-      "tried": "2026-12-30"
+      "tried": "2027-01-01"
     },
     {
       "date": "2027-01-16",
@@ -268,7 +191,7 @@
       "colorway": "Pine Green/Stealth-Vast Grey",
       "sf": 1,
       "ic": "2026-12-29",
-      "tried": "2026-12-30"
+      "tried": "2027-01-01"
     },
     {
       "date": "2027-01-17",
@@ -308,7 +231,7 @@
       "link": "",
       "sku": "IU0737-001",
       "colorway": "Black/Black-Pink Prime-Clear Jade",
-      "tried": "2026-12-06",
+      "tried": "2027-01-01",
       "sf": 1,
       "ic": "2026-12-29"
     },
@@ -683,6 +606,18 @@
       "colorway": "White/Safety Orange-Safety Orange-Electro Purple",
       "sf": 1,
       "ic": "2026-12-26"
+    },
+    {
+      "date": "2027-03-12",
+      "name": "Air Jordan 15 \"Hyper Blue\"",
+      "brand": "Jordan",
+      "retail_usd": null,
+      "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/07/air-jordan-15-hyper-blue-multi-color-IV7643-400.jpg",
+      "link": "",
+      "sku": "IV7643-400",
+      "colorway": "Hyper Blue/Hyper Blue-Multi-Color",
+      "sf": 1,
+      "ic": "2027-01-01"
     }
   ]
 }

@@ -106,17 +106,17 @@
     },
     "jordan 5 retro halloween": {
       "title": "Jordan 5 Retro Halloween",
-      "usd": 176,
-      "avg_usd": 228,
+      "usd": 165,
+      "avg_usd": 224,
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-jordan-5-retro-halloween",
-      "at": "2026-12-22"
+      "at": "2027-01-01"
     },
     "jordan 4 retro toro bravo (2026)": {
       "title": "Jordan 4 Retro Toro Bravo (2026)",
       "usd": 143,
-      "avg_usd": 191,
+      "avg_usd": 192,
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-jordan-4-retro-toro-bravo-2026",
-      "at": "2026-12-22"
+      "at": "2027-01-01"
     },
     "jordan 8 retro chrome (2026)": {
       "title": "Jordan 8 Retro Chrome (2026)",
@@ -134,10 +134,10 @@
     },
     "nike air force 1 low supreme white": {
       "title": "Nike Air Force 1 Low Supreme White",
-      "usd": 90,
-      "avg_usd": 133,
+      "usd": 92,
+      "avg_usd": 124,
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-air-force-1-low-supreme-box-logo-white",
-      "at": "2026-12-22"
+      "at": "2027-01-01"
     },
     "jordan 5 retro black university blue (2026)": {
       "title": "Jordan 5 Retro Black University Blue (2026)",
@@ -305,10 +305,10 @@
     },
     "nike kobe 6 protro coals": {
       "title": "Nike Kobe 6 Protro Coals",
-      "usd": 219,
-      "avg_usd": 363,
+      "usd": 189,
+      "avg_usd": 288,
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-kobe-6-protro-coals",
-      "at": "2026-12-22"
+      "at": "2027-01-01"
     },
     "air jordan 1 high og antique silver": {
       "title": "Jordan 1 Retro High OG Black Antique Silver (Women's)",
@@ -401,8 +401,15 @@
       "avg_usd": 327,
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-dunk-low-valentines-day-candy-heart-red-womens",
       "at": "2026-12-31"
+    },
+    "nike vapor edge kobe 6 se coals": {
+      "title": "Nike Vapor Edge Kobe 6 SE Coals",
+      "usd": 241,
+      "avg_usd": 298,
+      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-vapor-edge-kobe-6-se-coals",
+      "at": "2027-01-01"
     }
   },
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "source": "KicksDB (StockX average resale, all sizes)"
 }
