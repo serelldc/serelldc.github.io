@@ -2,10 +2,10 @@
   "items": {
     "jordan 11 gratitude": {
       "title": "Jordan 11 Retro DMP Gratitude (2023)",
-      "usd": 231,
-      "avg_usd": 334,
+      "usd": 230,
+      "avg_usd": 330,
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-jordan-11-retro-dmp-defining-moments-2023",
-      "at": "2026-12-26"
+      "at": "2027-01-02"
     },
     "jordan 4": {
       "none": true,
@@ -25,10 +25,10 @@
     },
     "jordan 1 high og true blue": {
       "title": "Jordan 1 Retro High OG True Blue",
-      "usd": 34,
-      "avg_usd": 162,
+      "usd": 62,
+      "avg_usd": 165,
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-jordan-1-retro-high-og-true-blue",
-      "at": "2026-12-26"
+      "at": "2027-01-02"
     },
     "rebook question": {
       "none": true,
@@ -40,10 +40,10 @@
     },
     "jordan 1 defiant og high": {
       "title": "Jordan 1 Retro High OG Defiant Couture",
-      "usd": 108,
-      "avg_usd": 188,
+      "usd": 104,
+      "avg_usd": 162,
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-jordan-1-retro-high-og-defiant-couture",
-      "at": "2026-12-26"
+      "at": "2027-01-02"
     },
     "j 1 low travis scott shy pink": {
       "none": true,
@@ -170,13 +170,6 @@
     "kyle wilson x nike sb air max 95": {
       "none": true,
       "at": "2026-12-07"
-    },
-    "nike kobe ad protro laser orange": {
-      "title": "Nike Kobe A.D. Protro Laser Orange",
-      "usd": 131,
-      "avg_usd": 170,
-      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-kobe-a-d-protro-laser-orange",
-      "at": "2026-12-02"
     },
     "jordan 1 low alternate bred toe": {
       "title": "Jordan 1 Low Alternate Bred Toe",
@@ -353,8 +346,11 @@
       "at": "2026-12-28"
     },
     "air jordan 8 hornets": {
-      "none": true,
-      "at": "2026-12-19"
+      "title": "Jordan 8 Retro Hornets",
+      "usd": 388,
+      "avg_usd": 423,
+      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-jordan-8-retro-hornets",
+      "at": "2027-01-02"
     },
     "jordan 4 retro rust pink thunder (women's)": {
       "title": "Jordan 4 Retro Rust Pink Thunder (Women's)",
@@ -408,8 +404,33 @@
       "avg_usd": 298,
       "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-vapor-edge-kobe-6-se-coals",
       "at": "2027-01-01"
+    },
+    "air jordan 4 spotlight": {
+      "title": "Jordan 4 Retro Spotlight (Women's)",
+      "usd": 334,
+      "avg_usd": 503,
+      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-jordan-4-retro-spotlight-womens",
+      "at": "2027-01-02"
+    },
+    "air jordan 14 chartreuse 2027": {
+      "title": "Jordan 14 Retro Chartreuse (2027)",
+      "usd": 217,
+      "avg_usd": 282,
+      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-jordan-14-retro-chartreuse-2027",
+      "at": "2027-01-02"
+    },
+    "air jordan 3 utility": {
+      "title": "Jordan 3 Retro Utility",
+      "usd": 276,
+      "avg_usd": 311,
+      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fair-jordan-3-retro-utility",
+      "at": "2027-01-02"
+    },
+    "air jordan 5 floridian": {
+      "none": true,
+      "at": "2027-01-02"
     }
   },
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "source": "KicksDB (StockX average resale, all sizes)"
 }

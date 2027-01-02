@@ -1,54 +1,7 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "source": "SneakerFiles & Sneaker News release calendars (curated weekly); photos from KicksDB (StockX)",
   "items": [
-    {
-      "date": "2027-01-01",
-      "name": "ASICS GEL-Kayano 14 \"Black/White\" Pack",
-      "brand": "ASICS",
-      "retail_usd": 165,
-      "image": "",
-      "link": "",
-      "tried": "2027-01-01"
-    },
-    {
-      "date": "2027-01-01",
-      "name": "New Balance 991v1 MiUK \"Petrified Oak\"",
-      "brand": "New Balance",
-      "retail_usd": 315,
-      "image": "",
-      "link": "",
-      "tried": "2027-01-01"
-    },
-    {
-      "date": "2027-01-01",
-      "name": "Nike ACG Air Max Goadome Low SP \"Smoke Grey/Black\"",
-      "brand": "Nike",
-      "retail_usd": 185,
-      "image": "https://images.stockx.com/images/Nike-Air-Max-BIA-Wolf-Grey-Dark-Smoke-Grey-Black.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1765214759",
-      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-air-max-bia-wolf-grey-dark-smoke-grey-black",
-      "sku": "IO9416-003",
-      "ic": "2026-12-31"
-    },
-    {
-      "date": "2027-01-01",
-      "name": "Nike Air DT Proto '92 \"Prime Red\"",
-      "brand": "Nike",
-      "retail_usd": 160,
-      "image": "https://images.stockx.com/images/Nike-Air-Diamond-Turf-Proto-92-Prime-Red.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1792704196",
-      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-air-diamond-turf-proto-92-prime-red",
-      "sku": "JF7592-600",
-      "ic": "2026-12-27"
-    },
-    {
-      "date": "2027-01-01",
-      "name": "Nike Air Max 90 \"Dalmatian\" (W)",
-      "brand": "Nike",
-      "retail_usd": 135,
-      "image": "",
-      "link": "",
-      "tried": "2027-01-01"
-    },
     {
       "date": "2027-01-02",
       "name": "Air Jordan 8 \"Hornets\"",
@@ -58,7 +11,7 @@
       "link": "",
       "sf": 1,
       "ic": "2026-12-30",
-      "tried": "2026-12-31"
+      "tried": "2027-01-02"
     },
     {
       "date": "2027-01-05",
@@ -71,7 +24,7 @@
       "colorway": "Black/Metallic Silver-Racer Blue",
       "sf": 1,
       "ic": "2026-12-29",
-      "tried": "2026-12-31"
+      "tried": "2027-01-02"
     },
     {
       "date": "2027-01-07",
@@ -243,15 +196,17 @@
       "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/04/air-jordan-12-obsidian-CT8013-401-2027-release-info.jpg",
       "link": "",
       "sf": 1,
-      "ic": "2026-12-29"
+      "ic": "2026-12-29",
+      "tried": "2027-01-02"
     },
     {
       "date": "2027-01-23",
       "name": "MoMA x Air Jordan 1 High OG",
       "brand": "Jordan",
       "retail_usd": 205,
-      "image": "",
-      "link": ""
+      "image": "https://images.stockx.com/images/Nike-Air-Force-1-07-Virgil-x-MoMA-Product.jpg?fit=fill&bg=FFFFFF&w=600&h=430&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1738193358",
+      "link": "https://stockx.pvxt.net/c/4722526/1023711/9060?u=https%3A%2F%2Fstockx.com%2Fnike-air-force-1-07-virgil-x-moma",
+      "sku": "AV5210-001"
     },
     {
       "date": "2027-01-30",
@@ -320,7 +275,7 @@
       "sku": "JA6289-100",
       "colorway": "White/Metallic Silver-Real Pink",
       "sf": 1,
-      "ic": "2026-12-26"
+      "ic": "2027-01-02"
     },
     {
       "date": "2027-02-06",
@@ -331,7 +286,7 @@
       "link": "",
       "sku": "IX5170-600",
       "sf": 1,
-      "ic": "2026-12-26"
+      "ic": "2027-01-02"
     },
     {
       "date": "2027-02-06",
@@ -343,7 +298,7 @@
       "sku": "IV6795-400",
       "colorway": "Chile Red/Cobalt Bliss-Varsity Maize-Atlantic Blue-Pine Green",
       "sf": 1,
-      "ic": "2026-12-26"
+      "ic": "2027-01-02"
     },
     {
       "date": "2027-02-06",
@@ -353,7 +308,7 @@
       "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/11/nike-air-diamond-turf-2-pro-bowl-2027.jpg",
       "link": "",
       "sf": 1,
-      "ic": "2026-12-26"
+      "ic": "2027-01-02"
     },
     {
       "date": "2027-02-09",
@@ -393,7 +348,7 @@
       "sku": "JA5911-289",
       "colorway": "Cave Stone/Phantom-Dark Smoke Grey-Light Orewood Brown",
       "sf": 1,
-      "ic": "2026-12-26"
+      "ic": "2027-01-02"
     },
     {
       "date": "2027-02-13",
@@ -405,7 +360,7 @@
       "sku": "JA7983-636",
       "colorway": "Varsity Red/Multi-Color-Multi-Color-Multi-Color",
       "sf": 1,
-      "ic": "2026-12-26"
+      "ic": "2027-01-02"
     },
     {
       "date": "2027-02-13",
@@ -417,7 +372,7 @@
       "sku": "JK1415-100",
       "colorway": "White/Multi-Color-Multi-Color-Multi-Color",
       "sf": 1,
-      "ic": "2026-12-26"
+      "ic": "2027-01-02"
     },
     {
       "date": "2027-02-13",
@@ -469,7 +424,7 @@
       "sku": "JA6289-101",
       "colorway": "White/Varsity Royal-Varsity Red",
       "sf": 1,
-      "ic": "2026-12-26"
+      "ic": "2027-01-02"
     },
     {
       "date": "2027-02-20",
@@ -489,7 +444,7 @@
       "sku": "IX8503-100",
       "colorway": "White/Metallic Silver-Pear Green",
       "sf": 1,
-      "ic": "2026-12-26"
+      "ic": "2027-01-02"
     },
     {
       "date": "2027-02-20",
@@ -511,7 +466,7 @@
       "sku": "IU7424-001",
       "colorway": "Black/Chile Red-Desert Khaki",
       "sf": 1,
-      "ic": "2026-12-26"
+      "ic": "2027-01-02"
     },
     {
       "date": "2027-02-24",
@@ -545,7 +500,7 @@
       "sku": "IQ8163-001",
       "colorway": "Black/University Red-Summit White-White",
       "sf": 1,
-      "ic": "2026-12-26"
+      "ic": "2027-01-02"
     },
     {
       "date": "2027-02-27",
@@ -557,7 +512,7 @@
       "sku": "JA5484-500",
       "colorway": "Violet/Black-Volt",
       "sf": 1,
-      "ic": "2026-12-26"
+      "ic": "2027-01-02"
     },
     {
       "date": "2027-02-27",
@@ -569,7 +524,7 @@
       "sku": "JA0109-001",
       "colorway": "Black/White-Team Red",
       "sf": 1,
-      "ic": "2026-12-26"
+      "ic": "2027-01-02"
     },
     {
       "date": "2027-02-27",
@@ -581,7 +536,7 @@
       "sku": "JA7837-010",
       "colorway": "Black/Lapis-White-Dark Pine",
       "sf": 1,
-      "ic": "2026-12-26"
+      "ic": "2027-01-02"
     },
     {
       "date": "2027-03-06",
@@ -593,7 +548,7 @@
       "sku": "IX6149-100",
       "colorway": "White/Neo Pink-Cement Grey-Iron Grey",
       "sf": 1,
-      "ic": "2026-12-26"
+      "ic": "2027-01-02"
     },
     {
       "date": "2027-03-06",
@@ -605,7 +560,7 @@
       "sku": "DD0587-105",
       "colorway": "White/Safety Orange-Safety Orange-Electro Purple",
       "sf": 1,
-      "ic": "2026-12-26"
+      "ic": "2027-01-02"
     },
     {
       "date": "2027-03-12",
@@ -618,6 +573,30 @@
       "colorway": "Hyper Blue/Hyper Blue-Multi-Color",
       "sf": 1,
       "ic": "2027-01-01"
+    },
+    {
+      "date": "2027-03-13",
+      "name": "Air Jordan 4 \"Berlin\"",
+      "brand": "Jordan",
+      "retail_usd": null,
+      "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/05/berlin-air-jordan-4-2027.jpg",
+      "link": "",
+      "sku": "JA9635-001",
+      "colorway": "Black/Cave Stone",
+      "sf": 1,
+      "ic": "2027-01-02"
+    },
+    {
+      "date": "2027-03-13",
+      "name": "Air Jordan 6 \"Carmine\"",
+      "brand": "Jordan",
+      "retail_usd": 215,
+      "image": "https://www.sneakerfiles.com/wp-content/uploads/2026/04/air-jordan-6-carmine-ct8529-109.jpg",
+      "link": "",
+      "sku": "CT8529-109",
+      "colorway": "White/Carmine-Black",
+      "sf": 1,
+      "ic": "2027-01-02"
     }
   ]
 }
